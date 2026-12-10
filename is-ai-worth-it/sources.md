@@ -2,6 +2,8 @@
 
 Every source the video cites, by chapter, in the order it comes up. Polls, votes and filings link to the original where one exists.
 
+Credits for the footage, photos and music are on the [credits](credits.md) page.
+
 ## Cold open
 
 - Judge declines to reinstate inspectors general fired by Trump (CBS News, updated Sep 24, 2025) <https://www.cbsnews.com/news/judge-government-watchdogs-inspector-generals-fired-by-trump>
@@ -98,6 +100,7 @@ Every source the video cites, by chapter, in the order it comes up. Polls, votes
 - Hugging Face organization card <https://huggingface.co/huggingface>
 - Anthropic, Disrupting the first reported AI orchestrated cyber espionage campaign <https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf>
 - We Must Pace the Frontier, Part 2 (Dario Amodei, November 2026) <https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2>
+- Anthropic claims of Claude AI-automated cyberattacks met with doubt (BleepingComputer, Bill Toulas, Nov 14 2025) <https://www.bleepingcomputer.com/news/security/anthropic-claims-of-claude-ai-automated-cyberattacks-met-with-doubt/>
 - Help Net Security, DoorDash breached by attackers using AI, user data accessed (Dec 4, 2026) <https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools>
 - Futurism Feb 21, 2026 citing Financial Times <https://futurism.com/the-byte/amazon-ai-aws-outages>
 
@@ -146,13 +149,13 @@ Every source the video cites, by chapter, in the order it comes up. Polls, votes
 - Claude's Character (Anthropic, Jun 8, 2024) <https://www.anthropic.com/research/claude-character>
 - Sycophancy in GPT-4o: what happened and what we are doing about it (OpenAI, Apr 29, 2025) <https://openai.com/index/sycophancy-in-gpt-4o/>
 - Elon Musk's AI chatbot, Grok, started calling itself 'MechaHitler' (NPR, Jul 9, 2025) <https://www.npr.org/2025/07/09/nx-s1-5462609/grok-elon-musk-antisemitic-racist-content>
-- @grok account post on X, Jul 12, 2025 06:14 UTC (read via api.fxtwitter.com) <https://x.com/grok/status/1943916977481036128>
+- @grok account post on X, Jul 12, 2025 06:14 UTC <https://x.com/grok/status/1943916977481036128>
 - Federated Learning for Mobile Keyboard Prediction (arXiv 1811.03604, PDF) <https://arxiv.org/pdf/1811.03604>
-- xAI (@xai) post on X, May 16, 2025 01:08 UTC (read via api.fxtwitter.com) <https://x.com/xai/status/1923183620606619649>
-- xAI (@xai) post on X, Jul 15, 2025 08:35 UTC (read via api.fxtwitter.com) <https://x.com/xai/status/1945039609840185489>
+- xAI (@xai) post on X, May 16, 2025 01:08 UTC <https://x.com/xai/status/1923183620606619649>
+- xAI (@xai) post on X, Jul 15, 2025 08:35 UTC <https://x.com/xai/status/1945039609840185489>
 - Musk's latest Grok chatbot searches for the billionaire mogul's views before answering questions (AP, Matt O'Brien, via boston.com, Jul 12, 2025) <https://www.boston.com/news/business/2025/07/12/musks-latest-grok-chatbot-searches-for-billionaire-moguls-views-before-answering-questions/>
 - Prompt injection is not SQL injection (it may be worse), NCSC blog, Dave Chismon, published 8 December 2025 <https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection>
-- NVD CVE-2025-32711 (read via NVD API) + arXiv 2509.10540 case study <https://nvd.nist.gov/vuln/detail/CVE-2025-32711>
+- NVD CVE-2025-32711 + arXiv 2509.10540 case study <https://nvd.nist.gov/vuln/detail/CVE-2025-32711>
 - Invitation Is All You Need! Promptware Attacks Against LLM-Powered Assistants in Production Are Practical and Dangerous (arXiv 2508.12175) <https://arxiv.org/abs/2508.12175>
 - Scaling Laws for Neural Language Models (arXiv 2001.08361, Jan 23, 2020) <https://arxiv.org/abs/2001.08361>
 - Training Compute-Optimal Large Language Models (arXiv 2203.15556, Mar 29, 2022) <https://arxiv.org/abs/2203.15556>
@@ -200,7 +203,7 @@ Every source the video cites, by chapter, in the order it comes up. Polls, votes
 - OpenAI: Sam Altman returns as CEO, OpenAI has a new initial board (Nov 29, 2023) <https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/>
 - NVIDIA Form 8-K exhibit, press release, Nov 23, 2026 <https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm>
 - Marc Andreessen (a16z) <https://a16z.com/author/marc-andreessen/>
-- FEC itemized contributions (Schedule A), committee C00916114 (Leading the Future), contributor names ANDREESSEN and HOROWITZ (query returns 2 rows each) <https://www.fec.gov/data/committee/C00916114/>
+- FEC itemized contributions (Schedule A), committee C00916114 (Leading the Future), contributor names ANDREESSEN and HOROWITZ <https://www.fec.gov/data/committee/C00916114/>
 - All-In Podcast (YouTube channel page) <https://www.youtube.com/@allin>
 - CrowdStrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem (video description) <https://www.youtube.com/watch?v=o6KIjtkRdOI>
 - Chamath & Nathalie on Leaving California, Tech Investments & Their Marriage | KMP Ep.24 (Katie Miller Pod, own YouTube channel, uploaded Jan 27, 2026) <https://www.youtube.com/watch?v=MG4LWSJ_Xiw>
@@ -233,7 +236,7 @@ Every source the video cites, by chapter, in the order it comes up. Polls, votes
 - Grading AI 2027's 2025 Predictions (13 Feb 2026) <https://www.lesswrong.com/posts/JYGeAAh92hAwvseFk/grading-ai-2027-s-2025-predictions>
 - Leopold Aschenbrenner — 2027 AGI, China/US super-intelligence race, & the return of history (Dwarkesh Podcast transcript) <https://www.dwarkesh.com/p/leopold-aschenbrenner>
 - Fortune, Mar 5, 2026, Aschenbrenner's AI hedge fund <https://fortune.com/2026/03/05/leopold-aschenbrenner-ai-hedge-fund-superintelligence-agi-power-companies-crypto-miners/>
-- Situational Awareness: From GPT-4 to AGI (page undated, ~Jun 2024) <https://situational-awareness.ai/from-gpt-4-to-agi/>
+- Situational Awareness: From GPT-4 to AGI <https://situational-awareness.ai/from-gpt-4-to-agi/>
 - Fortune Oct 8 2025 <https://fortune.com/2025/10/08/leopold-aschenbrenner-openai-ftx-1-5-billion-hedge-fund-situational-awareness>
 - TNW Jul 30 2026 <https://thenextweb.com/news/situational-awareness-aschenbrenner-citadel-ai-losses>
 - We Need To Talk About Leopold (Patrick Boyle, YouTube, uploaded Aug 10, 2026) <https://www.youtube.com/watch?v=rE75WvOtcu8>
@@ -283,7 +286,8 @@ Every source the video cites, by chapter, in the order it comes up. Polls, votes
 - Establishing and Implementing the President's 'Department of Government Efficiency' (White House, Jan 20, 2025) <https://www.whitehouse.gov/presidential-actions/2025/01/establishing-and-implementing-the-presidents-department-of-government-efficiency/>
 - Elon Musk leaving Trump administration after efforts to slash federal budget through DOGE (AP, Chris Megerian, via PBS NewsHour, May 29, 2025) <https://www.pbs.org/newshour/politics/elon-musk-leaving-trump-administration-after-efforts-to-slash-federal-budget-through-doge>
 - I'm not sure what MAGA means: Elon Musk backs away from Trump's brand after GOP's midterm defeats (AP, via WRDW) <https://www.wrdw.com/2026/11/19/im-not-sure-what-maga-means-elon-musk-backs-away-trumps-brand-after-gops-midterm-defeats/>
-- Elon Musk spends $277 million to back Trump and Republican candidates (CBS News, Dec 6, 2024) <https://www.fec.gov/data/committee/C00879510/>
+- FEC itemized contributions (Schedule A), America PAC (C00879510), contributor MUSK, 2024 cycle <https://www.fec.gov/data/committee/C00879510/>
+- Elon Musk spends $277 million to back Trump and Republican candidates (CBS News, Dec 6, 2024) <https://www.cbsnews.com/news/elon-musk-277-million-trump-republican-candidates-donations/>
 - Lost in Context Compaction: When LLM Systems Drop Side Constraints (arXiv, submitted 31 Jul 2026, v2 revised 11 Oct 2026) <https://arxiv.org/abs/2608.11242>
 - Context Rot: How Increasing Input Tokens Impacts LLM Performance (Chroma, Jul 14, 2025) <https://www.trychroma.com/research/context-rot>
 - CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks (arXiv, submitted 19 Nov 2026) <https://arxiv.org/abs/2611.25673>

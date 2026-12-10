@@ -17,51 +17,48 @@ Credits for the footage, photos and music in the video. The sources for its clai
 
 - Linus Tech Tips (2010 video "NVIDIA GeForce GTX 580 & SLI MSI & EVGA Graphics Card Video Review") <https://www.youtube.com/watch?v=FEZRaOddTw4>
 - Mixkit (contributor per the Mixkit page) <https://mixkit.co/free-stock-video/data-center-at-night-24033/>
-- U.S. Office of Government Ethics (filer: Donald J. Trump) <https://extapps2.oge.gov/201/Presiden.nsf/20A6220DE9740AF085258EB400334364/%24FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf>
 - Stephen Voss (YouTube) <https://www.youtube.com/watch?v=fUiI03X6DQc>
 - Dronespeare (YouTube) <https://www.youtube.com/watch?v=DKOeuLcfNYA>
 - Forbes (West Wing, Sep 29 2026) <https://www.youtube.com/watch?v=7pQJvTrnzhc>
+- OpenAI, Introducing GPT-5, YouTube, Aug 7, 2025: https://www.youtube.com/watch?v=0Uu_VJeVVfo
 - Dwarkesh Patel, Leopold Aschenbrenner interview (June 2024), via shawnfromportland's supercut: https://www.youtube.com/watch?v=5PG6kVu0yn8
+- Patrick Boyle, "We Need To Talk About Leopold", YouTube, Aug 10, 2026: https://www.youtube.com/watch?v=rE75WvOtcu8
+- Senate Select Committee on Intelligence hearing, March 12, 2013, video via Sen. Ron Wyden: https://www.youtube.com/watch?v=QwiUVUJmGjs
+- BBC Newsnight (broadcast Sep 9 2026), via BBC Politics, ''Godfather of AI' on the not unreasonable 10% chance AI could kill all humans within a decade', YouTube, Sep 10 2026 <https://www.youtube.com/watch?v=IZMjJGi4YhI>
+- World Governments Summit, 'A Conversation with the Founder of NVIDIA: Who Will Shape the Future of AI?', YouTube, Feb 12 2024 <https://www.youtube.com/watch?v=8Pm2xEViNIo>
+- POLITICO, 'Palantir's Alex Karp on Trump, Democrats and the future of AI', YouTube, Nov 12, 2026: https://www.youtube.com/watch?v=qNS8iaRu7P0
+- Senate Banking Committee hearing video, Dec 3, 2026 (banking.senate.gov) <https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls>
 - Linus Tech Tips, WAN Show December 2, 2022, YouTube: https://www.youtube.com/watch?v=Luz82RG5PqA
+- Nautilus, Gary Marcus on Deep Learning Is Hitting A Wall, YouTube: https://www.youtube.com/watch?v=ARdeYZk_I8U
+- Strike video: Mehr News Agency, via PBS NewsHour ("A look at evidence linking U.S. to Iranian school strike"); school and cemetery footage: PBS NewsHour. Geolocation: Bellingcat. <https://www.youtube.com/watch?v=Ud-8AQQlIWk>
+- Sky News, 'Elon Musk delivers speech at VivaTech', YouTube, June 16 2023 <https://www.youtube.com/watch?v=tMdFGrnp5XI>
 - Video: AP via PBS NewsHour, Feb 20 2025, YouTube: https://www.youtube.com/watch?v=T9q_udkpymM (page: pbs.org/newshour/politics/watch-elon-musk-wields-chainsaw-for-bureaucracy-on-stage-before-speaking-at-cpac)
-- The Associated Press, 'I'm not sure what MAGA means': Musk backs away from Trump's brand after GOP's midterm defeats (WRDW, November 19, 2026) <https://www.wrdw.com/2026/11/19/im-not-sure-what-maga-means-elon-musk-backs-away-trumps-brand-after-gops-midterm-defeats/>
-- ONCD, NSA and CISA (joint statement), https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
-- House Select Committee on the CCP (press release), https://chinaselectcommittee.house.gov/media/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress
+- The New York Times, DealBook Summit interview with Elon Musk, Nov 18, 2026, YouTube: https://www.youtube.com/watch?v=zWeT91uH7LI
+- The PrimeTime, "what are you doing Anthropic", YouTube, Dec 2, 2026: https://www.youtube.com/watch?v=kNIPpllmFm4
+- Interesting Times, https://www.youtube.com/watch?v=vV7YgnPUxcU
+- The Majority Report w/ Sam Seder, 'The AI Bubble Crash Will Be Worse... | Ed Zitron', YouTube, June 19 2026 <https://www.youtube.com/watch?v=8_2nB68Ruig>
 
 ## Footage
 
-- Nvidia H100 photo: Geekerwan (极客湾), CC BY 3.0, via Wikimedia Commons
 - Video released by Iran's semi-official Mehr News Agency; geolocated by Bellingcat; verified by The New York Times. Copy posted Mar 8, 2026 <https://twitter.com/Easybakeovensz/status/2030700313267540435>
 
 ## News photos
 
 - Reuters <https://www.youtube.com/watch?v=gdw1ZYzSxLM>
 - dawn <https://www.dawn.com/news/1888233>
+- Reuters, 'Nvidia chips pile up in Hong Kong as China withholds import approval' (via The Standard, Nov 5, 2026); Central News Agency, 'Lutou: Beijing zanhuan hefa jinkou xuke, 60 wan ke Huida H200 jingpian dui Xianggang' (Nov 5, 2026) <https://www.thestandard.com.hk/innovation/article/347673/Nvidia-chips-pile-up-in-Hong-Kong-as-China-withholds-import-approval>
+- Reuters, 'Bombed Iranian girls school had vivid website and yearslong online presence' (March 12, 2026), via Geo News <https://www.reuters.com/investigations/bombed-iranian-girls-school-had-vivid-website-yearslong-online-presence-2026-03-12/>
+- Photo: Astrid Stawiarz/Getty Images, via Fox Business <https://www.foxbusiness.com/business-leaders/who-is-michael-burry>
 
 ## Photos
 
-- Senate Banking Committee <https://www.banking.senate.gov/hearings>
-- Singapore Ministry of Home Affairs <https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/>
-- gvwire <https://gvwire.com/2026/10/29/nvidia-chief-seen-as-target-of-chinese-spy-plot/>
-- Z.ai <https://commons.wikimedia.org/wiki/File:Z.ai_(company_logo).svg>
+- Nvidia H100 photo: Geekerwan (极客湾), CC BY 3.0, via Wikimedia Commons
 - The White House (Daniel Torok) <https://commons.wikimedia.org/wiki/File:P20251119DT-0046.jpg>
-- Meme, author unknown
-- Jonathan Vanian, CNBC (via NBC New York), 2025-06-30 <https://www.nbcnewyork.com/news/business/money-report/mark-zuckerberg-announces-creation-of-meta-superintelligence-labs-read-the-memo/6320911/>
 - United States Department of Commerce, public domain, via Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Howard_Lutnick_with_Maro%C5%A1_%C5%A0ef%C4%8Dovi%C4%8D_(2026)_01.jpg>
-- Amazon.com, Inc., https://commons.wikimedia.org/wiki/File:Amazon_logo.svg
-- Anthropic, https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg
-- Google LLC, https://commons.wikimedia.org/wiki/File:Google_2015_logo.svg
-- Meta Platforms, https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg
-- Microsoft, https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg
-- Nvidia, https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg
-- OpenAI, https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg
-- Oracle Corporation, https://commons.wikimedia.org/wiki/File:Oracle_logo.svg
-- Still from the Senate Banking Committee hearing video, Dec 3, 2026 (banking.senate.gov) <https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls>
 - Photo: Mohammad MohseniFar for Foreign Policy, Apr 3, 2026 <https://foreignpolicy.com/2026/04/03/minab-school-strike-iran-war-children-lost/>
+- Rendering: Oklo <https://cdn.sanity.io/images/lxzjf5ub/production/b6d5c09d96713b7ffc44e17230f7ceca0e59ba15-3840x3480.png>
 - Photo: The Citizen <https://thecitizen.com/2026/05/11/behind-fayettes-qts-water-controversy-a-missed-meter-8000-workers-and-a-massive-construction-project/>
 - Photo: Eric Shelton, Mississippi Today (via Canary Media) <https://www.canarymedia.com/articles/data-centers/elon-musk-xai-unpermitted-generators>
-- Matthew Prince (@eastdakota) on X, Dec 3 2026 (since deleted); image: AOL, Cloudflare CEO's X post (images via X/@Matthew Prince) <https://x.com/eastdakota/status/2128334047273480583>
-- E&E News by POLITICO <https://www.eenews.net/articles/georgia-residents-seethe-over-30m-gallons-of-missing-water/>
 - The New York Times (DealBook Summit), https://www.youtube.com/watch?v=J5EA7QeBm8k&t=503s
 - CBS Sunday Morning, https://www.youtube.com/watch?v=hQR_VJF6ukk&t=315s
 - Yahoo Finance, https://www.youtube.com/watch?v=7WWndQdjG90&t=1396s
@@ -78,25 +75,100 @@ Credits for the footage, photos and music in the video. The sources for its clai
 - The Weekly Show with Jon Stewart, https://www.youtube.com/watch?v=3sDzlv-VI2U&t=932s
 - Cabinet Secretariat (Japan), CC BY 4.0, via Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_and_Dario_Amodei_in_2025_(1).jpg>
 - JD Lasica, CC BY 2.0, via Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Marc_Andreessen-9_(cropped).jpg>
-- TechCrunch, CC BY 2.0, via Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg>
 - Vice-Presidência da República (VPR), CC BY 2.0, via Wikimedia Commons <https://commons.wikimedia.org/wiki/File:2024-07-21_Reuni%C3%A3o_de_Geraldo_Alckmin_com_Ben_Horowitz_23.jpg>
 - Web Summit, CC BY 2.0, via Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gary_Marcus_at_Web_Summit_2022.jpeg>
 - Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg>
 - Web Summit, CC BY 2.0, via Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Ed_Zitron_speaking_at_the_Web_Summit_(cropped).jpg>
-- Garcia v. Character Technologies, Inc., No. 6:24-cv-1903 (M.D. Fla.), Order, Doc. 115, May 20, 2025, p. 24 (via CourtListener RECAP) <https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.115.0.pdf>
 - Photo: kaboompics, Pexels (Holes on the Shooting Target, 5202417). Attribution not required <https://www.pexels.com/photo/holes-on-the-shooting-target-5202417/>
 - Photo: Pexels (Lineup of modern smartphones on display, pexels.com/photo/39903142). Attribution not required <https://www.pexels.com/photo/lineup-of-modern-smartphones-on-display-39903142/>
 - Photo: iddea photo, Pexels (Well-Organized Garage Workshop with Tools, 29286299). Attribution not required <https://www.pexels.com/photo/well-organized-garage-workshop-with-tools-29286299/>
+- "Burning dumpster at George Floyd protests in Washington DC, Lafayette Square" by Rosa Pineda, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Burning_dumpster_at_George_Floyd_protests_in_Washington_DC,_Lafayette_Square.jpg
+- "Dumpster Fire" by Ben Watts, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Dumpster_Fire_(4088047046).jpg
+- Stock photo by Lara Jameson (Pexels) <https://www.pexels.com/photo/man-in-blue-suit-holding-white-ceramic-mug-9363139/>
+- j j, https://commons.wikimedia.org/wiki/File:Poubelles_(20998236468).jpg
+- Hassocks5489, https://commons.wikimedia.org/wiki/File:June_2013_Bin_Strike_in_Brighton_and_Hove_(Street_Bin_at_Eaton_Gardens,_Hove)_(1).JPG
+- "Garbage" by Pedro Ribeiro Simões, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Garbage_(50013997961).jpg
 
 ## Headlines and documents
 
+- Senate Banking Committee <https://www.banking.senate.gov/hearings>
+- Singapore Ministry of Home Affairs <https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/>
+- gvwire <https://gvwire.com/2026/10/29/nvidia-chief-seen-as-target-of-chinese-spy-plot/>
+- CNBC (hosted at NBC News), Oct 18, 2023: U.S. curbs export of more AI chips, including Nvidia H800, to China <https://www.nbcnews.com/news/world/us-curbs-export-ai-chips-nvidia-h800-china-rcna120976>
+- Jonathan Vanian, CNBC (via NBC New York), 2025-06-30 <https://www.nbcnewyork.com/news/business/money-report/mark-zuckerberg-announces-creation-of-meta-superintelligence-labs-read-the-memo/6320911/>
+- Daniel Kokotajlo, elifland, 'Grading AI 2027's 2025 Predictions' (LessWrong, Feb 12, 2026) <https://www.lesswrong.com/posts/JYGeAAh92hAwvseFk/grading-ai-2027-s-2025-predictions>
+- Sam Altman, 'The Gentle Singularity' (blog.samaltman.com, June 10, 2025) <https://blog.samaltman.com/the-gentle-singularity>
+- Penny Crosman, 'Amazon's vibe coding went awry. There are lessons for bankers' (American Banker, March 11, 2026) <https://www.americanbanker.com/news/amazons-vibe-coding-went-awry-there-are-lessons-for-bankers>
+- Dario Amodei, 'We Must Pace the Frontier, Part 2' (darioamodei.com, November 2026) <https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2>
+- Anthropic and OpenAI, 'Joint statement from Anthropic and OpenAI on recent advances in cryptography' (anthropic.com, December 5, 2026) <https://www.anthropic.com/news/joint-statement-cryptography>
+- Anthropic, 'Disrupting the first reported AI-orchestrated cyber espionage campaign', full report (November 2025) <https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf>
 - The Associated Press, 'I'm not sure what MAGA means': Musk backs away from Trump's brand after GOP's midterm defeats (WRDW, November 19, 2026) <https://www.wrdw.com/2026/11/19/im-not-sure-what-maga-means-elon-musk-backs-away-trumps-brand-after-gops-midterm-defeats/>
+- ARC Prize Foundation, 'ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence' (arXiv 2603.24621) <https://arxiv.org/abs/2603.24621>
+- ARC Prize Foundation, 'ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence' (arXiv 2603.24621, Apr 20, 2026) <https://arxiv.org/abs/2603.24621>
+- ARC Prize, 'What is ARC-AGI?' (arcprize.org) <https://arcprize.org/arc-agi>
+- Rose Horowitch, 'The Elite College Students Who Can't Read Books' (The Atlantic, October 1, 2024) <https://www.theatlantic.com/magazine/archive/2024/11/the-elite-college-students-who-cant-read-books/679945/>
+- Hugging Face, 'Security incident disclosure — July 2026' (July 16, 2026); OpenAI, 'OpenAI and Hugging Face partner to address security incident during model evaluation' (July 21, 2026); Ina Fried, 'OpenAI says Hugging Face breach caused by its models' (Axios, July 21, 2026) <https://openai.com/index/hugging-face-model-evaluation-security-incident/>
+- Bill Toulas, 'Anthropic claims of Claude AI-automated cyberattacks met with doubt' (BleepingComputer, November 14, 2025) <https://www.bleepingcomputer.com/news/security/anthropic-claims-of-claude-ai-automated-cyberattacks-met-with-doubt/>
+- Ben Bartenstein and Krishna Karra, 'Inside the US Kill Chain That Destroyed an Iranian School' (Bloomberg, September 18, 2026) <https://www.bloomberg.com/graphics/2026-iran-school-attack/>
+- Olivia Fishlow, Silas Brown et al., 'Blue Owl Anxiety Rattles $1.8T Private Credit Market' (Bloomberg, Feb 23, 2026; via WealthManagement.com) <https://www.wealthmanagement.com/alternative-investments/blue-owl-anxiety-rattles-1-8-trillion-private-credit-market>
+- Melissa Quinn and Jacob Rosen, 'Judge won't reinstate 8 government watchdogs fired by Trump' (CBS News, September 24, 2025) <https://www.cbsnews.com/news/judge-government-watchdogs-inspector-generals-fired-by-trump/>
+- CBS News, 'Transcript: Shyam Sankar, chief technology officer of Palantir, on Face the Nation with Margaret Brennan, Oct. 11, 2026' <https://www.cbsnews.com/news/shyam-sankar-chief-technology-officer-palantir-face-the-nation-transcript-10-11-2026/>
+- Alphabet and Meta Forms 10-Q, quarter ended Sep 30, 2026, condensed consolidated statements of cash flows <https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm>
+- Damien Charlotin, AI Hallucination Cases database (damiencharlotin.com) <https://www.damiencharlotin.com/hallucinations/>
+- Chroma, 'Context Rot: How Increasing Input Tokens Impacts LLM Performance' (Jul 14, 2025) <https://www.trychroma.com/research/context-rot>
+- Chrome Security Team, 'Keeping HTTPS Connections Safe in Chrome' (Google blog, Dec 3, 2026) <https://blog.google/security/keeping-https-connections-safe-in-chrome/>
+- CISA, 'Nick Andersen' leadership page (cisa.gov) <https://www.cisa.gov/about/leadership/nick-andersen>
+- ONCD, NSA and CISA (joint statement), https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+- Hugh Son, 'How Leopold Aschenbrenner built a $45 billion AI hedge fund — and lost most of it in days' (CNBC, Jul 31, 2026) <https://www.cnbc.com/2026/07/31/leopold-aschenbrenner-situational-awareness-fund-fire-sale.html>
+- DAIR Institute, 'Press Release: Announcing DAIR' (Dec 2, 2021) <https://dair-institute.org/press-release>
+- U.S. Department of Defense, Contracts for May 29, 2024 and Contracts for May 21, 2025 <https://www.defense.gov/News/Contracts/Contract/Article/3790490/>
+- Amazon, 'Introducing Amazon Ergo: A fast, cost-effective open-weights model' (Dec 1, 2026) <https://www.aboutamazon.com/amazon-ergo>
+- Federal Election Commission, receipts for Leading the Future (C00916114), Andreessen and Horowitz <https://www.fec.gov/data/receipts/?committee_id=C00916114&contributor_name=andreessen&contributor_name=horowitz>
+- Minutes of the Federal Open Market Committee, October 27-28, 2026 (Federal Reserve) <https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm>
+- Beatrice Nolan, 'Google and Character.AI agree to settle lawsuits over teen suicides linked to AI chatbots' (Fortune, January 8, 2026) <https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/>
+- Sharon Goldman, 'How a 23-year-old former OpenAI researcher turned a viral AI prophecy into profit ...' (Fortune, Oct 8, 2025) <https://fortune.com/2025/10/08/leopold-aschenbrenner-openai-ftx-1-5-billion-hedge-fund-situational-awareness>
+- Frank Landymore, 'Amazon's Blundering AI Caused Multiple AWS Outages' (Futurism, February 21, 2026), reporting the Financial Times <https://futurism.com/the-byte/amazon-ai-aws-outages>
+- Georgia EPD, Enforcement Order EPD-AQC-7509 (VoltaGrid, LLC), executed Sep 16, 2026 <https://enfo.gaepd.org/Details/75540>
+- Garcia v. Character Technologies, Inc., No. 6:24-cv-1903 (M.D. Fla.), Order of May 20, 2025 (Doc. 115), via CourtListener <https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.115.0.pdf>
+- Good Jobs First, 'Data Center Tax Abatements: Why States and Localities Must Disclose These Soaring Revenue Losses' (April 2026) <https://goodjobsfirst.org/wp-content/uploads/2026/04/Data-Center-Tax-Abatements-Why-States-and-Localities-Must-Disclose-These-Soaring-Revenue-Losses.pdf>
+- Grace et al., 'When Will AI Exceed Human Performance? Evidence from AI Experts' (arXiv 1705.08807) <https://arxiv.org/abs/1705.08807>
+- Sinisa Markovic, 'DoorDash breached by attackers using AI, user data accessed' (Help Net Security, December 4, 2026) <https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools>
+- Hugging Face, 'Security incident disclosure — July 2026' (Hugging Face blog, July 16, 2026) <https://huggingface.co/blog/security-incident-july-2026>
+- Rep. Gregory W. Meeks, 'Meeks Issues Statement on Publication of Jensen Huang Transcribed Interview' (House Foreign Affairs Committee Democrats, Dec 4, 2026) <https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-publication-of-jensen-huang-transcribed-interview/>
+- 'Apocalypse Now? Peter Thiel On Ancient Prophecies And Modern Tech', Uncommon Knowledge with Peter Robinson (Hoover Institution, Nov 18, 2024) <https://www.hoover.org/research/apocalypse-now-peter-thiel-ancient-prophecies-and-modern-tech>
+- House Select Committee on the CCP (press release), https://chinaselectcommittee.house.gov/media/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress
+- FBI Internet Crime Complaint Center, 2025 IC3 Annual Report, p. 39 <https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf>
+- Gary Marcus, 'Deep Learning: A Critical Appraisal' (arXiv:1801.00631, January 2018) <https://arxiv.org/pdf/1801.00631>
+- MathArena, 'LLMs Achieve Fellowship-Level Scores on The 2025 Putnam Exam' (Feb 26, 2026) <https://matharena.ai/putnam/>
+- Dwarkesh Patel, 'Leopold Aschenbrenner: 2027 AGI, China/US super-intelligence race, and the return of history' (transcript); Ana Altchek, 'Ex-OpenAI employee speaks out about why he was fired' (Business Insider, June 2024) <https://www.dwarkesh.com/p/leopold-aschenbrenner>
+- Illan Ireland, 'Mississippi Regulators Uphold Permit Authorizing Permanent Turbines at SpaceX Southaven Plant' (Mississippi Free Press, Nov 16, 2026) <https://www.mississippifreepress.org/?p=365785>
+- Brynjolfsson, Li and Raymond, 'Generative AI at Work', NBER Working Paper 31161 (April 2023, revised November 2023) <https://www.nber.org/system/files/working_papers/w31161/w31161.pdf>
+- Bobby Allyn, 'Trump tech adviser David Sacks under fire over vast AI investments' (NPR, Dec 2025) <https://www.npr.org/2025/12/12/nx-s1-5631823/david-sacks-ai-advisor-investment-conflicts>
+- U.S. Office of Government Ethics, OGE Form 278-T periodic transaction report, Donald J. Trump (filed November 1, 2026) <https://extapps2.oge.gov/201/Presiden.nsf/20A6220DE9740AF085258EB400334364/%24FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf>
+- OpenAI, 'Continuously hardening ChatGPT Atlas against prompt injection attacks' (Dec 22, 2025) <https://openai.com/index/hardening-atlas-against-prompt-injection/>
+- OpenAI, 'OpenAI raises $122 billion to accelerate the next phase of AI' (Mar 31, 2026) <https://openai.com/index/accelerating-the-next-phase-ai/>
+- Bender, Gebru, McMillan-Major and Shmitchell, 'On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?' (FAccT '21), CC BY 4.0 <https://s10251.pcdn.co/pdf/2021-bender-parrots.pdf>
+- Afshar et al., 'A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being', NEJM AI (2025), via PubMed Central <https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090/>
+- Raine v. OpenAI, Complaint, San Francisco Superior Court CGC-25-628528 (filed Aug 26, 2025) <https://business.cch.com/plsd/RainevOpenAI-Complaint.pdf>
+- Anthropic, PBC, Form S-1/A Amendment No. 3 (filed Nov 2026) <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm>
+- Leopold Aschenbrenner, 'Situational Awareness: The Decade Ahead', IIIa 'Racing to the Trillion-Dollar Cluster' (June 2024) <https://situational-awareness.ai/wp-content/uploads/2024/06/situationalawareness.pdf>
+- Bruce Schneier, 'NSA Urging Rapid Transition to Post-Quantum Cryptography' (Schneier on Security, Dec 3, 2026) <https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html>
+- Storch v. Hegseth, No. 25-cv-415 (ACR), Memorandum Opinion (D.D.C., September 24, 2025), via govinfo.gov <https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00415/pdf/USCOURTS-dcd-1_25-cv-00415-0.pdf>
+- Tech Influence Watch, 'Leading the Future network' (influence.citationneeded.news) <https://influence.citationneeded.news/2026/networks/leading-the-future>
+- Alon, Bloom, Gowers, Litt, Sawin, Shankar, Tsimerman, Wang and Wood, 'Remarks on the disproof of the unit distance conjecture' (PDF hosted by OpenAI, May 2026) <https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf>
+- USAspending.gov, Contract Summary: Delivery Order 70CTD022FR0000170 to Palantir Technologies Inc. (Department of Homeland Security) <https://www.usaspending.gov/award/CONT_AWD_70CTD022FR0000170_7012_GS35F0086U_4730>
+- Zhipu (Knowledge Atlas Technology), Global Offering prospectus, Chinese and English versions (HKEX, Dec 30, 2025), risk factors p. 50 <https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf>
+- Ed Zitron, 'About Where's Your Ed At' (wheresyoured.at) <https://www.wheresyoured.at/about/>
+- Ed Zitron, Where's Your Ed At (newsletter home page) <https://www.wheresyoured.at/>
+- Ed Zitron, 'What Happens If OpenAI Dies?' (Where's Your Ed At, Aug 18, 2026) <https://www.wheresyoured.at/what-happens-if-openai-dies/>
 - PBS News, "Children die after USAID funding cuts end lifeline for displaced communities fleeing violence", Taiwo Adebayo, Associated Press, May 16 2025; photo: Audu Marte / AFP via Getty Images (file photo) <https://www.pbs.org/newshour/world/children-die-after-usaid-funding-cuts-end-lifeline-for-displaced-communities-fleeing-violence>
 - U.Today, Feb 21 2025, https://u.today/elon-musk-brings-back-dogefather-moniker
 - ProPublica, Dec 15 2025, 'Trump Officials Celebrated With Cake After Slashing Aid. Then People Died of Cholera.' <https://www.propublica.org/article/usaid-cholera-deaths-trump-humanitarian-aid-cuts-south-sudan>
 - Matthew Prince (@eastdakota) on X, Dec 2 2026 (9:25 PM) <https://x.com/eastdakota/status/2128329678633287903>
+- Matthew Prince (@eastdakota) on X, Dec 3 2026 (since deleted); image: AOL, Cloudflare CEO's X post (images via X/@Matthew Prince) <https://x.com/eastdakota/status/2128334047273480583>
 - Matthew Prince (@eastdakota) on X, Dec 2 2026 (9:41 PM, replying to @dwjorgeb); embed capture <https://x.com/eastdakota/status/2128333858798186982>
-- American Banker, https://www.americanbanker.com/news/amazons-vibe-coding-went-awry-there-are-lessons-for-bankers
+- E&E News by POLITICO <https://www.eenews.net/articles/georgia-residents-seethe-over-30m-gallons-of-missing-water/>
+- Posts on X by Matt Binder, Aric Toler and @esjesjesj, May 14, 2025, showing Grok's replies <https://x.com/esjesjesj/status/1922727729658474553>
 - Dario Amodei, https://darioamodei.com/post/we-must-pace-the-frontier
 - Dario Amodei, https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2
 - ARC Prize, https://arcprize.org/leaderboard
@@ -111,7 +183,6 @@ Credits for the footage, photos and music in the video. The sources for its clai
 - Claroty, https://claroty.com/team82/research/firmware-to-root-in-30-minutes-how-ai-is-changing-threat-intelligence
 - Cloudflare (JP Aumasson, Mari Galicer, Sharon Goldberg, John Graham-Cumming), https://blog.cloudflare.com/project-quantum-leap/
 - CNN, "Exclusive: Huang held a high-level security clearance between 2019 and earlier this year, sources say" (Dec 3, 2026; captured via the Internet Archive) <https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019>
-- Futurism, https://futurism.com/the-byte/amazon-ai-aws-outages
 - Hugging Face, https://huggingface.co/blog/security-incident-july-2026
 - Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities, ONCD/NSA/CISA, Dec 2, 2026 (cisa.gov) <https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities>
 - Joel Becker et al. (arXiv), https://arxiv.org/abs/2507.09089
@@ -124,25 +195,242 @@ Credits for the footage, photos and music in the video. The sources for its clai
 - Fortune, Sept 2, 2025: Peter Thiel is delivering 4 private sold-out lectures at a club in San Francisco, about the Antichrist <https://fortune.com/2025/09/02/peter-thiel-antichrist-lectures-commonwealth-club-san-francisco-acts-17-collective-rene-girard/>
 - TNW (The Next Web), https://thenextweb.com/news/situational-awareness-aschenbrenner-citadel-ai-losses
 - Ed Zitron, @edzitron.com on Bluesky, Dec 4 2026; quoting The Wall Street Journal via Techmeme <https://bsky.app/profile/edzitron.com>
+- CNBC, https://www.cnbc.com/2026/11/08/jensen-huang-nvidia-china-spy-congress.html
 - Euronews, https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography
 - NPR, https://www.npr.org/2025/12/12/nx-s1-5631823/david-sacks-ai-advisor-investment-conflicts
 - Mississippi Free Press, https://www.mississippifreepress.org/?p=365785
+- Grok, https://x.com/grok/status/1943916977481036128
+- SpaceX Super Intelligence, https://x.com/xai/status/1923183620606619649
 - HomeFronts, 'The Anti-AI Revolution Has Begun.' <https://www.youtube.com/watch?v=_AK7q5BZsf0>
 - Kyla Scanlon, 'What Happens to the AI Economy When Trust Runs Out?' <https://www.youtube.com/watch?v=n2MmLSC1FtY>
 
 ## Memes and logos
 
+- Z.ai <https://commons.wikimedia.org/wiki/File:Z.ai_(company_logo).svg>
 - Left Exit 12 meme template (imgflip), relettered
+- Meme, author unknown
+- Amazon.com, Inc., https://commons.wikimedia.org/wiki/File:Amazon_logo.svg
+- Anthropic, https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg
+- Google LLC, https://commons.wikimedia.org/wiki/File:Google_2015_logo.svg
+- Meta Platforms, https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg
+- Microsoft, https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg
+- Nvidia, https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg
+- OpenAI, https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg
+- Oracle Corporation, https://commons.wikimedia.org/wiki/File:Oracle_logo.svg
+- X.AI Corp., https://commons.wikimedia.org/wiki/File:XAI-Logo.svg
+- Nolen Royalty (eieio.games), 'Marc Andreessen Egg Game' <https://eieio.games/blog/marc-andreessen-egg-game/>
 - Colin Fraser, @colin-fraser.net on Bluesky, Dec 3 2026 <https://bsky.app/profile/colin-fraser.net>
 - RackaRacka, "FBI open up (ORIGINAL)", YouTube, 2016: https://www.youtube.com/watch?v=c46_iL2QqOE
-
-## Other
-
-- Image by the author; roster photos per the credits page
+- Megamind (DreamWorks Animation); 'No Bitches?' meme template (Know Your Meme: https://knowyourmeme.com/memes/no-bitches) <https://imgflip.com/meme/371619279/Megamind-no-bitches>
+- "So no head?" Vine by Saige (2016), via YouTube: https://www.youtube.com/watch?v=Z5Kk1ZUryhg
 
 News footage, headlines and photos are used in short excerpts for commentary and criticism.
+
+Some outside clips are shown sped up (marked with a fast-forward badge); the speakers' words are unchanged.
 
 ## Thumbnail
 
 - Thumbnail: "Burning dumpster at George Floyd protests in Washington DC, Lafayette Square" by Rosa Pineda, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Burning_dumpster_at_George_Floyd_protests_in_Washington_DC,_Lafayette_Square.jpg (adapted; the thumbnail is shared under CC BY-SA 4.0). "Dumpster Fire" by Ben Watts, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Dumpster_Fire_(4088047046).jpg. "Garbage" by Pedro Ribeiro Simões, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Garbage_(50013997961).jpg. Stock body by Lara Jameson (Pexels). Heads from NYT DealBook Summit and CBS Sunday Morning interview frames; headlines from Euronews, NPR, TNW, CNBC and Mississippi Free Press.
+
+## Built on
+
+- The PrimeTime: "what are you doing Anthropic" (https://www.youtube.com/watch?v=kNIPpllmFm4) - footage we showed
+- Linus Tech Tips (2010 video "NVIDIA GeForce GTX 580 & SLI MSI & EVGA Graphics Card Video Review") (https://www.youtube.com/watch?v=FEZRaOddTw4) - footage we showed
+- Mixkit (contributor per the Mixkit page) (https://mixkit.co/free-stock-video/long-hallway-in-data-center-23219/) - footage we showed
+- Mixkit (contributor per the Mixkit page) (https://mixkit.co/free-stock-video/data-center-at-night-24033/) - footage we showed
+- Reuters (https://www.youtube.com/watch?v=gdw1ZYzSxLM) - footage we showed
+- U.S. Senate Committee on Banking, Housing, and Urban Affairs (https://www.banking.senate.gov/hearings) - art or an image we showed
+- Singapore Ministry of Home Affairs (https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/) - art or an image we showed
+- The New York Times (https://gvwire.com/2026/10/29/nvidia-chief-seen-as-target-of-chinese-spy-plot/) - art or an image we showed
+- Reuters (https://www.dawn.com/news/1888233) - art or an image we showed
+- Z.ai (https://commons.wikimedia.org/wiki/File:Z.ai_(company_logo).svg) - art or an image we showed
+- Left Exit 12 meme template (imgflip), relettered - art or an image we showed
+- The White House (Daniel Torok) (https://commons.wikimedia.org/wiki/File:P20251119DT-0046.jpg) - art or an image we showed
+- Stephen Voss (YouTube) (https://www.youtube.com/watch?v=fUiI03X6DQc) - footage we showed
+- Dronespeare (YouTube) (https://www.youtube.com/watch?v=DKOeuLcfNYA) - footage we showed
+- Jonathan Vanian, CNBC (via NBC New York), 2025-06-30 (https://www.nbcnewyork.com/news/business/money-report/mark-zuckerberg-announces-creation-of-meta-superintelligence-labs-read-the-memo/6320911/) - art or an image we showed
+- United States Department of Commerce (https://commons.wikimedia.org/wiki/File:Howard_Lutnick_with_Maro%C5%A1_%C5%A0ef%C4%8Dovi%C4%8D_(2026)_01.jpg) - art or an image we showed
+- OpenAI (https://www.youtube.com/watch?v=0Uu_VJeVVfo) - footage we showed
+- Geoffrey Hinton on BBC Newsnight (https://www.youtube.com/watch?v=IZMjJGi4YhI) - footage we showed
+- Jensen Huang at the World Governments Summit 2024 (https://www.youtube.com/watch?v=8Pm2xEViNIo) - footage we showed
+- U.S. Senate Committee on Banking, Housing, and Urban Affairs (https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) - footage we showed
+- Linus Tech Tips (WAN Show) (https://www.youtube.com/watch?v=Luz82RG5PqA) - footage we showed
+- Nautilus (Gary Marcus interview) (https://www.youtube.com/watch?v=ARdeYZk_I8U) - footage we showed
+- Mehr News Agency (annotation: this project) (https://twitter.com/Easybakeovensz/status/2030700313267540435) - footage we showed
+- Mehr News Agency, via PBS NewsHour (https://www.youtube.com/watch?v=Ud-8AQQlIWk) - footage we showed
+- Elon Musk at VivaTech 2023 (Sky News feed) (https://www.youtube.com/watch?v=tMdFGrnp5XI) - footage we showed
+- PBS NewsHour (AP) (https://www.youtube.com/watch?v=T9q_udkpymM) - footage we showed
+- The New York Times (DealBook Summit) (https://www.youtube.com/watch?v=zWeT91uH7LI) - footage we showed
+- Ed Zitron on The Majority Report w/ Sam Seder (https://www.youtube.com/watch?v=8_2nB68Ruig) - footage we showed
+- U.Today (Gamza Khanzadaev) (https://u.today/elon-musk-brings-back-dogefather-moniker) - art or an image we showed
+- ProPublica (https://www.propublica.org/article/usaid-cholera-deaths-trump-humanitarian-aid-cuts-south-sudan) - art or an image we showed
+- Amazon.com, Inc. (https://commons.wikimedia.org/wiki/File:Amazon_logo.svg) - art or an image we showed
+- Anthropic (https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg) - art or an image we showed
+- Google LLC (https://commons.wikimedia.org/wiki/File:Google_2015_logo.svg) - art or an image we showed
+- Meta Platforms (https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg) - art or an image we showed
+- Microsoft (https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg) - art or an image we showed
+- Nvidia (https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg) - art or an image we showed
+- OpenAI (https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg) - art or an image we showed
+- Oracle Corporation (https://commons.wikimedia.org/wiki/File:Oracle_logo.svg) - art or an image we showed
+- X.AI Corp. (https://commons.wikimedia.org/wiki/File:XAI-Logo.svg) - art or an image we showed
+- RackaRacka (https://www.youtube.com/watch?v=c46_iL2QqOE) - art or an image we showed
+- U.S. Senate Committee on Banking, Housing, and Urban Affairs (https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) - art or an image we showed
+- Mohammad MohseniFar for Foreign Policy (https://foreignpolicy.com/2026/04/03/minab-school-strike-iran-war-children-lost/) - art or an image we showed
+- Eric Shelton / Mississippi Today (republished by Canary Media) (https://www.canarymedia.com/articles/data-centers/elon-musk-xai-unpermitted-generators) - art or an image we showed
+- Matthew Prince (@eastdakota) on X (https://x.com/eastdakota/status/2128329678633287903) - art or an image we showed
+- Matthew Prince (@eastdakota) on X; image via AOL (https://x.com/eastdakota/status/2128334047273480583) - art or an image we showed
+- Matthew Prince (@eastdakota) on X (https://x.com/eastdakota/status/2128333858798186982) - art or an image we showed
+- The New York Times (DealBook Summit) (https://www.youtube.com/watch?v=J5EA7QeBm8k&t=503s) - art or an image we showed
+- CBS Sunday Morning (https://www.youtube.com/watch?v=hQR_VJF6ukk&t=315s) - art or an image we showed
+- Yahoo Finance (https://www.youtube.com/watch?v=7WWndQdjG90&t=1396s) - art or an image we showed
+- Dwarkesh Patel (https://www.youtube.com/watch?v=zdbVtZIn9IM&t=3609s) - art or an image we showed
+- Democracy Now! (https://www.youtube.com/watch?v=XqxbWdJ51K0&t=348s) - art or an image we showed
+- Invest Like The Best (https://www.youtube.com/watch?v=ID27juNvAfc&t=634s) - art or an image we showed
+- Milken Institute (https://www.youtube.com/watch?v=dUFis1dte14&t=786s) - art or an image we showed
+- Unusual Whales (https://www.youtube.com/watch?v=LaYetjSjGho&t=636s) - art or an image we showed
+- Joint Congressional Committee on Inaugural Ceremonies (via Wikimedia Commons) (https://commons.wikimedia.org/wiki/File:Elon_Musk%27s_Speech_at_the_60th_Presidential_Inauguration_Ceremony.webm) - art or an image we showed
+- All-In Podcast (https://www.youtube.com/watch?v=G5w7EyF-aFQ&t=742s) - art or an image we showed
+- CBS News (https://www.youtube.com/watch?v=8ox3tcrUpAc&t=496s) - art or an image we showed
+- Blackstone (https://www.youtube.com/watch?v=KSILOEIGvkw&t=511s) - art or an image we showed
+- Interesting Times with Ross Douthat (NYT) (https://www.youtube.com/watch?v=vV7YgnPUxcU&t=2311s) - art or an image we showed
+- The Weekly Show with Jon Stewart (https://www.youtube.com/watch?v=3sDzlv-VI2U&t=932s) - art or an image we showed
+- Dario Amodei (https://darioamodei.com/post/we-must-pace-the-frontier) - art or an image we showed
+- Dario Amodei (https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2) - art or an image we showed
+- ARC Prize (https://arcprize.org/leaderboard) - art or an image we showed
+- ARC Prize (https://arcprize.org/arc-agi) - art or an image we showed
+- ARC Prize (https://arcprize.org/arc-agi/3) - art or an image we showed
+- ARC Prize (https://arcprize.org/blog/arc-prize-2026-results-analysis) - art or an image we showed
+- Arena (agent leaderboard) (https://arena.ai/leaderboard) - art or an image we showed
+- Arena (LMArena) (https://arena.ai/leaderboard/text) - art or an image we showed
+- CISA (http://www.cisa.gov/resources-tools/resources/us-government-partners-urge-hardening-industrial-refrigeration-and-cold-chain-monitoring-systems) - art or an image we showed
+- Claroty (https://claroty.com/team82/research/firmware-to-root-in-30-minutes-how-ai-is-changing-threat-intelligence) - art or an image we showed
+- Cloudflare (JP Aumasson, Mari Galicer, Sharon Goldberg, John Graham-Cumming) (https://blog.cloudflare.com/project-quantum-leap/) - art or an image we showed
+- Hugging Face (https://huggingface.co/blog/security-incident-july-2026) - art or an image we showed
+- ONCD, NSA and CISA (joint statement) (https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) - art or an image we showed
+- CISA (https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) - art or an image we showed
+- Joel Becker et al. (arXiv) (https://arxiv.org/abs/2507.09089) - art or an image we showed
+- NVIDIA Corporation (SEC filing) (https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) - art or an image we showed
+- OPB (https://www.opb.org/article/2026/08/27/ndas-are-hiding-data-center-deals-drawing-ire-from-locals-and-attention-from-lawmakers/) - art or an image we showed
+- OpenAI (https://openai.com/index/accelerating-the-next-phase-ai/) - art or an image we showed
+- OpenAI (https://openai.com/index/hugging-face-model-evaluation-security-incident/) - art or an image we showed
+- Politico (https://web.archive.org/web/2026/https://www.politico.com/news/2026/05/08/georgia-data-centers-water-00909988) - art or an image we showed
+- POLITICO / E&E News (Arianna Skibell) (https://www.politico.com/news/2026/05/08/georgia-data-centers-water-00909988) - art or an image we showed
+- Politico (https://www.politico.com/news/2026/05/08/georgia-data-centers-water-00909988) - art or an image we showed
+- AFP (via CTV News) (https://www.ctvnews.ca/world/article/tech-billionaire-thiel-says-greta-thunberg-servant-of-antichrist/) - art or an image we showed
+- TNW (The Next Web) (https://thenextweb.com/news/situational-awareness-aschenbrenner-citadel-ai-losses) - art or an image we showed
+- kaboompics (Pexels) (https://www.pexels.com/photo/holes-on-the-shooting-target-5202417/) - art or an image we showed
+- Pexels contributor (photo 39903142; name not retrievable, Pexels blocks automated page fetch) (https://www.pexels.com/photo/lineup-of-modern-smartphones-on-display-39903142/) - art or an image we showed
+- iddea photo (Pexels) (https://www.pexels.com/photo/well-organized-garage-workshop-with-tools-29286299/) - art or an image we showed
+- CNBC (https://www.cnbc.com/2026/11/08/jensen-huang-nvidia-china-spy-congress.html) - art or an image we showed
+- Euronews (https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography) - art or an image we showed
+- New Hampshire Public Radio (https://www.nhpr.org/2025-12-12/trump-tech-adviser-david-sacks-under-fire-over-vast-ai-investments) - art or an image we showed
+- NPR (https://www.npr.org/2025/12/12/nx-s1-5631823/david-sacks-ai-advisor-investment-conflicts) - art or an image we showed
+- New Hampshire Public Radio (https://web.archive.org/web/2025id_/https://www.nhpr.org/2025-12-12/trump-tech-adviser-david-sacks-under-fire-over-vast-ai-investments) - art or an image we showed
+- Mississippi Free Press (https://www.mississippifreepress.org/?p=365785) - art or an image we showed
+- Elektrobear: "the internet is a series of tubes (Elektrobear song pack; music bed)" - footage we showed
+- Elektrobear: "astral house (Elektrobear song pack; music bed)" - footage we showed
+- Elektrobear: "liquid horizon (Elektrobear song pack; music bed)" - footage we showed
+- Elektrobear: "lobby time (Elektrobear song pack; music bed)" - footage we showed
+- Elektrobear: "protoboard (Elektrobear song pack; music bed)" - footage we showed
+- Elektrobear: "research materials (Elektrobear song pack; music bed)" - footage we showed
+- Rosa Pineda: "Burning dumpster at George Floyd protests in Washington DC, Lafayette Square" (https://commons.wikimedia.org/wiki/File:Burning_dumpster_at_George_Floyd_protests_in_Washington_DC,_Lafayette_Square.jpg) - art or an image we showed
+- Ben Watts: "Dumpster Fire" (https://commons.wikimedia.org/wiki/File:Dumpster_Fire_(4088047046).jpg) - art or an image we showed
+- Pedro Ribeiro Simões: "Garbage" (https://commons.wikimedia.org/wiki/File:Garbage_(50013997961).jpg) - art or an image we showed
+- Lara Jameson: "Man in blue suit holding white ceramic mug" (https://www.pexels.com/photo/man-in-blue-suit-holding-white-ceramic-mug-9363139/) - art or an image we showed
+- The New York Times (DealBook Summit) (https://www.youtube.com/watch?v=J5EA7QeBm8k) - art or an image we showed
+- CBS Sunday Morning (https://www.youtube.com/watch?v=hQR_VJF6ukk) - art or an image we showed
+- Kif Leswing (CNBC, hosted at NBC News) (https://www.nbcnews.com/news/world/us-curbs-export-ai-chips-nvidia-h800-china-rcna120976) - art or an image we showed
+- Daniel Kokotajlo and Eli Lifland (AI Futures Project), on LessWrong (https://www.lesswrong.com/posts/JYGeAAh92hAwvseFk/grading-ai-2027-s-2025-predictions) - footage we showed
+- Sam Altman (https://blog.samaltman.com/the-gentle-singularity) - footage we showed
+- Anthropic and OpenAI (joint statement) (https://www.anthropic.com/news/joint-statement-cryptography) - footage we showed
+- Anthropic (https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf) - footage we showed
+- The Associated Press (via WRDW 12 On Your Side) (https://www.wrdw.com/2026/11/19/im-not-sure-what-maga-means-elon-musk-backs-away-trumps-brand-after-gops-midterm-defeats/) - footage we showed
+- The Associated Press (via WRDW 12 On Your Side) (https://www.wrdw.com/2026/11/19/im-not-sure-what-maga-means-elon-musk-backs-away-trumps-brand-after-gops-midterm-defeats/) - art or an image we showed
+- ARC Prize Foundation (https://arxiv.org/abs/2603.24621) - footage we showed
+- Rose Horowitch (The Atlantic); illustration by Masha Krasnova-Shabaeva (https://www.theatlantic.com/magazine/archive/2024/11/the-elite-college-students-who-cant-read-books/679945/) - footage we showed
+- Hugging Face; OpenAI; Axios (https://openai.com/index/hugging-face-model-evaluation-security-incident/) - footage we showed
+- BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-claims-of-claude-ai-automated-cyberattacks-met-with-doubt/) - footage we showed
+- Ben Bartenstein and Krishna Karra (Bloomberg) (https://www.bloomberg.com/graphics/2026-iran-school-attack/) - footage we showed
+- Olivia Fishlow, Silas Brown and others (Bloomberg), syndicated by WealthManagement.com (https://www.wealthmanagement.com/alternative-investments/blue-owl-anxiety-rattles-1-8-trillion-private-credit-market) - footage we showed
+- CBS News (https://www.cbsnews.com/news/judge-government-watchdogs-inspector-generals-fired-by-trump/) - footage we showed
+- CBS News (Face the Nation) (https://www.cbsnews.com/news/shyam-sankar-chief-technology-officer-palantir-face-the-nation-transcript-10-11-2026/) - footage we showed
+- Alphabet Inc.; Meta Platforms, Inc. (Form 10-Q filings) (https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm) - footage we showed
+- Damien Charlotin (https://www.damiencharlotin.com/hallucinations/) - footage we showed
+- Kelly Hong, Anton Troynikov, Jeff Huber (Chroma) (https://www.trychroma.com/research/context-rot) - footage we showed
+- Chrome Security Team (Google) (https://blog.google/security/keeping-https-connections-safe-in-chrome/) - footage we showed
+- Cybersecurity and Infrastructure Security Agency (CISA) (https://www.cisa.gov/about/leadership/nick-andersen) - footage we showed
+- Hugh Son (CNBC) (https://www.cnbc.com/2026/07/31/leopold-aschenbrenner-situational-awareness-fund-fire-sale.html) - footage we showed
+- DAIR Institute (https://dair-institute.org/press-release) - footage we showed
+- U.S. Department of Defense (https://www.defense.gov/News/Contracts/Contract/Article/3790490/) - footage we showed
+- Amazon Frontier Model Research (Amazon News) (https://www.aboutamazon.com/amazon-ergo) - footage we showed
+- Federal Election Commission (https://www.fec.gov/data/receipts/?committee_id=C00916114&contributor_name=andreessen&contributor_name=horowitz) - footage we showed
+- Federal Open Market Committee (Federal Reserve Board) (https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm) - footage we showed
+- Beatrice Nolan (Fortune) (https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/) - footage we showed
+- Sharon Goldman (Fortune) (https://fortune.com/2025/10/08/leopold-aschenbrenner-openai-ftx-1-5-billion-hedge-fund-situational-awareness) - footage we showed
+- Futurism (citing the Financial Times) (https://futurism.com/the-byte/amazon-ai-aws-outages) - footage we showed
+- U.S. District Court, Middle District of Florida (https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.115.0.pdf) - footage we showed
+- Good Jobs First (https://goodjobsfirst.org/wp-content/uploads/2026/04/Data-Center-Tax-Abatements-Why-States-and-Localities-Must-Disclose-These-Soaring-Revenue-Losses.pdf) - footage we showed
+- Katja Grace, John Salvatier, Allan Dafoe, Baobao Zhang, Owain Evans (https://arxiv.org/abs/1705.08807) - footage we showed
+- Reuters (via The Standard, Hong Kong); Central News Agency (Taiwan) (https://www.thestandard.com.hk/innovation/article/347673/Nvidia-chips-pile-up-in-Hong-Kong-as-China-withholds-import-approval) - footage we showed
+- Help Net Security (https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools) - footage we showed
+- House Foreign Affairs Committee Democrats (Rep. Gregory W. Meeks) (https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-publication-of-jensen-huang-transcribed-interview/) - footage we showed
+- Hoover Institution (Uncommon Knowledge with Peter Robinson) (https://www.hoover.org/research/apocalypse-now-peter-thiel-ancient-prophecies-and-modern-tech) - footage we showed
+- House Select Committee on the CCP (press release) (https://chinaselectcommittee.house.gov/media/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress) - footage we showed
+- FBI Internet Crime Complaint Center (https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) - footage we showed
+- Jasper Dekoninck, Nikola Jovanović, Chenhao Sun, Martin Vechev (MathArena, SRI Lab ETH Zurich and INSAIT) (https://matharena.ai/putnam/) - footage we showed
+- Dwarkesh Patel (podcast transcript); Ana Altchek (Business Insider) (https://www.dwarkesh.com/p/leopold-aschenbrenner) - footage we showed
+- Illan Ireland (Mississippi Free Press) (https://www.mississippifreepress.org/?p=365785) - footage we showed
+- Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond (NBER) (https://www.nber.org/system/files/working_papers/w31161/w31161.pdf) - footage we showed
+- Bobby Allyn (NPR) (https://www.npr.org/2025/12/12/nx-s1-5631823/david-sacks-ai-advisor-investment-conflicts) - footage we showed
+- OpenAI (https://openai.com/index/hardening-atlas-against-prompt-injection/) - footage we showed
+- Afshar et al., NEJM AI (author manuscript on PubMed Central) (https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090/) - footage we showed
+- Superior Court of California, County of San Francisco (complaint filed by Edelson PC and Tech Justice Law Project) (https://business.cch.com/plsd/RainevOpenAI-Complaint.pdf) - footage we showed
+- Reuters (James Pearson et al.), syndicated by Geo News (https://www.reuters.com/investigations/bombed-iranian-girls-school-had-vivid-website-yearslong-online-presence-2026-03-12/) - footage we showed
+- Anthropic, PBC (Form S-1/A) (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) - footage we showed
+- Leopold Aschenbrenner (https://situational-awareness.ai/wp-content/uploads/2024/06/situationalawareness.pdf) - footage we showed
+- Bruce Schneier (Schneier on Security) (https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) - footage we showed
+- U.S. District Court for the District of Columbia (Judge Ana C. Reyes) (https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-00415/pdf/USCOURTS-dcd-1_25-cv-00415-0.pdf) - footage we showed
+- Molly White (Tech Influence Watch, a Citation Needed project) (https://influence.citationneeded.news/2026/networks/leading-the-future) - footage we showed
+- Noga Alon, Thomas F. Bloom, W. T. Gowers, Daniel Litt, Will Sawin, Arul Shankar, Jacob Tsimerman, Victor Wang, Melanie Matchett Wood (https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf) - footage we showed
+- USAspending.gov (U.S. Treasury) (https://www.usaspending.gov/award/CONT_AWD_70CTD022FR0000170_7012_GS35F0086U_4730) - footage we showed
+- Knowledge Atlas Technology (Zhipu) Global Offering prospectus (Chinese version) via HKEX (https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf) - footage we showed
+- Taiwo Adebayo, Associated Press, on PBS News (photo: Audu Marte / AFP via Getty Images) (https://www.pbs.org/newshour/world/children-die-after-usaid-funding-cuts-end-lifeline-for-displaced-communities-fleeing-violence) - art or an image we showed
+- Nolen Royalty (@itseieio) (https://eieio.games/blog/marc-andreessen-egg-game/) - art or an image we showed
+- Megamind (DreamWorks Animation, 2010); 'Megamind no bitches' template via imgflip (https://imgflip.com/meme/371619279/Megamind-no-bitches) - art or an image we showed
+- Saige (original Vine, June 23, 2016); YouTube repost by JC Lastname (https://www.youtube.com/watch?v=Z5Kk1ZUryhg) - art or an image we showed
+- Oklo (https://cdn.sanity.io/images/lxzjf5ub/production/b6d5c09d96713b7ffc44e17230f7ceca0e59ba15-3840x3480.png) - art or an image we showed
+- The Citizen (Fayette County, GA); no photographer credit printed on the page (https://thecitizen.com/2026/05/11/behind-fayettes-qts-water-controversy-a-missed-meter-8000-workers-and-a-massive-construction-project/) - art or an image we showed
+- E&E News by POLITICO (Arianna Skibell) (https://www.eenews.net/articles/georgia-residents-seethe-over-30m-gallons-of-missing-water/) - art or an image we showed
+- Matt Binder (@MattBinder), Aric Toler (@AricToler), @esjesjesj on X; replies by Grok (xAI) (https://x.com/esjesjesj/status/1922727729658474553) - footage we showed
+- Astrid Stawiarz/Getty Images (via Fox Business) (https://www.foxbusiness.com/business-leaders/who-is-michael-burry) - art or an image we showed
+- CNN (Natasha Bertrand, Kylie Atwood, Zachary Cohen, Davis Winkle) (https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) - art or an image we showed
+- j j (https://commons.wikimedia.org/wiki/File:Poubelles_(20998236468).jpg) - art or an image we showed
+- Hassocks5489 (https://commons.wikimedia.org/wiki/File:June_2013_Bin_Strike_in_Brighton_and_Hove_(Street_Bin_at_Eaton_Gardens,_Hove)_(1).JPG) - art or an image we showed
+- Grok (https://x.com/grok/status/1943916977481036128) - art or an image we showed
+- Aric Toler (https://x.com/AricToler/status/1922702822568513702) - art or an image we showed
+- Aric Toler (https://x.com/AricToler/status/1922704455339794530) - art or an image we showed
+- evan loves worf (https://x.com/esjesjesj/status/1922727729658474553) - art or an image we showed
+- Matt Binder (https://x.com/MattBinder/status/1922713839566561313) - art or an image we showed
+- SpaceX Super Intelligence (https://x.com/xai/status/1923183620606619649) - art or an image we showed
+- HomeFronts (YouTube) (https://www.youtube.com/watch?v=_AK7q5BZsf0) - art or an image we showed
+- Kyla Scanlon (YouTube) (https://www.youtube.com/watch?v=n2MmLSC1FtY) - art or an image we showed
+- unknown (meme supplied by Mica) - art or an image we showed
+- Forbes (West Wing, Sep 29 2026) (https://www.youtube.com/watch?v=7pQJvTrnzhc) - footage we showed
+- Dwarkesh Patel (interview); supercut by shawnfromportland (https://www.youtube.com/watch?v=5PG6kVu0yn8) - footage we showed
+- Patrick Boyle (https://www.youtube.com/watch?v=rE75WvOtcu8) - footage we showed
+- Sen. Ron Wyden (video of the Senate Intelligence Committee hearing, March 12, 2013) (https://www.youtube.com/watch?v=QwiUVUJmGjs) - footage we showed
+- POLITICO (YouTube) (https://www.youtube.com/watch?v=qNS8iaRu7P0) - footage we showed
+- Interesting Times (https://www.youtube.com/watch?v=vV7YgnPUxcU) - footage we showed
+- American Banker (https://www.americanbanker.com/news/amazons-vibe-coding-went-awry-there-are-lessons-for-bankers) - footage we showed
+- U.S. Office of Government Ethics (filer: Donald J. Trump) (https://extapps2.oge.gov/201/Presiden.nsf/20A6220DE9740AF085258EB400334364/%24FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf) - footage we showed
+- Colin Fraser (@colin-fraser.net, Bluesky) (https://bsky.app/profile/colin-fraser.net) - art or an image we showed
+- Marc Benioff (https://x.com/Benioff/status/1992726929204760661) - art or an image we showed
+- CBS News (Josh Boswell) (https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/) - art or an image we showed
+- Fortune (Dave Smith) (https://fortune.com/2025/09/02/peter-thiel-antichrist-lectures-commonwealth-club-san-francisco-acts-17-collective-rene-girard/) - art or an image we showed
+- Ed Zitron (@edzitron.com, Bluesky) (https://bsky.app/profile/edzitron.com) - art or an image we showed
+- Georgia Environmental Protection Division (https://enfo.gaepd.org/Details/75540) - footage we showed
+- Gary Marcus (arXiv) (https://arxiv.org/pdf/1801.00631) - footage we showed
+- Ed Zitron (Where's Your Ed At) (https://www.wheresyoured.at/about/) - footage we showed
+- Ed Zitron (Where's Your Ed At) (https://www.wheresyoured.at/) - footage we showed
+- Ed Zitron (Where's Your Ed At) (https://www.wheresyoured.at/what-happens-if-openai-dies/) - footage we showed
 
