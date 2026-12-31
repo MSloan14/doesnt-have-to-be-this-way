@@ -1,0 +1,829 @@
+# Is Gen Alpha Cooked?: credits
+
+Credits for the footage, photos and music in the video. The sources for its claims are on the [sources](sources.md) page.
+
+## Music
+
+- "astral house" by Elektrobear (https://moonanagames.itch.io/80-songs-pack)
+- "circuit breaker" by Elektrobear (https://moonanagames.itch.io/80-songs-pack)
+- "getting there" by Elektrobear (https://moonanagames.itch.io/80-songs-pack)
+- "going up the stairs corridor" by Elektrobear (https://moonanagames.itch.io/81-song-pack)
+- "lobby time" by Elektrobear (https://moonanagames.itch.io/80-songs-pack)
+- "madness" by Elektrobear (https://moonanagames.itch.io/80-songs-pack)
+- "on cardinal hill" by Elektrobear (https://moonanagames.itch.io/81-song-pack)
+- "reawakening" by Elektrobear (https://moonanagames.itch.io/80-songs-pack)
+- "slow down" by Elektrobear (https://moonanagames.itch.io/80-songs-pack)
+- "the internet is a series of tubes" by Elektrobear (https://moonanagames.itch.io/81-song-pack)
+
+## Sound effects
+
+- William Termini, https://commons.wikimedia.org/wiki/File:Dial_up_modem_noises.ogg
+- "Sad Romance (a.k.a. Sad Violin)" by Ji Pyeong Kwon, from Drama Sonatina <https://www.youtube.com/watch?v=ja7JAJNe8a0>
+- Activision (Call of Duty)
+
+## News footage
+
+- Page shown on screen: Common Sense Media, 2011 <https://www.commonsensemedia.org/about-us/news/press-releases/common-sense-media-research-documents-media-use-among-infants-toddlers>
+- Document motion over the Race to the Top Program Executive Summary, US Department of Education, November 2009 <https://web.archive.org/web/2012id_/http://www2.ed.gov/programs/racetothetop/executive-summary.pdf>
+- @reddslym.bsky.social (Bluesky), https://bsky.app/profile/reddslym.bsky.social/post/3mgwyl27eo226
+- source: Principal Ava Is...Not Quite Helpful - Abbott Elementary; uploaded 2021-12-08 <https://www.youtube.com/watch?v=PqWuTK6JkUs>
+- ABC News, https://www.youtube.com/watch?v=8zacJCkpMXc
+- ABC 33/40, https://www.youtube.com/watch?v=h4x-uktTdD4
+- source: Meta reaches $17B settlement with states over teen social media addiction; uploaded 2026-08-26 <https://www.youtube.com/watch?v=Vc2iBs0XnyI>
+- source: Facebook CEO Mark Zuckerberg arrives for Senate hearing; uploaded 2018-04-15 <https://www.youtube.com/watch?v=mATOei-c71c>
+- CBS Evening News, https://www.youtube.com/watch?v=gMzKdDS9IJ4
+- CBS News, https://www.youtube.com/watch?v=LHQHj_Lt4oI
+- CBS Sunday Morning, https://www.youtube.com/watch?v=XkUhA-mu9XM
+- CBS Evening News, https://www.youtube.com/watch?v=U6nYVPnCceg
+- source: Mark Zuckerberg arrives in Los Angeles court ahead of social media trial; uploaded 2026-02-18 <https://www.youtube.com/watch?v=iP46Kwf_Itg>
+- ABC News, https://www.youtube.com/watch?v=f6LtEplj42A
+- source: Bill Gates at the National Conference of State Legislatures (clip 7); uploaded 2009-07-28 <https://www.youtube.com/watch?v=emfZ7CAgbzk>
+- C-SPAN, https://www.youtube.com/watch?v=zSTiLVHs8Nc
+- source: Facebook Whistleblower Frances Haugen Opening Statement; uploaded 2021-10-05 <https://www.youtube.com/watch?v=Lq32sECQ9g8>
+- A/V Geeks 16mm Films, https://www.youtube.com/watch?v=cFbXdp4QtTA
+- Hoover Institution, https://www.youtube.com/watch?v=wK_f-358bVI
+- HuntleyFilmArchives, https://www.youtube.com/watch?v=5WSNZP3eC2U
+- PBS NewsHour, https://www.youtube.com/watch?v=Kt37k2mAXjs
+- KPRC 2 Click2Houston, https://www.youtube.com/watch?v=5JiokOnGRqo
+- source: Meta, YouTube found negligent by L.A. jury in social media addiction trial; uploaded 2026-03-26 <https://www.youtube.com/watch?v=fdz_cbQ7Wt4>
+- source: La Crosse Health Science Academy prepares students for healthcare careers; uploaded 2026-04-15 <https://www.youtube.com/watch?v=0rSEFsNLWKs>
+- Real Time with Bill Maher, https://www.youtube.com/watch?v=mgKnKBdpnKc
+- source: Manchin: I will not vote for Democrats' $3.5 trillion bill; uploaded 2021-09-12 <https://www.youtube.com/watch?v=oWyHK2nMcls>
+- Fox News, https://www.youtube.com/watch?v=h61hhGMe_oA
+- NBC News, https://www.youtube.com/watch?v=phTeUGEYNC0
+- Not Just Bikes, https://www.youtube.com/watch?v=jN7mSXMruEo
+- source: Office Space (1/5) Movie CLIP - Did You Get the Memo? (1999) HD; uploaded 2015-08-11 <https://www.youtube.com/watch?v=jsLUidiYm0w>
+- Jubilee, https://www.youtube.com/watch?v=2c81cbv0SKk
+- CBS News, https://www.youtube.com/watch?v=WIfrMwql6Fo
+- SIX News Australia, https://www.youtube.com/watch?v=tJi0QwGlTTk
+- PBS NewsHour, https://www.youtube.com/watch?v=a2Gc3CUIk0k
+- TBS NEWS DIG Powered by JNN, https://www.youtube.com/watch?v=tIpQpD3J3_w
+- Teacher Therapy, https://www.youtube.com/watch?v=g8RatPvRO-w
+- source: Senate Majority Leader Thune Delivers Remarks on 2026 Farm Bill, 2026 NDAA, and Government Funding; uploaded 2026-12-08 <https://www.youtube.com/watch?v=nBM59jvu-7U>
+- TMJ4 News, https://www.youtube.com/watch?v=55tyzmwVtuE
+- source: Trinity University hosts move-in day for freshman students; uploaded 2022-08-19 <https://www.youtube.com/watch?v=ORadSZxhzso>
+- source: UMOJA - One Student's Restorative Justice Journey in an Umoja Peace Room; uploaded 2019-03-18 <https://www.youtube.com/watch?v=B6inVs4Op8I>
+- WAFB, https://www.youtube.com/watch?v=BtlGsM_fE7g
+- source: The cost of missing school: Why chronic absenteeism matters to every Ohioan; uploaded 2025-09-10 <https://www.youtube.com/watch?v=UB2ZQSo-sSc>
+- source: President Biden Signs the American Rescue Plan; uploaded 2021-03-11 <https://www.youtube.com/watch?v=cLwz03hwD1g>
+- The White House, https://www.youtube.com/watch?v=D3urjiwp_wQ
+- Amazon listings and seller photos: Lunch Money, KESIHAN, Dion Wear; collage by @latenightposter on Twitter, March 28, 2019, via Meme.com, https://www.amazon.com/dp/B0GYGGMS9R
+- Page shown on screen: ByteDance's board page <https://www.bytedance.com/en/corporate-governance>
+- Page shown on screen: Tristan Harris, 2016 essay <http://web.archive.org/web/20180413173245/https://medium.com/thrive-global/how-technology-hijacks-peoples-minds-from-a-magician-and-google-s-design-ethicist-56d62ef5edf3>
+- Page shown on screen: The Texas Tribune, 19 June 2015 <https://www.texastribune.org/2015/06/19/texas-decriminalize-truancy-after-abbott-signs-bil/>
+- Page shown on screen: American Gaming Association, Senate testimony, May 20, 2026 <https://www.commerce.senate.gov/wp-content/uploads/meetings/bddea854-94c8-5ba9-aca1-3920c8e1742b/Bill-Miller-Written-Testimony-Senate-Commerce-Committee.-docx88_58dcc0fb-c533-4a0a-976b-d126a47ece92-1.pdf>
+- Page shown on screen: American Psychiatric Association <https://www.psychiatry.org/patients-families/internet-gaming>
+- Page shown on screen: U.S. Bureau of Labor Statistics, Employment Projections, Table 5.2 <https://www.bls.gov/emp/tables/education-summary.htm>
+- Page shown on screen: Budgets of the U.S. Government, fiscal years 2006, 2007 and 2009 <https://www.govinfo.gov/content/pkg/BUDGET-2006-BUD/pdf/BUDGET-2006-BUD-14.pdf>
+- Page shown on screen: CDC school guidance, 12 Feb 2021 <http://web.archive.org/web/20210214193654/https://www.cdc.gov/coronavirus/2019-ncov/community/schools-childcare/operation-strategy.html>
+- Page shown on screen: EdChoice, What is an Education Savings Account (ESA)? <https://www.edchoice.org/school-choice/education-savings-account/>
+- Page shown on screen: Education Week, The State of Teaching 2026 <https://epe.brightspotcdn.com/63/2d/5eae81dd4311ac100802eb7b2272/2026-edweek-the-state-of-teaching-data-downloadable.pdf>
+- Page shown on screen: Federal Trade Commission, 4 Sept 2019 <https://www.ftc.gov/news-events/news/press-releases/2019/09/google-youtube-will-pay-record-170-million-alleged-violations-childrens-privacy-law>
+- Page shown on screen: Goldwater Institute on ESAs <https://www.goldwaterinstitute.org/arizona-enacts-goldwaters-school-choice-for-all-reform-to-empower-families/>
+- Page shown on screen: Jackson, Wigger and Xiong, NBER Working Paper 24203 (Wayback) <https://web.archive.org/web/20260625011744/https://www.nber.org/system/files/working_papers/w24203/w24203.pdf>
+- Page shown on screen: Meta, What Our Research Really Says About Teen Well-Being and Instagram, 26 Sept 2021 <https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/>
+- Newgrounds, https://web.archive.org/web/20030605192227/http://www.newgrounds.com/
+- Page shown on screen: Roblox Corporation, Form S-1, November 19, 2020 <https://www.sec.gov/Archives/edgar/data/1315098/000119312520298230/d87104ds1.htm>
+- Page shown on screen: Education Scorecard, Harvard and Stanford, May 2026 <https://educationscorecard.org/wp-content/uploads/2026/05/Education_Scorecard_May_2026_Report.pdf>
+- Page shown on screen: TikTok's US joint venture announcement, 23 Jan 2026 <https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en>
+- Page shown on screen: The Wall Street Journal, 14 Sept 2021 (Wayback Machine); photo Hannah Yoon for The Wall Street Journal <http://web.archive.org/web/20210914142339/https://www.wsj.com/articles/facebook-knows-instagram-is-toxic-for-teen-girls-company-documents-show-11631620739>
+- Page shown on screen: CBO Demographic Outlook, January 2026 <https://web.archive.org/web/20261214195121id_/https://www.cbo.gov/system/files/2026-01/61879-Demographic-Outlook.pdf>
+- Page shown on screen: Chicago restorative practices study <https://nber.org/system/files/working_papers/w31675/revisions/w31675.rev0.pdf>
+- Page shown on screen: Guess, Nagler and Tucker, 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6326755/>
+- Page shown on screen: Ayako Kondo, RIETI Discussion Paper 23-E-042, June 2023 <https://www.rieti.go.jp/jp/publications/dp/23e042.pdf>
+- Page shown on screen: Stanford Report, Nov 2019 (Wayback) <https://web.archive.org/web/20250118050758/https://news.stanford.edu/stories/2019/11/high-school-students-unequipped-spot-fake-news>
+- Page shown on screen: MDRC Career Academies evaluation <https://www.mdrc.org/publication/career-academies-long-term-impacts-work-education-and-transitions-adulthood>
+- Page shown on screen: the ASE credential <https://edsurge.com/news/2019-03-08-report-the-credentials-people-get-are-not-always-the-ones-companies-want>
+- Page shown on screen: Autor, Dube and McGrew, NBER Working Paper 31010 (Wayback) <https://web.archive.org/web/20260114153008/https://www.nber.org/papers/w31010>
+- Page shown on screen: the signing, Hamilton, Ohio, 8 Jan 2002 <https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020108-1.html>
+- Page shown on screen: Harvard Youth Poll, 53rd edition, Fall 2026 <https://iop.harvard.edu/youth-poll/latest-poll>
+- Page shown on screen: Oxford Word of the Year 2024 <https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/>
+- Page shown on screen: Budget of the United States Government, FY1988 (OMB, via FRASER) <http://web.archive.org/web/20131016160319/http://fraser.stlouisfed.org/docs/publications/usbudget/bus_1988.pdf>
+- Page shown on screen: Equal Measure for the Aspen Institute, July 2026, on Belfield, Levin and Rosen (2012) <https://www.aspencommunitysolutions.org/wp-content/uploads/2026/07/OYF-ROI-Memo-7.2.26.pdf>
+- Page shown on screen: CDC press briefing transcript, 12 Feb 2021 (Wayback) <http://web.archive.org/web/20210213172838/https://www.cdc.gov/media/releases/2021/t0212-cdc-update-covid-19.html>
+- Page shown on screen: The Washington Post on Gates and Common Core <https://web.archive.org/web/20180106030914/https://www.washingtonpost.com/politics/how-bill-gates-pulled-off-the-swift-common-core-revolution/2014/06/07/a830e32e-ec34-11e3-9f5c-9075d5508f0a_story.html>
+- Page shown on screen: Haugen's written Senate statement, 5 Oct 2021 hearing <https://www.commerce.senate.gov/services/files/FC8A558E-824E-4914-BEDB-3A7B1190BD49>
+- Page shown on screen: House roll call 385, Build Back Better Act, 19 Nov 2021 <https://clerk.house.gov/Votes/2021385>
+- Page shown on screen: Shou Chew to the House, 23 March 2023 <https://docs.house.gov/meetings/IF/IF00/20230323/115519/HHRG-118-IF00-Wstate-ChewS-20230323.pdf>
+- Page shown on screen: Facebook's own 2009 post <https://web.archive.org/web/20121019122717/http://developers.facebook.com/blog/post/2009/10/23/simplifying-the-stream/>
+- Page shown on screen: The Harvard Gazette, May 2022 (interview with Thomas Kane) <https://news.harvard.edu/gazette/story/2022/05/remote-learning-likely-widened-racial-economic-achievement-gap/>
+- Page shown on screen: Hanushek, Hoover Institution, 2025 <https://www.hoover.org/sites/default/files/research/docs/Hanushek_The%20Pandemic%20in%20Perspective_web-250908.pdf>
+- Page shown on screen: IRS, 2021 Child Tax Credit FAQ, Topic A <https://www.irs.gov/credits-deductions/tax-year-2021-filing-season-2022-child-tax-credit-frequently-asked-questions-topic-a-2021-child-tax-credit-basics>
+- Page shown on screen: Joe Manchin, Sept and Dec 2021 <https://transcripts.cnn.com/show/sotu/date/2021-09-12/segment/01>
+- Page shown on screen: Sen. Joe Manchin, 19 Dec 2021 (Wayback) <http://web.archive.org/web/20211220234845/https://www.manchin.senate.gov/newsroom/press-releases/manchin-statement-on-build-back-better-act>
+- Page shown on screen: the Los Angeles verdict <https://www.npr.org/2026/03/25/nx-s1-5746125/meta-google-social-media-addiction-trial>
+- Page shown on screen: TikTok's teen time limit, March 2023 <https://docs.house.gov/meetings/IF/IF00/20230323/115519/HHRG-118-IF00-Wstate-ChewS-20230323.pdf>
+- Page shown on screen: Office of the Texas Governor, 3 May 2025 <https://gov.texas.gov/news/post/governor-abbott-signs-landmark-school-choice-legislation-into-law>
+- Page shown on screen: Maryland's new policy, 2015 <https://wjla.com/news/local/gallery/after-free-range-case-maryland-clarifies-solo-kids-policy-114718>
+- Page shown on screen: the Learning Policy Institute on Arizona's ESAs, 2022-23 <https://learningpolicyinstitute.org/product/understanding-cost-universal-vouchers-report>
+- Page shown on screen: Arizona Secretary of State, See The Money, 2021-22 <https://seethemoney.az.gov/Reporting/Explore#JurisdictionId=0|Page=2|startYear=2021|endYear=2022|IsLessActive=false|ShowOfficeHolder=false|TablePage=1|TableLength=10>
+- Page shown on screen: George H. W. Bush, 17 Oct 1990 <https://www.presidency.ucsb.edu/documents/statement-the-childrens-television-act-1990>
+- Page shown on screen: California repeal, 2025; Tennessee and Vermont, 2026 <https://a26.asmdc.org/sites/a26.asmdc.org/files/2025-10/10-1-2025_ab_461_repealing_truancy_criminal_offense_signed.pdf>
+- Page shown on screen: CBS News/AP, May 26, 2015 <https://www.cbsnews.com/news/free-range-maryland-parents-cleared-one-of-two-cases/>
+- Page shown on screen: CDC survey of parents, 2018 paper <https://pmc.ncbi.nlm.nih.gov/articles/PMC10917142/>
+- Page shown on screen: Children's Online Privacy Protection Act of 1998, 15 U.S.C. ch. 91 (govinfo) <https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap91.htm>
+- Page shown on screen: Congressional Research Service summary of S. 1748, Kids Online Safety Act, as introduced 14 May 2025 (GovInfo) <https://www.govinfo.gov/bulkdata/BILLSUM/119/s/BILLSUM-119s1748.xml>
+- Page shown on screen: Connecticut technical high schools study <https://media.economics.uconn.edu/working/2019-13.pdf>
+- Page shown on screen: Dictionary.com Word of the Year 2025 <https://www.dictionary.com/articles/word-of-the-year-2025>
+- Page shown on screen: Education Week, September 1981 <https://www.edweek.org/education/cut-now-pay-later-critics-assail-new-lunch-program/1981/09>
+- Page shown on screen: the FCC's 2000 notice <https://docs.fcc.gov/public/attachments/FCC-00-344A1.pdf>
+- Page shown on screen: the FEC's definition <https://www.fec.gov/help-candidates-and-committees/registering-pac/types-nonconnected-pacs/>
+- Page shown on screen: Florida Department of Education, 6 July 2020 (Wayback) <https://web.archive.org/web/20200708013923/http://fldoe.org/core/fileparse.php/19861/urlt/2020-EO-06-SlideDeck.pdf>
+- Page shown on screen: Bloomberg, via Fortune, 13 March 2024 <https://fortune.com/2024/03/13/tiktok-billionaire-jeff-yass-biggest-donor-2024-election/>
+- Page shown on screen: Mark Fowler, FCC chairman 1981-87 <https://reason.com/1981/11/01/interview-with-mark-fowler/>
+- Page shown on screen: FTC v. Epic Games, Dec 2022 <https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations>
+- Page shown on screen: Gates to state legislators, 2009 <https://www.gatesfoundation.org/stories/bill-gates-national-conference-of-state-legislatures-ncsl>
+- Page shown on screen: The Guardian, 2017 <https://web.archive.org/web/20190101004403/https://www.theguardian.com/technology/2017/oct/05/smartphone-addiction-silicon-valley-dystopia>
+- Page shown on screen: the Houston arts experiment <https://www.brookings.edu/articles/new-evidence-of-the-benefits-of-arts-education/>
+- Page shown on screen: Indeed Hiring Lab, 23 July 2026 <https://hiringlab.indeed.com/2026/07/23/the-labor-market-is-tilting-toward-seniority/>
+- Page shown on screen: Injury Prevention study release, 2025 <https://www.eurekalert.org/news-releases/1081887>
+- Page shown on screen: Joutsa et al., NeuroImage, 2012 (PubMed abstract page) <https://pubmed.ncbi.nlm.nih.gov/22348881/>
+- Page shown on screen: Bob Keeshan to the House, spring 1989 <https://files.eric.ed.gov/fulltext/ED315048.pdf>
+- Page shown on screen: the withdrawal, autumn 1981 <https://www.edweek.org/education/federal-news-roundup/1981/10>
+- Page shown on screen: KJZZ Phoenix, 30 Sept 2022 <https://www.kjzz.org/2022-09-30/content-1813924-save-our-schools-arizona-fails-gather-enough-signatures-school-voucher-bill>
+- Page shown on screen: the two laws, 2024 and 2025 <https://www.govinfo.gov/content/pkg/PLAW-118publ59/html/PLAW-118publ59.htm>
+- Page shown on screen: McIntosh's release, 4 March 2024 <https://www.clubforgrowth.org/anti-school-freedom-republicans-face-reckoning-in-tuesdays-texas-primary/>
+- Page shown on screen: the states' complaint against Meta, 2023 <https://ag.ny.gov/sites/default/files/court-filings/meta-multistate-complaint.pdf>
+- Page shown on screen: Murphy v. NCAA, 14 May 2018 <https://www.law.cornell.edu/supremecourt/text/16-476>
+- Page shown on screen: NAGB release, NAEP 2024 grade 8 reading <https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/naep2024-pressrelease-final.pdf>
+- Page shown on screen: the governing board's own definition of Basic <https://www.nagb.gov/content/dam/nagb/en/documents/naep/achievement-levels-descriptions.pdf>
+- Page shown on screen: NAEP long-term trend, age 9 <https://www.nagb.gov/news-and-events/news-releases/2026/naep-long-term-trend-assessments-show-different-trends-for-9-and-13-year-olds.html>
+- Page shown on screen: A Nation at Risk, 1983 <https://web.archive.org/web/20110325170905/http://www2.ed.gov/pubs/NatAtRisk/risk.html>
+- Page shown on screen: Engelhardt and Gruber <https://www.nber.org/bah/2004number2/social-security-and-elderly-poverty>
+- Page shown on screen: Dee and Jacob, NBER Working Paper 15531, November 2009 <https://www.nber.org/papers/w15531>
+- Page shown on screen: Bacher-Hicks, Billings and Deming, NBER <https://www.nber.org/papers/w26257>
+- Page shown on screen: Nixon's veto message, 9 Dec 1971 <https://www.presidency.ucsb.edu/documents/veto-the-economic-opportunity-amendments-1971>
+- Page shown on screen: The New York Times, 1981 <http://web.archive.org/web/20250325203050/https://www.nytimes.com/1981/08/16/opinion/topics-life-forms-life-defined.html>
+- Page shown on screen: The White House, 23 Sept 2011 <https://obamawhitehouse.archives.gov/the-press-office/2011/09/23/remarks-president-no-child-left-behind-flexibility>
+- Page shown on screen: Oxford University Press, Word of the Year announcement, 2 Dec 2024 <https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/>
+- Page shown on screen: Pew Research Center, December 2012 <https://www.pewresearch.org/social-trends/2012/12/20/the-big-generation-gap-at-the-polls-is-echoed-in-attitudes-on-budget-tradeoffs/>
+- Page shown on screen: Pianta and Ansari, 2018 <https://www.gwern.net/doc/sociology/2018-pianta.pdf>
+- Page shown on screen: Polymarket Terms of Use <https://polymarket.com/tos>
+- Page shown on screen: Reagan's pocket veto, 5 Nov 1988 <https://www.presidency.ucsb.edu/documents/memorandum-disapproval-bill-concerning-childrens-television>
+- Page shown on screen: S. 1748 as introduced, 14 May 2025 <https://www.govinfo.gov/content/pkg/BILLS-119s1748is/pdf/BILLS-119s1748is.pdf>
+- Page shown on screen: Harvard Magazine, 11 Feb 2025 <https://www.harvardmagazine.com/teaching-learning/education-recovery-scorecard-2025>
+- Page shown on screen: Senate calendar, 19 Dec 2026 <https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-12-19/pdf/CCAL-119scal-2026-12-19.pdf>
+- Page shown on screen: Sherman et al., 2016 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5387999/>
+- Page shown on screen: the Surgeon General's advisory, 2023 <https://web.archive.org/web/20230523133242id_/https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf>
+- Page shown on screen: TAKE IT DOWN Act, Public Law 119-12 <https://www.govinfo.gov/content/pkg/PLAW-119publ12/pdf/PLAW-119publ12.pdf>
+- Page shown on screen: Texas Municipal Courts Education Center, 2015 <https://www.tmcec.com/resources/truancy/2015-truancy-reform-bill-house-bill-2398/>
+- Page shown on screen: TikTok's CEO to the House, 23 March 2023 <https://docs.house.gov/meetings/IF/IF00/20230323/115519/HHRG-118-IF00-Wstate-ChewS-20230323.pdf>
+- Page shown on screen: the $6 million check, 18 Dec 2023 <https://www.texastribune.org/2024/01/16/greg-abbott-jeff-yass-camapaign-donation/>
+- Page shown on screen: Texas House vote, 2025 <https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY46FINAL.PDF>
+- Page shown on screen: the Yasses' stated reason <https://www.inquirer.com/opinion/commentary/jeff-yass-janine-yass-school-vouchers-lifeline-scholarships-education-freedom-20230715.html>
+- Page shown on screen: YouTube Creator Blog, 10 Aug 2012 (Wayback) <https://web.archive.org/web/20121020121935/http://youtubecreator.blogspot.com/2012/08/youtube-now-why-we-focus-on-watch-time.html>
+- budgetz, https://www.youtube.com/watch?v=XEFZ30Cvdnc
+- ControversialClips, https://www.youtube.com/watch?v=c5J3ydWJDiI
+- ItzCringes, https://www.youtube.com/watch?v=qIZz0Oby5Js
+- wilbertymilan, https://www.tiktok.com/@wilbertymilan/video/7284049321446722859
+- source: Sephora Kids Are Getting Worse; uploaded 2024-07-08 <https://www.youtube.com/watch?v=jkhL0NDvODs>
+- wilbertymilan, https://www.tiktok.com/@wilbertymilan/video/7308098930187701546
+- Tik Tok Mix, https://www.youtube.com/watch?v=QGCAMzLTiZg
+- kathynguyen782, https://www.tiktok.com/@kathynguyen782/video/7679071815980829966
+- source: Kid's Tantrum Took The Worse Turn...; uploaded 2026-08-17 <https://www.youtube.com/watch?v=c5J3ydWJDiI>
+- CongressmanGT, https://www.youtube.com/watch?v=p8Lk1KwWEMo
+- Fox News Clips, https://www.youtube.com/watch?v=jOszJuGXyUc
+- Page shown on screen: McMansion Hell, Kate Wagner, 11 Dec 2026 <https://mcmansionhell.com/>
+- Spider-Man (1967 TV series), via Imgflip, https://i.imgflip.com/3eqjd8.jpg
+- Top Gear (BBC); Google logo, https://i.imgflip.com/43iv8l.jpg
+- Simply Finance, https://www.youtube.com/watch?v=1kbtpI1vbkg
+- Homestar Runner All Main Pages, https://www.youtube.com/watch?v=h0AGfxhze60; rage comic, https://knowyourmeme.com/memes/rage-comics; Addicting Games Intro (2009), https://www.youtube.com/watch?v=iXeeO9gwnPo; Armor Games 2008 Logo, https://www.youtube.com/watch?v=u5_Df_jUTq4
+- City of Portland (OR) Archives, A2001-025.1027 <https://efiles.portlandoregon.gov/Record/3415>
+- Disney/Pixar (The Incredibles, 2004), https://www.youtube.com/watch?v=IRPI3lSACFc
+- Facebook posts via 404 Media, Stanford Internet Observatory, NBC News, https://www.nbcnews.com/tech/tech-news/facebook-users-say-amen-bizarre-ai-generated-images-jesus-rcna143965
+- The New York Times, Fortune, NBC New York, ABC7 Los Angeles, https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html
+- ABC7 San Francisco, PBS NewsHour / AP, Government Executive, ABC7 Chicago / CNN, https://abc7news.com/archive/9012963/
+- FOX 4 Dallas-Fort Worth, https://www.youtube.com/watch?v=dE2XDZlKjBg
+- ABC 7 Chicago, https://www.youtube.com/watch?v=7ciBR6Gdr5Q
+- Speech Record, https://www.youtube.com/watch?v=h5sQkSGTwFw
+- Associated Press, https://www.youtube.com/watch?v=3HHfj3GYp34
+- LiveNOW from FOX, https://www.youtube.com/watch?v=mAod9s0mw3Y
+- Detroit Free Press, https://www.youtube.com/watch?v=hMUE-Sm_EgM
+- Eyewitness News ABC7NY, https://www.youtube.com/watch?v=LRkgXOaORyM
+- The Hill, https://www.youtube.com/watch?v=rT3UmANear4
+- POLITICO, https://www.youtube.com/watch?v=PHD5PnGBpUw
+- Genius, https://www.youtube.com/watch?v=ooKPBYlmCA0
+- The Wall Street Journal, https://www.youtube.com/watch?v=S2g0TwfecJE
+- Manhattan Institute, https://www.youtube.com/watch?v=U58yXE5pS1M
+- Senator Josh Hawley, https://www.youtube.com/watch?v=_dzJ1CaXwIM
+- source: Fortnite default dance with Jonesy [60 FPS]; uploaded 2018-12-30 <https://www.youtube.com/watch?v=6dMmLUWDW2A>
+- source: FORTNITE MOBILE on iPad Pro! 6 Finger Claw HANDCAM Gameplay (120 FPS); uploaded 2026-12-19 <https://www.youtube.com/watch?v=PWHqeq2TpII>
+- source: Every "Meddling Kids" comment from Scooby-Doo, Where Are You!; uploaded 2016-06-10 <https://www.youtube.com/watch?v=hXUqwuzcGeU>
+- source: KUSI San Diego Unified approves e bike rules; uploaded 2026-11-19 <https://www.youtube.com/watch?v=hgXMtV2y9p8>
+- source: Miss Trunchbull Throws the Girl by Her Pigtails | Matilda; uploaded 2026-04-11 <https://www.youtube.com/watch?v=HCtVfkZ3TJg>
+- CBS Evening News, https://www.youtube.com/watch?v=MdUMQyB83H8
+- 60 Minutes, https://www.youtube.com/watch?v=_Lx5VmAdZSI
+- C-SPAN, https://www.youtube.com/watch?v=hpPt7xGx4Xo
+- Adam Smith Society, https://www.youtube.com/watch?v=wncgxj7-e3w
+- NBC News, https://www.youtube.com/watch?v=n2H8wx1aBiQ
+- Bladabladabloo, https://www.youtube.com/watch?v=TrJR1GJJIBg
+- Lauren Lanmon (CBS 7 News), https://www.youtube.com/watch?v=62wztrhnUDA
+- Etacude English Teachers, https://www.youtube.com/watch?v=Tsx4Qd3kd-0
+- Hugo Faces, https://www.youtube.com/watch?v=9mEQmrw6JpA
+- Totally Tubular Jonathan, https://www.youtube.com/watch?v=5P-Yk-Q2bWk
+- Good Morning America, https://www.youtube.com/watch?v=Qf-KZWR1dmg
+- LastWeekTonight, https://www.youtube.com/watch?v=J6lyURyVz7k
+- WOOD TV8, https://www.youtube.com/watch?v=FjY_4xppzEw
+- CBS Philadelphia, https://www.youtube.com/watch?v=zAZ4P5uaiRI
+- vlogbrothers, https://www.youtube.com/watch?v=d8PndpFPL8g
+- CBS News, https://www.youtube.com/watch?v=iAEaM8j27gA
+- WECT News 6, https://www.youtube.com/watch?v=QCoeCk8XFao
+- source: Disturbing YouTube videos luring kids with popular cartoon characters; uploaded 2017-04-04 <https://www.youtube.com/watch?v=yTSZouNgqmo>
+- source: CRISTIANO RONALDO WALKOUT FIFA 18 PACK OPENING; uploaded 2017-08-02 <https://www.youtube.com/watch?v=X4Shwz0W7f8>
+- source: Overwatch loot boxes explained; uploaded 2016-07-09 <https://www.youtube.com/watch?v=vrSUpFKZdxY>
+- source: skibidi toilet; uploaded 2023-02-07 <https://www.youtube.com/watch?v=tzD9OxAHtzU>
+- source: Tung Tung Tung Sahur (Original Meme); uploaded 2025-05-12 <https://www.youtube.com/watch?v=6T0f7iUyiVM>
+
+## Footage
+
+- Oliver F. Atkins, White House Photo Office / National Archives, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Richard_M._Nixon_press_conference_-_NARA_-_194712.tif/lossy-page1-1920px-Richard_M._Nixon_press_conference_-_NARA_-_194712.tif.jpg
+- Page shown on screen: Ellwood Cubberley, Public School Administration, 1916, p. 338 <https://archive.org/details/publicschooladm00cubbuoft>
+- Aristotle, Rhetoric, Book II, Part 12, tr. W. Rhys Roberts, MIT Internet Classics Archive <http://classics.mit.edu/Aristotle/rhetoric.2.ii.html>
+- Page shown on screen: Belgian Gaming Commission, Research Report on Loot Boxes, April 2018 <https://www.skadden.com/-/media/files/publications/2019/08/video-gaming-egaming-law-update/fn12_onderzoeksrapportlootboxenengelspublicatie.pdf?la=en>
+- Lewis Hine, National Child Labor Committee, Library of Congress, https://www.loc.gov/pictures/collection/nclc/item/2018675329/
+- "Woodstock redmond stage" by Derek Redmond and Paul Campbell, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woodstock_redmond_stage.JPG
+- Marion Post Wolcott, Farm Security Administration, Library of Congress, https://www.loc.gov/item/2017802507/
+- Lewis Hine, National Child Labor Committee, National Archives, https://commons.wikimedia.org/wiki/File:Breaker_boys_working_in_Ewen_Breaker._S._Pittston,_Pa._-_NARA_-_523380.jpg
+- Arthur Rothstein, Farm Security Administration, Library of Congress, https://www.loc.gov/item/2017760335/
+- Burke & Atwell, Library of Congress, https://commons.wikimedia.org/wiki/File:Franklin_(Chicago)_summer_open_air_school,_1917,_manual_training_class_-_Burke_%26_Atwell,_Chgo._LCCN2006683708.jpg
+- Photo by Kampus Production on Pexels <https://www.pexels.com/photo/an-elderly-man-with-eyeglasses-using-his-cell-phone-6667751/>
+- The White House, https://commons.wikimedia.org/wiki/File:The_White_House_-_54410788475.jpg
+
+## News photos
+
+- Reuters, https://www.youtube.com/watch?v=kHNtQHctNDo
+
+## Photos
+
+- "Chapeau noir" by Clément Bucco-Lechat, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chapeau_noir.jpg (cut out and darkened, buttons added)
+- Texas Legislative Reference Library, https://lrl.texas.gov/legeLeaders/members/lrlhome.cfm
+- "Flag-map of Texas" by Darwinek, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Flag-map_of_Texas.svg
+- AFC Victory Fund, https://www.afcvf.com/
+- Americans for Prosperity, https://americansforprosperity.org/
+- Club for Growth, https://www.clubforgrowth.org/
+- School Freedom Fund, https://www.schoolfreedomfund.org/
+- U.S. Department of Agriculture, https://commons.wikimedia.org/wiki/File:Greg_Abbott_2026.jpg
+- George W. Bush at the No Child Left Behind signing, Hamilton, Ohio, Jan. 8, 2002 <https://www.youtube.com/watch?v=h5sQkSGTwFw>
+- "Suburban Cul-de-sacs" by Tony Webster, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Suburban_Cul-de-sacs.jpg <https://upload.wikimedia.org/wikipedia/commons/d/d7/Suburban_Cul-de-sacs.jpg>
+- David E. Lucas, Columbus Metropolitan Library via DPLA, https://upload.wikimedia.org/wikipedia/commons/2/26/Cul-de-sac_aerial_view_-_DPLA_-_a4281d7ed944d9fab90179042bf7061b.jpg
+- "Visit of Bill Gates to the European Commission" by Jennifer Jacquemart, © European Union, 2026, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Visit_of_Bill_Gates%2C_Chair_of_the_Gates_Foundation_and_Founder_of_Breakthrough_Energy%2C_to_the_EC_%28P-070758-00-24%29.jpg <https://upload.wikimedia.org/wikipedia/commons/9/97/Visit_of_Bill_Gates%2C_Chair_of_the_Gates_Foundation_and_Founder_of_Breakthrough_Energy%2C_to_the_EC_%28P-070758-00-24%29.jpg>
+- "Apple iPad Event" by matt buchanan, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Steve_Jobs_with_the_Apple_iPad_no_logo.jpg <https://upload.wikimedia.org/wikipedia/commons/c/c9/Steve_Jobs_with_the_Apple_iPad_no_logo.jpg>
+- "Apple iPad Event" by matt buchanan, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Steve_Jobs_at_Apple_iPad_Event.jpg <https://upload.wikimedia.org/wikipedia/commons/b/bc/Steve_Jobs_at_Apple_iPad_Event.jpg>
+- Cecil W. Stoughton, White House / LBJ Library, https://upload.wikimedia.org/wikipedia/commons/3/32/Signing_of_the_EOA.jpg
+- https://commons.wikimedia.org/wiki/File:LevittownPA.jpg
+- Fox News Digital, via Club for Growth, https://www.youtube.com/watch?v=V-TigC8z80Y
+- Oliver F. Atkins, White House Photo Office / National Archives, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Richard_M._Nixon_press_conference_-_NARA_-_194712.tif/lossy-page1-1920px-Richard_M._Nixon_press_conference_-_NARA_-_194712.tif.jpg
+- House Creative Services, https://upload.wikimedia.org/wikipedia/commons/f/f4/Lauren_Boebert_117th_U.S_Congress_%283x4_cropped%29_%282%29.jpg
+- U.S. Congress, https://upload.wikimedia.org/wikipedia/commons/a/ae/Senator_Susan_Collins_2014_official_portrait.jpg
+- U.S. House of Representatives, https://upload.wikimedia.org/wikipedia/commons/1/17/Scott_DesJarlais_118th_Congress.jpg
+- United States Government, https://upload.wikimedia.org/wikipedia/commons/4/42/Virginia_Foxx_official_photo_%28slight_crop%29.jpg
+- Office of Congresswoman Ashley Hinson, https://upload.wikimedia.org/wikipedia/commons/c/c8/Congresswoman_Ashley_Hinson_Official_portrait.jpg
+- United States Congress, https://upload.wikimedia.org/wikipedia/commons/e/ea/Richard_Hudson%2C_official_portrait%2C_115th_Congress_%28cropped%29.jpg
+- United States Senate, https://upload.wikimedia.org/wikipedia/commons/5/52/Official_headshot_of_US_Senator_Cindy_Hyde-Smith.jpg
+- House Creative Services, https://upload.wikimedia.org/wikipedia/commons/5/54/Mariannette_Miller-Meeks_117th_U.S_Congress.jpg
+- U.S. Congress, https://upload.wikimedia.org/wikipedia/commons/f/fe/Rep._Greg_Murphy_116th_Congress_Portrait.jpg
+- House Creative Committee, https://upload.wikimedia.org/wikipedia/commons/3/33/Victoria_Spartz_117th_U.S_Congress.jpg
+- David Lienemann, White House, https://upload.wikimedia.org/wikipedia/commons/8/8c/Obama_delivered_remarks_on_debt_limit_and_deficit_reduction.jpg
+- Ronald Reagan Presidential Library / National Archives (photographer not recorded), https://upload.wikimedia.org/wikipedia/commons/7/7b/Photograph_of_President_Reagan_addressing_the_Annual_Convention_of_the_National_Association_of_Evangelicals%28_%22Evil..._-_NARA_-_198535_%28cropped%29.jpg
+- Reagan at the signing of the 1981 budget and tax acts, Aug. 13, 1981 (Reagan Library / National Archives) <https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_at_a_Signing_Ceremony_for_Economic_Recovery_Tax_Act_Hr_4242_and_Omnibus_Budget_Reconciliation_Act_Hr_3982_of_1981_at_Rancho_Del_Cielo_-_DPLA_-_236c3e31ff6d67a6a88841bde1b09293.jpg>
+- Iowa General Assembly, https://commons.wikimedia.org/wiki/File:ChristinaBohannan.jpg
+- Ballotpedia (photographer not stated), https://ballotpedia.org/Victoria_Broderick
+- Tammy Baldwin, https://commons.wikimedia.org/wiki/File:Scott_Colom_and_Tammy_Baldwin_in_November_2026_(cropped_3).jpg
+- Ballotpedia (photographer not stated), https://ballotpedia.org/J.D._Ford
+- Nathan Howard / Associated Press, via WUNC, https://www.wunc.org/politics/2026-11-22/chuck-hubbard-defeats-rep-virginia-foxx
+- ArenLeBrun, https://commons.wikimedia.org/wiki/File:Troy_Jackson_in_the_Senate_Chamber_(cropped).jpg
+- U.S. Navy, https://commons.wikimedia.org/wiki/File:Eileen_H._Laubacher_(3).jpg
+- Richard Ojeda, photo by Richard Ojeda, campaign Flickr account, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Richard_Ojeda_shirt.jpg
+- Raymond Smith campaign website, via NC Newsline, https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/
+- Iowa General Assembly, https://commons.wikimedia.org/wiki/File:Joshua_Turek_(cropped_2).jpg
+- "Woodstock redmond stage" by Derek Redmond and Paul Campbell, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woodstock_redmond_stage.JPG
+- The Breakfast Club (Power 105.1 / iHeart), https://www.youtube.com/watch?v=lRyhzM1Tsyc
+- Manhattan Institute, https://www.youtube.com/watch?v=U58yXE5pS1M
+- My Little Pony buttons, photo by papelshop (Flickr): https://www.flickr.com/photos/papelshop/6140555712/
+- My Little Pony buttons, photo by papelshop (Flickr): https://www.flickr.com/photos/papelshop/6140555486/
+- My Little Pony buttons, photo by papelshop (Flickr): https://www.flickr.com/photos/papelshop/6140555304/
+
+## Headlines and documents
+
+- @reddslym.bsky.social (Bluesky), https://bsky.app/profile/reddslym.bsky.social/post/3mgwyl27eo226
+- NPR, Newser, Education Week, https://www.edweek.org/education/is-pizza-a-vegetable-in-school-lunches-congress-says-yes/2011/11
+- http://classics.mit.edu/Aristotle/rhetoric.2.ii.html
+- Common Sense Media, https://www.commonsensemedia.org/about-us/news/press-releases/common-sense-media-research-documents-media-use-among-infants-toddlers
+- 404 Media, https://www.404media.co/facebooks-algorithm-is-boosting-ai-spam-that-links-to-ai-generated-ad-laden-click-farms/
+- NBC News, https://www.nbcnews.com/tech/tech-news/facebook-users-say-amen-bizarre-ai-generated-images-jesus-rcna143965
+- Stanford Internet Observatory, https://cyber.fsi.stanford.edu/node/36041
+
+## Memes and logos
+
+- unknown meme maker (via Imgflip), https://i.imgflip.com/208sa0.jpg
+- unknown meme maker (via Imgflip), https://i.imgflip.com/6svcux.jpg
+- unknown meme maker (found online), http://static1.squarespace.com/static/5ac39676b98a78a261a99fb9/5ac7775803ce645753224b35/5df1d7b0997bef3b2e07c4ca/1626451407236/memed-io-output+(1).jpeg
+- The Simpsons (Fox), S5E20, 1994, https://www.dbreunig.com/img/skinner_children.jpg
+
+## Video thumbnails
+
+- "Gen Alpha Is Officially COOKED 💔🥀" by 7-ElevenZ (https://www.youtube.com/watch?v=KE92fy6UEXA), uploaded 2026-05-22
+- "Lobotomized Gen Alpha Kids 🥀😭" by 7-ElevenZ (https://www.youtube.com/watch?v=TRQNxFHUcUk), uploaded 2026-03-12
+- "iPad Kids When You Take Their iPad Away 😭☠️" by 7-ElevenZ (https://www.youtube.com/watch?v=pP_txEDq7j4), uploaded 2026-08-05
+- "The Dark Future of Gen Alpha (The new GenZ)" by After Nightfall (https://www.youtube.com/watch?v=YXxW_BuM0Dc), uploaded 2024-03-10
+- "Why Millennial Teachers Are Giving Up on Gen Alpha" by Amir Odom (https://www.youtube.com/watch?v=f76ZyI6_JWA), uploaded 2026-11-05
+- "Brain Rot Is Ruining Gen Alpha..." by Burdie (https://www.youtube.com/watch?v=Wg_C4d2VuCE), uploaded 2024-03-03
+- "Why Gen Alpha Doesn’t Speak English Anymore" by Cole Hastings (https://www.youtube.com/watch?v=gH6gaDBS8HA), uploaded 2025-05-18
+- "Gen Alpha is Breaking Teachers.." by Dacept (https://www.youtube.com/watch?v=va2TtQnOtU4), uploaded 2026-11-23
+- "How Brain Rot is TAKING OVER Gen Alpha" by DanDaSmartie (https://www.youtube.com/watch?v=p-Qfa9FkvCE), uploaded 2024-05-26
+- "Gen Alpha is Absolutely COOKED" by Drama Kween (https://www.youtube.com/watch?v=1p84_GA556M), uploaded 2024-06-27
+- "Gen Alpha Is Out of Control: Teachers Reveal What’s REALLY Happening in Classrooms 😳" by Etacude English Teachers (https://www.youtube.com/watch?v=Tsx4Qd3kd-0), uploaded 2026-09-02
+- "Teachers Across America Are Warning Us About Gen Alpha" by Etacude English Teachers (https://www.youtube.com/watch?v=xQ06vXwuMWo), uploaded 2026-07-31
+- "Teachers Are SCARED of Gen-Alpha's Technology Addiction..." by Haylo Hayley (https://www.youtube.com/watch?v=7STG-XEseik), uploaded 2025-08-25
+- "Gen Alpha Don't Want To Be "iPad Kids" Anymore…" by Haylo Hayley (https://www.youtube.com/watch?v=I769qqWbJ9o), uploaded 2026-07-01
+- "Gen Alpha's Childhood Is REALLY Depressing..." by Haylo Hayley (https://www.youtube.com/watch?v=N88qHQBx4e0), uploaded 2025-04-01
+- "Teachers of TikTok Can't Handle Gen-Alpha Students Anymore..." by Haylo Hayley (https://www.youtube.com/watch?v=ji-ngPPaRxw), uploaded 2025-10-30
+- "Teachers EXPOSE Gen Alpha Is Getting Worse In School..." by Haylo Hayley (https://www.youtube.com/watch?v=nlupLzLWp04), uploaded 2026-01-14
+- "The Downfall Of The iPad Kid" by Icycol (https://www.youtube.com/watch?v=236I4pFn8Jw), uploaded 2026-04-26
+- "Gen Alpha Is Starting to Act Like Streamers" by imuRgency (https://www.youtube.com/watch?v=dSAsPcTDsOQ), uploaded 2026-08-02
+- "Is Gen Alpha brain rot content ruining society?" by Jason McBason (https://www.youtube.com/watch?v=BLhLm-rNogs), uploaded 2025-12-11
+- "Brain Rot Is Actually Ruining Gen Alpha" by Joe Bartolozzi (https://www.youtube.com/watch?v=8pR_Jpk2KnU), uploaded 2025-04-04
+- "bro wtf is this brainrot 💀" by justmehabibi (https://www.youtube.com/watch?v=JY9Y19yxevQ), uploaded 2023-11-23
+- "Gen Z Vs Gen Alpha Brain Rot" by KeidBoi (https://www.youtube.com/watch?v=pYUZrJFQnvI), uploaded 2024-06-15
+- "Gen Alpha Is COOKED…" by LoneE (https://www.youtube.com/watch?v=pHRVrl4Wr7Q), uploaded 2024-07-03
+- "gen z after seeing ONE gen alpha meme" by Man Carrying Thing (https://www.youtube.com/watch?v=Z9ZMb0F7WtI), uploaded 2024-07-24
+- "Gen Alpha Is Actually Cooked." by Matthew Beaver (https://www.youtube.com/watch?v=-fkue3KFDFQ), uploaded 2026-11-09
+- "Roblox Gen Alpha Kids are cooked 🥀💀" by NIKKA (https://www.youtube.com/watch?v=23ludaMDuNA), uploaded 2026-12-16
+- "Gen Alpha is COOKED" by Ninye (https://www.youtube.com/watch?v=VhEzafXC_kk), uploaded 2024-04-09
+- "The Dark Future of Brain Rot Generation" by Project Nightfall (https://www.youtube.com/watch?v=f22lD2DVXH8), uploaded 2024-09-08
+- "Gen Alpha Can’t Read… And It’s Getting Worse" by shira (https://www.youtube.com/watch?v=srrUhGW4pZg), uploaded 2026-04-14
+- "Gen Alpha Still Can’t Read Anything" by Sono Jordan (https://www.youtube.com/watch?v=spzhm3awUTw), uploaded 2026-02-24
+- "Gen Alpha ist COOKED" by SPACE FROGS (https://www.youtube.com/watch?v=3FgeiBHsVPo), uploaded 2026-11-23
+- "Teachers Are WARNING Everyone | Gen Alpha Can’t Read, Write or Behave Anymore" by Teacher Therapy (https://www.youtube.com/watch?v=3UDjC_18K9c), uploaded 2026-08-30
+- "Teachers Are QUITTING Over Gen Alpha & WARNING Us: Students Don’t Care & Schools Won’t Let Them FAIL" by Teacher Therapy (https://www.youtube.com/watch?v=DGGCxDqSFtE), uploaded 2026-09-27
+- "Teachers Are QUITTING Over Gen Alpha… And Their Stories Are DISTURBING" by Teacher Therapy (https://www.youtube.com/watch?v=E6496xo2_H4), uploaded 2026-08-12
+- "Teachers Are WARNING Everyone... Gen Alpha Is VIOLENT, RUDE & ENTITLED!" by Teacher Therapy (https://www.youtube.com/watch?v=GVYhUxqPigE), uploaded 2026-11-15
+- "Teachers Are WARNING Everyone: Millennial Parenting Has Gone HORRIBLY Wrong & Gen Alpha Is in CRISIS" by Teacher Therapy (https://www.youtube.com/watch?v=IXyOg4-YXvk), uploaded 2026-12-13
+- "Teachers Are WARNING Everyone About SHOCKING Cognitive Regression From Kindergarten to College!" by Teacher Therapy (https://www.youtube.com/watch?v=IaQwhXyaCaU), uploaded 2026-11-29
+- "Teachers Across America Are WARNING Us About Gen Alpha | Students DON’T CARE About School Anymore 😳" by Teacher Therapy (https://www.youtube.com/watch?v=JYqUGqkYEp8), uploaded 2026-09-13
+- "Gen Alpha Is Out of Control: Ex-Teacher Reacts to 5 Viral TikToks Exposing the Classroom Crisis 😳" by Teacher Therapy (https://www.youtube.com/watch?v=XQ8st9YpGC8), uploaded 2025-11-30
+- "Gen Alpha Can’t Read Or Think Critically & Teachers Are BEGGING Parents For HELP 😭" by Teacher Therapy (https://www.youtube.com/watch?v=__liZNJFXzY), uploaded 2026-06-14
+- "Teachers Across America Are Saying the Same Thing About Gen Alpha" by Teacher Therapy (https://www.youtube.com/watch?v=g8RatPvRO-w), uploaded 2026-07-05
+- "IPad Kids: The Downfall of The Young Mind | Carmen Torres | TEDxClonturk CC Youth" by TEDx Talks (https://www.youtube.com/watch?v=itxpd_u7Y-Q), uploaded 2025-05-27
+- "Babylon Bee vs. The Brain Rot of Generation Alpha" by The Babylon Bee (https://www.youtube.com/watch?v=AOktxEGMQzg), uploaded 2025-03-19
+- "Why Brain Rot Will Doom Gen Alpha" by The Infographics Show (https://www.youtube.com/watch?v=WmECV6mC060), uploaded 2024-12-09
+- "Brain Rot Is Ruining Gen Alpha" by Tokemon (https://www.youtube.com/watch?v=PIIoMAV8oQs), uploaded 2024-05-18
+- "Every Problem with Gen Alpha.." by Tyler Vitelli 3 (https://www.youtube.com/watch?v=kWFAmXch0qg), uploaded 2026-09-22
+- "Why Every Generation (Will) Hate Gen Beta" by Tyreke Simmonds (https://www.youtube.com/watch?v=X0R0QMOebPo), uploaded 2026-05-09
+- "How Internet Brain Rot Destroyed Gen Alpha" by Visual Venture (https://www.youtube.com/watch?v=7Od5rp1AFYk), uploaded 2025-03-15
+- "The Disturbing Rise of Brain Rot Content for Kids" by Visual Venture (https://www.youtube.com/watch?v=pYOsZhxLSOM), uploaded 2024-07-20
+- "How the Internet Destroyed Generation Alpha" by Visual Venture (https://www.youtube.com/watch?v=wKmj5p2XmBo), uploaded 2024-05-18
+- "IPad Kids Are Cooked" by Wackawackamunv2 (https://www.youtube.com/watch?v=92M3edVip7E), uploaded 2026-09-29
+- "Why Gen Alpha is Making Teachers QUIT in 2025" by Zac V2 (https://www.youtube.com/watch?v=2c5S_G4HNaE), uploaded 2025-11-07
+- "GEN ALPHA Horror Stories are Making Teachers QUIT..." by Zac V2 (https://www.youtube.com/watch?v=4XzYOKd97bY), uploaded 2025-01-02
+- "This is What iPad Kids Look Like in 2026" by Zac V2 (https://www.youtube.com/watch?v=vk_u2BYTBEk), uploaded 2026-02-13
+
+News footage, headlines and photos are used in short excerpts for commentary and criticism.
+
+Some outside clips are shown sped up (marked with a fast-forward badge); the speakers' words are unchanged.
+
+## Built on
+
+- Casey Simpson (https://www.youtube.com/watch?v=g2w3yaThqb4) - an idea we built on
+- Caroline Konstnar (https://www.youtube.com/watch?v=CslFotiH10c) - framing of the argument
+- Teacher Therapy (https://www.youtube.com/watch?v=g8RatPvRO-w) - footage we showed
+- PeJay Eugene (https://www.tiktok.com/@pejayeugene/video/7437129439906975022) - footage we showed
+- Scholarship College Mama (https://www.tiktok.com/@scholarshipcollegemama/video/7547123673992367374) - footage we showed
+- Tristan Harris (https://medium.com/thrive-global/how-technology-hijacks-peoples-minds-from-a-magician-and-google-s-design-ethicist-56d62ef5edf3) - a quote we showed
+- Nik Bowers (https://www.tiktok.com/@nikbowers_/video/7213484893114797358) - footage we showed
+- Hank Green (vlogbrothers) (https://www.youtube.com/watch?v=d8PndpFPL8g) - framing of the argument
+- fern (https://www.youtube.com/watch?v=K4E1u3_S1p8) - footage we showed
+- Not Just Bikes (https://www.youtube.com/watch?v=jN7mSXMruEo) - footage we showed
+- IIHS (https://www.youtube.com/watch?v=gR7m7nVtZic) - footage we showed
+- SIX News Australia (https://www.youtube.com/watch?v=tJi0QwGlTTk) - footage we showed
+- Matthew Beaver: "Gen Alpha Is Actually Cooked." (https://www.youtube.com/watch?v=-fkue3KFDFQ) - art or an image we showed
+- Ninye: "Gen Alpha is COOKED" (https://www.youtube.com/watch?v=VhEzafXC_kk) - art or an image we showed
+- Tyler Vitelli 3: "Every Problem with Gen Alpha.." (https://www.youtube.com/watch?v=kWFAmXch0qg) - art or an image we showed
+- Haylo Hayley: "Gen Alpha's Childhood Is REALLY Depressing..." (https://www.youtube.com/watch?v=N88qHQBx4e0) - art or an image we showed
+- Sono Jordan: "Gen Alpha Still Can’t Read Anything" (https://www.youtube.com/watch?v=spzhm3awUTw) - art or an image we showed
+- 7-ElevenZ: "Gen Alpha Is Officially COOKED 💔🥀" (https://www.youtube.com/watch?v=KE92fy6UEXA) - art or an image we showed
+- Drama Kween: "Gen Alpha is Absolutely COOKED" (https://www.youtube.com/watch?v=1p84_GA556M) - art or an image we showed
+- Haylo Hayley: "Gen Alpha Don't Want To Be "iPad Kids" Anymore…" (https://www.youtube.com/watch?v=I769qqWbJ9o) - art or an image we showed
+- Man Carrying Thing: "gen z after seeing ONE gen alpha meme" (https://www.youtube.com/watch?v=Z9ZMb0F7WtI) - art or an image we showed
+- shira: "Gen Alpha Can’t Read… And It’s Getting Worse" (https://www.youtube.com/watch?v=srrUhGW4pZg) - art or an image we showed
+- LoneE: "Gen Alpha Is COOKED…" (https://www.youtube.com/watch?v=pHRVrl4Wr7Q) - art or an image we showed
+- SPACE FROGS: "Gen Alpha ist COOKED" (https://www.youtube.com/watch?v=3FgeiBHsVPo) - art or an image we showed
+- NIKKA: "Roblox Gen Alpha Kids are cooked 🥀💀" (https://www.youtube.com/watch?v=23ludaMDuNA) - art or an image we showed
+- Visual Venture: "How Internet Brain Rot Destroyed Gen Alpha" (https://www.youtube.com/watch?v=7Od5rp1AFYk) - art or an image we showed
+- imuRgency: "Gen Alpha Is Starting to Act Like Streamers" (https://www.youtube.com/watch?v=dSAsPcTDsOQ) - art or an image we showed
+- Haylo Hayley: "Teachers Are SCARED of Gen-Alpha's Technology Addiction..." (https://www.youtube.com/watch?v=7STG-XEseik) - art or an image we showed
+- 7-ElevenZ: "Lobotomized Gen Alpha Kids 🥀😭" (https://www.youtube.com/watch?v=TRQNxFHUcUk) - art or an image we showed
+- Teacher Therapy: "Teachers Are WARNING Everyone... Gen Alpha Is VIOLENT, RUDE & ENTITLED!" (https://www.youtube.com/watch?v=GVYhUxqPigE) - art or an image we showed
+- Teacher Therapy: "Teachers Are WARNING Everyone: Millennial Parenting Has Gone HORRIBLY Wrong & Gen Alpha Is in CRISIS" (https://www.youtube.com/watch?v=IXyOg4-YXvk) - art or an image we showed
+- Dacept: "Gen Alpha is Breaking Teachers.." (https://www.youtube.com/watch?v=va2TtQnOtU4) - art or an image we showed
+- Teacher Therapy: "Teachers Are WARNING Everyone | Gen Alpha Can’t Read, Write or Behave Anymore" (https://www.youtube.com/watch?v=3UDjC_18K9c) - art or an image we showed
+- Zac V2: "GEN ALPHA Horror Stories are Making Teachers QUIT..." (https://www.youtube.com/watch?v=4XzYOKd97bY) - art or an image we showed
+- Haylo Hayley: "Teachers EXPOSE Gen Alpha Is Getting Worse In School..." (https://www.youtube.com/watch?v=nlupLzLWp04) - art or an image we showed
+- Amir Odom: "Why Millennial Teachers Are Giving Up on Gen Alpha" (https://www.youtube.com/watch?v=f76ZyI6_JWA) - art or an image we showed
+- Teacher Therapy: "Teachers Across America Are WARNING Us About Gen Alpha | Students DON’T CARE About School Anymore 😳" (https://www.youtube.com/watch?v=JYqUGqkYEp8) - art or an image we showed
+- Teacher Therapy: "Teachers Are WARNING Everyone About SHOCKING Cognitive Regression From Kindergarten to College!" (https://www.youtube.com/watch?v=IaQwhXyaCaU) - art or an image we showed
+- Teacher Therapy: "Gen Alpha Is Out of Control: Ex-Teacher Reacts to 5 Viral TikToks Exposing the Classroom Crisis 😳" (https://www.youtube.com/watch?v=XQ8st9YpGC8) - art or an image we showed
+- Etacude English Teachers: "Teachers Across America Are Warning Us About Gen Alpha" (https://www.youtube.com/watch?v=xQ06vXwuMWo) - art or an image we showed
+- Teacher Therapy: "Teachers Are QUITTING Over Gen Alpha & WARNING Us: Students Don’t Care & Schools Won’t Let Them FAIL" (https://www.youtube.com/watch?v=DGGCxDqSFtE) - art or an image we showed
+- Zac V2: "Why Gen Alpha is Making Teachers QUIT in 2025" (https://www.youtube.com/watch?v=2c5S_G4HNaE) - art or an image we showed
+- Haylo Hayley: "Teachers of TikTok Can't Handle Gen-Alpha Students Anymore..." (https://www.youtube.com/watch?v=ji-ngPPaRxw) - art or an image we showed
+- Etacude English Teachers: "Gen Alpha Is Out of Control: Teachers Reveal What’s REALLY Happening in Classrooms 😳" (https://www.youtube.com/watch?v=Tsx4Qd3kd-0) - art or an image we showed
+- Teacher Therapy: "Gen Alpha Can’t Read Or Think Critically & Teachers Are BEGGING Parents For HELP 😭" (https://www.youtube.com/watch?v=__liZNJFXzY) - art or an image we showed
+- Teacher Therapy: "Teachers Are QUITTING Over Gen Alpha… And Their Stories Are DISTURBING" (https://www.youtube.com/watch?v=E6496xo2_H4) - art or an image we showed
+- Burdie: "Brain Rot Is Ruining Gen Alpha..." (https://www.youtube.com/watch?v=Wg_C4d2VuCE) - art or an image we showed
+- Project Nightfall: "The Dark Future of Brain Rot Generation" (https://www.youtube.com/watch?v=f22lD2DVXH8) - art or an image we showed
+- The Infographics Show: "Why Brain Rot Will Doom Gen Alpha" (https://www.youtube.com/watch?v=WmECV6mC060) - art or an image we showed
+- Joe Bartolozzi: "Brain Rot Is Actually Ruining Gen Alpha" (https://www.youtube.com/watch?v=8pR_Jpk2KnU) - art or an image we showed
+- DanDaSmartie: "How Brain Rot is TAKING OVER Gen Alpha" (https://www.youtube.com/watch?v=p-Qfa9FkvCE) - art or an image we showed
+- justmehabibi: "bro wtf is this brainrot 💀" (https://www.youtube.com/watch?v=JY9Y19yxevQ) - art or an image we showed
+- Visual Venture: "The Disturbing Rise of Brain Rot Content for Kids" (https://www.youtube.com/watch?v=pYOsZhxLSOM) - art or an image we showed
+- The Babylon Bee: "Babylon Bee vs. The Brain Rot of Generation Alpha" (https://www.youtube.com/watch?v=AOktxEGMQzg) - art or an image we showed
+- Jason McBason: "Is Gen Alpha brain rot content ruining society?" (https://www.youtube.com/watch?v=BLhLm-rNogs) - art or an image we showed
+- Cole Hastings: "Why Gen Alpha Doesn’t Speak English Anymore" (https://www.youtube.com/watch?v=gH6gaDBS8HA) - art or an image we showed
+- Visual Venture: "How the Internet Destroyed Generation Alpha" (https://www.youtube.com/watch?v=wKmj5p2XmBo) - art or an image we showed
+- Tokemon: "Brain Rot Is Ruining Gen Alpha" (https://www.youtube.com/watch?v=PIIoMAV8oQs) - art or an image we showed
+- Tyreke Simmonds: "Why Every Generation (Will) Hate Gen Beta" (https://www.youtube.com/watch?v=X0R0QMOebPo) - art or an image we showed
+- After Nightfall: "The Dark Future of Gen Alpha (The new GenZ)" (https://www.youtube.com/watch?v=YXxW_BuM0Dc) - art or an image we showed
+- KeidBoi: "Gen Z Vs Gen Alpha Brain Rot" (https://www.youtube.com/watch?v=pYUZrJFQnvI) - art or an image we showed
+- C-SPAN (https://www.youtube.com/watch?v=hpPt7xGx4Xo) - footage we showed
+- LastWeekTonight (https://www.youtube.com/watch?v=J6lyURyVz7k) - footage we showed
+- Wisaam (https://www.youtube.com/watch?v=8Ux3DKxxFoM) - footage we showed
+- NBC News (https://www.youtube.com/watch?v=n2H8wx1aBiQ) - footage we showed
+- CBS News (https://www.youtube.com/watch?v=WIfrMwql6Fo) - footage we showed
+- Reuters (https://www.youtube.com/watch?v=kHNtQHctNDo) - footage we showed
+- Fox News Clips (https://www.youtube.com/watch?v=jOszJuGXyUc) - footage we showed
+- Adam Smith Society (https://www.youtube.com/watch?v=wncgxj7-e3w) - footage we showed
+- CongressmanGT (https://www.youtube.com/watch?v=p8Lk1KwWEMo) - footage we showed
+- CBS Evening News (https://www.youtube.com/watch?v=MdUMQyB83H8) - footage we showed
+- CBS News (https://www.youtube.com/watch?v=LHQHj_Lt4oI) - footage we showed
+- 60 Minutes (https://www.youtube.com/watch?v=_Lx5VmAdZSI) - footage we showed
+- American Gaming Association (Senate testimony of Bill Miller) - footage we showed
+- American Psychiatric Association (https://www.psychiatry.org/patients-families/internet-gaming) - footage we showed
+- Associated Press, via WJLA (https://wjla.com/news/local/gallery/after-free-range-case-maryland-clarifies-solo-kids-policy-114718) - footage we showed
+- Associated Press, via PBS News (https://www.pbs.org/newshour/education/trump-threatens-to-cut-federal-aid-if-schools-dont-reopen) - footage we showed
+- EdSurge (https://edsurge.com/news/2019-03-08-report-the-credentials-people-get-are-not-always-the-ones-companies-want) - footage we showed
+- Belfield, Levin and Rosen, The Economic Value of Opportunity Youth - footage we showed
+- Learning Policy Institute (https://learningpolicyinstitute.org/product/understanding-cost-universal-vouchers-report) - footage we showed
+- Belgian Gaming Commission - footage we showed
+- George H. W. Bush, via The American Presidency Project (UC Santa Barbara) (https://www.presidency.ucsb.edu/documents/statement-the-childrens-television-act-1990) - footage we showed
+- Office of Management and Budget - footage we showed
+- Public Papers of the Presidents (U.S. Government Publishing Office) (https://www.govinfo.gov/content/pkg/PPP-2002-book2/html/PPP-2002-book2-doc-pg1607.htm) - footage we showed
+- The White House (George W. Bush archives) (https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020108-1.html) - footage we showed
+- ByteDance (https://www.bytedance.com/en/corporate-governance) - footage we showed
+- NPR (https://www.npr.org/2026/08/26/nx-s1-5944781/meta-settlemet-child-safety-lawsuit) - footage we showed
+- Office of California Assemblymember Patrick Ahrens - footage we showed
+- MDRC (https://www.mdrc.org/publication/career-academies-long-term-impacts-work-education-and-transitions-adulthood) - footage we showed
+- Congressional Budget Office - footage we showed
+- CBS News (https://www.cbsnews.com/news/free-range-maryland-parents-cleared-one-of-two-cases/) - footage we showed
+- Centers for Disease Control and Prevention (http://web.archive.org/web/20210214193654/https://www.cdc.gov/coronavirus/2019-ncov/community/schools-childcare/operation-strategy.html) - footage we showed
+- Omura et al., Preventive Medicine (https://pmc.ncbi.nlm.nih.gov/articles/PMC10917142/) - footage we showed
+- Shou Chew, TikTok (House testimony) - footage we showed
+- Adukia, Feigenberg and Momeni (NBER) - footage we showed
+- Common Sense Media (https://www.commonsensemedia.org/about-us/news/press-releases/common-sense-media-research-documents-media-use-among-infants-toddlers) - footage we showed
+- Brunner, Dougherty and Ross (University of Connecticut) - footage we showed
+- Ellwood P. Cubberley (1916), via Internet Archive (https://archive.org/download/publicschooladm00cubbuoft/publicschooladm00cubbuoft_djvu.txt) - footage we showed
+- Dictionary.com (https://www.dictionary.com/articles/word-of-the-year-2025) - footage we showed
+- Dixon et al., 2014 (https://pubmed.ncbi.nlm.nih.gov/24981507/) - footage we showed
+- Education Week (https://www.edweek.org/education/cut-now-pay-later-critics-assail-new-lunch-program/1981/09) - footage we showed
+- Facebook (https://web.archive.org/web/20121019122717/http://developers.facebook.com/blog/post/2009/10/23/simplifying-the-stream/) - footage we showed
+- Federal Communications Commission - footage we showed
+- Federal Election Commission (https://www.fec.gov/help-candidates-and-committees/registering-pac/types-nonconnected-pacs/) - footage we showed
+- Bloomberg, via Fortune (https://fortune.com/2024/03/13/tiktok-billionaire-jeff-yass-biggest-donor-2024-election/) - footage we showed
+- Reason (https://reason.com/1981/11/01/interview-with-mark-fowler/) - footage we showed
+- Federal Trade Commission (https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations) - footage we showed
+- Gates Foundation (https://www.gatesfoundation.org/stories/bill-gates-national-conference-of-state-legislatures-ncsl) - footage we showed
+- Goldwater Institute (https://www.goldwaterinstitute.org/arizona-enacts-goldwaters-school-choice-for-all-reform-to-empower-families/) - footage we showed
+- The Guardian (https://web.archive.org/web/20190101004403/https://www.theguardian.com/technology/2017/oct/05/smartphone-addiction-silicon-valley-dystopia) - footage we showed
+- Guess, Nagler and Tucker, Science Advances (https://pmc.ncbi.nlm.nih.gov/articles/PMC6326755/) - footage we showed
+- Eric A. Hanushek, Hoover Institution - footage we showed
+- Tristan Harris (http://web.archive.org/web/20180413173245/https://medium.com/thrive-global/how-technology-hijacks-peoples-minds-from-a-magician-and-google-s-design-ethicist-56d62ef5edf3) - footage we showed
+- Harvard Institute of Politics (https://iop.harvard.edu/youth-poll/latest-poll) - footage we showed
+- Frances Haugen (Senate testimony) - footage we showed
+- House Energy and Commerce Committee (https://energycommerce.house.gov/posts/e-and-c-leadership-celebrates-house-passage-of-kids-act) - footage we showed
+- Brookings (https://www.brookings.edu/articles/new-evidence-of-the-benefits-of-arts-education/) - footage we showed
+- Injury Prevention, via EurekAlert! (https://www.eurekalert.org/news-releases/1081887) - footage we showed
+- Reuters, via The Jakarta Post (https://www.thejakartapost.com/life/2018/08/03/chinas-bytedance-scrubs-musically-brand-in-favor-of-tiktok.html) - footage we showed
+- U.S. House Energy and Commerce Committee (1989 hearing record) - footage we showed
+- Education Week (https://www.edweek.org/education/federal-news-roundup/1981/10) - footage we showed
+- Urban Institute (https://www.urban.org/research/publication/kids-share-2026-report-federal-expenditures-children-through-2025-and-future) - footage we showed
+- Fumiko Nishino, Hitotsubashi University - footage we showed
+- NPR (https://www.npr.org/2026/03/25/nx-s1-5746125/meta-google-social-media-addiction-trial) - footage we showed
+- U.S. Congress (GovInfo) (https://www.govinfo.gov/content/pkg/PLAW-118publ59/html/PLAW-118publ59.htm) - footage we showed
+- CNN (https://transcripts.cnn.com/show/sotu/date/2021-09-12/segment/01) - footage we showed
+- Club for Growth (https://www.clubforgrowth.org/anti-school-freedom-republicans-face-reckoning-in-tuesdays-texas-primary/) - footage we showed
+- State attorneys general (complaint against Meta, 2023) - footage we showed
+- U.S. Supreme Court, via Cornell LII (https://www.law.cornell.edu/supremecourt/text/16-476) - footage we showed
+- National Assessment Governing Board - footage we showed
+- National Center for Education Statistics (NAEP Data Explorer) (https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=ECONDIS&jurisdiction=NT&stattype=ALC:BB&Year=2024R3,2019R3) - footage we showed
+- National Assessment Governing Board (https://www.nagb.gov/news-and-events/news-releases/2026/naep-long-term-trend-assessments-show-different-trends-for-9-and-13-year-olds.html) - footage we showed
+- National Commission on Excellence in Education (U.S. Department of Education) (https://web.archive.org/web/20110325170905/http://www2.ed.gov/pubs/NatAtRisk/risk.html) - footage we showed
+- National Bureau of Economic Research (https://www.nber.org/bah/2004number2/social-security-and-elderly-poverty) - footage we showed
+- Bacher-Hicks, Billings and Deming (NBER) (https://www.nber.org/papers/w26257) - footage we showed
+- Finkelhor, Hammer and Sedlak (U.S. Department of Justice) - footage we showed
+- Richard Nixon, via The American Presidency Project (UC Santa Barbara) (https://www.presidency.ucsb.edu/documents/veto-the-economic-opportunity-amendments-1971) - footage we showed
+- The New York Times (http://web.archive.org/web/20250325203050/https://www.nytimes.com/1981/08/16/opinion/topics-life-forms-life-defined.html) - footage we showed
+- Candice L. Odgers, Nature (https://www.nature.com/articles/d41586-024-00902-2) - footage we showed
+- Oxford University Press (https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/) - footage we showed
+- Pew Research Center (https://www.pewresearch.org/social-trends/2012/12/20/the-big-generation-gap-at-the-polls-is-echoed-in-attitudes-on-budget-tradeoffs/) - footage we showed
+- Pianta and Ansari, Educational Researcher - footage we showed
+- OECD (https://web.archive.org/web/20261213085746/https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/united-states_0c8cbc7c-en.html) - footage we showed
+- Ronald Reagan, via The American Presidency Project (UC Santa Barbara) (https://www.presidency.ucsb.edu/documents/memorandum-disapproval-bill-concerning-childrens-television) - footage we showed
+- Roblox Corporation (Form S-1 filing) (https://www.sec.gov/Archives/edgar/data/1315098/000119312520298230/d87104ds1.htm) - footage we showed
+- U.S. Senate - footage we showed
+- Sherman et al., Psychological Science (https://pmc.ncbi.nlm.nih.gov/articles/PMC5387999/) - footage we showed
+- U.S. Surgeon General - footage we showed
+- Texas Municipal Courts Education Center (https://tmcec.com/resources/truancy/2015-truancy-reform-bill-house-bill-2398) - footage we showed
+- TikTok (https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en) - footage we showed
+- The Texas Tribune (https://www.texastribune.org/2024/01/16/greg-abbott-jeff-yass-camapaign-donation/) - footage we showed
+- Texas House of Representatives - footage we showed
+- Voteview (https://voteview.com/rollcall/RH0970102) - footage we showed
+- The Washington Post (https://web.archive.org/web/20141229144632id_/http://www.washingtonpost.com/politics/how-bill-gates-pulled-off-the-swift-common-core-revolution/2014/06/07/a830e32e-ec34-11e3-9f5c-9075d5508f0a_story.html) - footage we showed
+- Al Jazeera (https://www.aljazeera.com/economy/2021/9/14/facebook-knows-instagram-is-harmful-to-teen-girls-wsj) - footage we showed
+- The Philadelphia Inquirer (op-ed by Jeff and Janine Yass) (https://www.inquirer.com/opinion/commentary/jeff-yass-janine-yass-school-vouchers-lifeline-scholarships-education-freedom-20230715.html) - footage we showed
+- Speech Record (https://www.youtube.com/watch?v=h5sQkSGTwFw) - footage we showed
+- Senator Josh Hawley: "Hawley Forces Zuckerberg To Apologize To Families Of Child Exploitation Victims In Big Tech Hearing" (https://www.youtube.com/watch?v=_dzJ1CaXwIM) - footage we showed
+- Associated Press: "Cuomo: School reopenings are a state decision" (https://www.youtube.com/watch?v=3HHfj3GYp34) - footage we showed
+- skibidi: "skibidi toilet" (https://www.youtube.com/watch?v=tzD9OxAHtzU) - footage we showed
+- ABC 7 Chicago: "Oxford's word of the year is 'brain rot'" (https://www.youtube.com/watch?v=7ciBR6Gdr5Q) - footage we showed
+- C-SPAN: "Sen. Lindsey Graham to Mark Zuckerberg: "You have blood on your hands."" (https://www.youtube.com/watch?v=zSTiLVHs8Nc) - footage we showed
+- Jubilee: "1 Millionaire Boss vs 20 Gen Z Workers (ft. Kevin O’Leary) | Surrounded" (https://www.youtube.com/watch?v=2c81cbv0SKk) - footage we showed
+- vlogbrothers: "Populism, Media Revolutions, and Our Terrible Moment" (https://www.youtube.com/watch?v=d8PndpFPL8g) - footage we showed
+- The Hill: "Gov. Gavin Newsom announces #COVID19 guidance for California schools | FULL EVENT" (https://www.youtube.com/watch?v=rT3UmANear4) - footage we showed
+- PBS NewsHour: "What's behind the decade-long 'learning recession' for American students" (https://www.youtube.com/watch?v=Kt37k2mAXjs) - footage we showed
+- Lukasz Kobus / European Union: "Visit of Bill Gates to the European Commission" (https://upload.wikimedia.org/wikipedia/commons/1/12/Visit_of_Bill_Gates%2C_Chair_of_the_Gates_Foundation_and_Founder_of_Breakthrough_Energy%2C_to_the_EC_%28P-070758-00-10%29.jpg) - art or an image we showed
+- Matt Buchanan: "Apple iPad Event" (https://upload.wikimedia.org/wikipedia/commons/c/c9/Steve_Jobs_with_the_Apple_iPad_no_logo.jpg) - art or an image we showed
+- Office of the Governor of California (https://upload.wikimedia.org/wikipedia/commons/1/14/Gavin_Newsom_-_9.2.2020.jpg) - art or an image we showed
+- Oliver F. Atkins, White House Photo Office / National Archives (https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Richard_M._Nixon_press_conference_-_NARA_-_194712.tif/lossy-page1-1920px-Richard_M._Nixon_press_conference_-_NARA_-_194712.tif.jpg) - art or an image we showed
+- House Creative Services (https://upload.wikimedia.org/wikipedia/commons/f/f4/Lauren_Boebert_117th_U.S_Congress_%283x4_cropped%29_%282%29.jpg) - art or an image we showed
+- U.S. House of Representatives (https://upload.wikimedia.org/wikipedia/commons/9/9f/Mike_Carey%2C_official_portrait_%28119th_Congress%29.jpg) - art or an image we showed
+- U.S. Congress (https://upload.wikimedia.org/wikipedia/commons/a/ae/Senator_Susan_Collins_2014_official_portrait.jpg) - art or an image we showed
+- U.S. House of Representatives (https://upload.wikimedia.org/wikipedia/commons/1/17/Scott_DesJarlais_118th_Congress.jpg) - art or an image we showed
+- Kristie Boyd; U.S. House Office of Photography (https://upload.wikimedia.org/wikipedia/commons/3/3a/Brian_Fitzpatrick_official_congressional_photo.jpg) - art or an image we showed
+- United States Government (https://upload.wikimedia.org/wikipedia/commons/4/42/Virginia_Foxx_official_photo_%28slight_crop%29.jpg) - art or an image we showed
+- Office of Congresswoman Ashley Hinson (https://upload.wikimedia.org/wikipedia/commons/c/c8/Congresswoman_Ashley_Hinson_Official_portrait.jpg) - art or an image we showed
+- U.S. House of Representatives (https://upload.wikimedia.org/wikipedia/commons/7/7d/Rep._Bill_Huizenga_-_118th_Congress_%28portrait_crop%29.jpg) - art or an image we showed
+- United States Senate (https://upload.wikimedia.org/wikipedia/commons/5/52/Official_headshot_of_US_Senator_Cindy_Hyde-Smith.jpg) - art or an image we showed
+- House Creative Committee (https://upload.wikimedia.org/wikipedia/commons/3/33/Victoria_Spartz_117th_U.S_Congress.jpg) - art or an image we showed
+- House Creative Services (https://upload.wikimedia.org/wikipedia/commons/5/54/Mariannette_Miller-Meeks_117th_U.S_Congress.jpg) - art or an image we showed
+- U.S. Congress (https://upload.wikimedia.org/wikipedia/commons/f/fe/Rep._Greg_Murphy_116th_Congress_Portrait.jpg) - art or an image we showed
+- US House of Representatives (https://upload.wikimedia.org/wikipedia/commons/5/5e/Steil_Headshot.jpg) - art or an image we showed
+- Brendan O'Hara, House Creative Services (https://upload.wikimedia.org/wikipedia/commons/0/0c/Mike_Turner_118th_Congress.jpeg) - art or an image we showed
+- unknown meme maker (via Imgflip) (https://i.imgflip.com/6svcux.jpg) - art or an image we showed
+- Spider-Man (1967 TV series), via Imgflip (https://i.imgflip.com/1tkjq9.jpg) - art or an image we showed
+- unknown meme maker (via Imgflip) (https://i.imgflip.com/43iv8l.jpg) - art or an image we showed
+- The White House (https://upload.wikimedia.org/wikipedia/commons/c/c4/P20260624JB-0517_%2855358627151%29.jpg) - art or an image we showed
+- Ronald Reagan Presidential Library / National Archives (photographer not recorded) (https://upload.wikimedia.org/wikipedia/commons/7/7b/Photograph_of_President_Reagan_addressing_the_Annual_Convention_of_the_National_Association_of_Evangelicals%28_%22Evil..._-_NARA_-_198535_%28cropped%29.jpg) - art or an image we showed
+- United States Congress (https://upload.wikimedia.org/wikipedia/commons/e/ea/Richard_Hudson%2C_official_portrait%2C_115th_Congress_%28cropped%29.jpg) - art or an image we showed
+- U.S. Senate Photographic Studio (https://upload.wikimedia.org/wikipedia/commons/b/b6/Roger_Marshall_117th_Congress_portrait.jpg) - art or an image we showed
+- House Creative Committee (https://upload.wikimedia.org/wikipedia/commons/b/be/David_Valadao_117th_U.S_Congress.jpg) - art or an image we showed
+- Office of Congressman Jeff Van Drew (https://upload.wikimedia.org/wikipedia/commons/2/29/Representative_Jeff_Van_Drew.jpg) - art or an image we showed
+- Official U.S. House photo (Office of Rep. Ann Wagner): "Ann Wagner official headshot" (https://upload.wikimedia.org/wikipedia/commons/f/f6/Ann_Wagner_Headshot_%28002%29_%28cropped%29.jpg) - art or an image we showed
+- Brian Thorpe, House Creative Services (https://upload.wikimedia.org/wikipedia/commons/4/4f/Rob_Wittman_official_portrait%2C_118th_Congress_%28cropped%29.jpg) - art or an image we showed
+- U.S. Senate Commerce Committee (Sen. Ted Stevens) (https://upload.wikimedia.org/wikipedia/commons/1/1b/Series_of_Tubes_-_Senator_Ted_Stevens.ogg) - footage we showed
+- Totally Tubular Jonathan: "ATTENTION EPIC FORTNITE GAMERS: John Wick Needs Your Help In Dusty Divot! (NOT REAL)" (https://www.youtube.com/watch?v=5P-Yk-Q2bWk) - footage we showed
+- The New York Times (https://web.archive.org/web/20200101112234/https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html) - footage we showed
+- Newgrounds (https://web.archive.org/web/20211230200038/https://www.newgrounds.com/flash/player) - footage we showed
+- YouTube Creator Blog (https://web.archive.org/web/20121020121935/http://youtubecreator.blogspot.com/2012/08/youtube-now-why-we-focus-on-watch-time.html) - footage we showed
+- Centers for Disease Control and Prevention (http://web.archive.org/web/20210213172838/https://www.cdc.gov/media/releases/2021/t0212-cdc-update-covid-19.html) - footage we showed
+- Stanford Report (https://web.archive.org/web/20250118050758/https://news.stanford.edu/stories/2019/11/high-school-students-unequipped-spot-fake-news) - footage we showed
+- U.S. Bureau of Labor Statistics (https://web.archive.org/web/20261204225629/https://www.bls.gov/emp/tables/education-summary.htm) - footage we showed
+- Autor, Dube and McGrew (NBER) (https://web.archive.org/web/20260114153008/https://www.nber.org/papers/w31010) - footage we showed
+- U.S. Senate (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00110.htm) - footage we showed
+- Clerk of the U.S. House (https://clerk.house.gov/Votes/2021385) - footage we showed
+- Congressional Research Service (https://www.govinfo.gov/bulkdata/BILLSUM/119/s/BILLSUM-119s1748.xml) - footage we showed
+- Real Time with Bill Maher: "New Rule: The "Hey Buddy" Generation | Real Time with Bill Maher (HBO)" (https://www.youtube.com/watch?v=mgKnKBdpnKc) - footage we showed
+- Icycol: "The Downfall Of The iPad Kid" (https://www.youtube.com/watch?v=236I4pFn8Jw) - art or an image we showed
+- TEDx Talks: "IPad Kids: The Downfall of The Young Mind | Carmen Torres | TEDxClonturk CC Youth" (https://www.youtube.com/watch?v=itxpd_u7Y-Q) - art or an image we showed
+- 7-ElevenZ: "iPad Kids When You Take Their iPad Away 😭☠️" (https://www.youtube.com/watch?v=pP_txEDq7j4) - art or an image we showed
+- FortSauce: "Fortnite Storm Timelapse!" (https://www.youtube.com/watch?v=2lixxyWAwKQ) - footage we showed
+- Andrés Rojas: "Storm completely closes in Fortnite" (https://www.youtube.com/watch?v=zzmvAVWG0Xw) - footage we showed
+- TomKofod: "Fortnite | Storm Eye Shrinking to Inexistence" (https://www.youtube.com/watch?v=ZHz48nHhY7U) - footage we showed
+- Zac V2: "This is What iPad Kids Look Like in 2026" (https://www.youtube.com/watch?v=vk_u2BYTBEk) - art or an image we showed
+- Wackawackamunv2: "IPad Kids Are Cooked" (https://www.youtube.com/watch?v=92M3edVip7E) - art or an image we showed
+- budgetz: "67 kid full video (original)" (https://www.youtube.com/watch?v=XEFZ30Cvdnc) - footage we showed
+- kathynguyen782 (https://www.tiktok.com/@kathynguyen782/video/7679071815980829966) - footage we showed
+- wilbertymilan (https://www.tiktok.com/@wilbertymilan/video/7284049321446722859) - footage we showed
+- wilbertymilan (https://www.tiktok.com/@wilbertymilan/video/7308098930187701546) - footage we showed
+- ItzCringes: "WHY ARE IPAD KIDS LIKE THIS…😭" (https://www.youtube.com/watch?v=qIZz0Oby5Js) - footage we showed
+- Tik Tok Mix: ""Angry Kid Throws Tantrum When Parents Take Away His Ipad!" #comfortzone #focus  #funny #duet" (https://www.youtube.com/watch?v=QGCAMzLTiZg) - footage we showed
+- ControversialClips: "Kid's Tantrum Took The Worse Turn..." (https://www.youtube.com/watch?v=c5J3ydWJDiI) - footage we showed
+- Lewis Hine / National Archives (https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Photograph_of_a_Young_Shrimp_Picker_Named_Manuel_-_NARA_-_523394.tif/lossy-page1-1920px-Photograph_of_a_Young_Shrimp_Picker_Named_Manuel_-_NARA_-_523394.tif.jpg) - art or an image we showed
+- Jackson, Wigger and Xiong (NBER) (https://web.archive.org/web/20260625011744/https://www.nber.org/system/files/working_papers/w24203/w24203.pdf) - footage we showed
+- The White House (Obama archives) (https://obamawhitehouse.archives.gov/the-press-office/2011/09/23/remarks-president-no-child-left-behind-flexibility) - footage we showed
+- Tony Webster: "Suburban Cul-de-sacs" (https://upload.wikimedia.org/wikipedia/commons/d/d7/Suburban_Cul-de-sacs.jpg) - art or an image we showed
+- Education Scorecard (https://educationscorecard.org/wp-content/uploads/2026/05/Education_Scorecard_May_2026_Report.pdf) - footage we showed
+- Joutsa et al., NeuroImage (via Europe PMC) (https://europepmc.org/article/MED/22348881) - footage we showed
+- Federal Trade Commission (https://www.ftc.gov/news-events/news/press-releases/2019/09/google-youtube-will-pay-record-170-million-alleged-violations-childrens-privacy-law) - footage we showed
+- U.S. Code (GovInfo) (https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap91.htm) - footage we showed
+- Florida Department of Education (https://web.archive.org/web/20200708013923/http://fldoe.org/core/fileparse.php/19861/urlt/2020-EO-06-SlideDeck.pdf) - footage we showed
+- Harvard Magazine (https://www.harvardmagazine.com/teaching-learning/education-recovery-scorecard-2025) - footage we showed
+- The Texas Tribune (https://www.texastribune.org/2015/06/19/texas-decriminalize-truancy-after-abbott-signs-bil/) - footage we showed
+- Education Week (https://epe.brightspotcdn.com/63/2d/5eae81dd4311ac100802eb7b2272/2026-edweek-the-state-of-teaching-data-downloadable.pdf) - footage we showed
+- CBS News / Axios (https://www.youtube.com/watch?v=WIfrMwql6Fo) - art or an image we showed
+- Australian Senate broadcast, via 6 News Australia (https://www.youtube.com/watch?v=tJi0QwGlTTk) - art or an image we showed
+- Manhattan Institute (https://www.youtube.com/watch?v=U58yXE5pS1M) - art or an image we showed
+- FOX 4 Dallas-Fort Worth (https://www.youtube.com/watch?v=dE2XDZlKjBg) - art or an image we showed
+- Fox News (https://www.youtube.com/watch?v=h61hhGMe_oA) - art or an image we showed
+- Fox News Digital, via Club for Growth (https://www.youtube.com/watch?v=V-TigC8z80Y) - art or an image we showed
+- The Breakfast Club (Power 105.1 / iHeart) (https://www.youtube.com/watch?v=lRyhzM1Tsyc) - art or an image we showed
+- Shou Chew, TikTok (House testimony) (https://docs.house.gov/meetings/IF/IF00/20230323/115519/HHRG-118-IF00-Wstate-ChewS-20230323.pdf) - footage we showed
+- Pew Research Center (https://www.pewresearch.org/internet/2026/07/01/majority-of-americans-support-banning-social-media-for-kids-under-16/) - footage we showed
+- Sen. Joe Manchin (http://web.archive.org/web/20211220234845/https://www.manchin.senate.gov/newsroom/press-releases/manchin-statement-on-build-back-better-act) - footage we showed
+- Federal Election Commission (https://www.fec.gov/data/receipts/?committee_id=C00794396&contributor_name=yass) - footage we showed
+- Arizona Secretary of State, See The Money (https://seethemoney.az.gov/Reporting/Explore#JurisdictionId=0|Page=2|startYear=2021|endYear=2022|IsLessActive=false|ShowOfficeHolder=false|TablePage=1|TableLength=10) - footage we showed
+- Office of Management and Budget, via FRASER (http://web.archive.org/web/20131016160319/http://fraser.stlouisfed.org/docs/publications/usbudget/bus_1988.pdf) - footage we showed
+- Official White House Photo (https://upload.wikimedia.org/wikipedia/commons/d/db/P20260929DT-1655_%2855561811540%29.jpg) - art or an image we showed
+- Cecil W. Stoughton, White House / LBJ Library (https://upload.wikimedia.org/wikipedia/commons/3/32/Signing_of_the_EOA.jpg) - art or an image we showed
+- David Lienemann, White House (https://upload.wikimedia.org/wikipedia/commons/8/8c/Obama_delivered_remarks_on_debt_limit_and_deficit_reduction.jpg) - art or an image we showed
+- Genius: "Skrilla “Doot Doot (6 7)” Lyrics & Meaning | Genius Verified" (https://www.youtube.com/watch?v=ooKPBYlmCA0) - footage we showed
+- McMansion Hell (Kate Wagner) (https://mcmansionhell.com/) - footage we showed
+- Alan Dunn (Syracuse University Art Museum) (https://onlinecollections.syr.edu/objects/26848/by-heaven-i-say-there-should-be-a-generation-gap) - art or an image we showed
+- The Simpsons (Fox), S5E20, 1994 (https://www.dbreunig.com/img/skinner_children.jpg) - art or an image we showed
+- unknown meme maker (found online) (http://static1.squarespace.com/static/5ac39676b98a78a261a99fb9/5ac7775803ce645753224b35/5df1d7b0997bef3b2e07c4ca/1626451407236/memed-io-output+(1).jpeg) - art or an image we showed
+- NPR, Newser, Education Week (https://www.edweek.org/education/is-pizza-a-vegetable-in-school-lunches-congress-says-yes/2011/11) - art or an image we showed
+- White House Photographic Collection (Reagan Library / National Archives) (https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_at_a_Signing_Ceremony_for_Economic_Recovery_Tax_Act_Hr_4242_and_Omnibus_Budget_Reconciliation_Act_Hr_3982_of_1981_at_Rancho_Del_Cielo_-_DPLA_-_236c3e31ff6d67a6a88841bde1b09293.jpg) - art or an image we showed
+- Speech Record (White House footage) (https://www.youtube.com/watch?v=h5sQkSGTwFw) - art or an image we showed
+- NBC News: "Surveillance video shows Lauren Boebert vaping during 'Beetlejuice'" (https://www.youtube.com/watch?v=Hq-DvmZsn5s) - footage we showed
+- CBS Evening News: "Susan Collins says she'll vote to acquit Trump" (https://www.youtube.com/watch?v=eUcWYIHIT44) - footage we showed
+- ABC News: "Republican Senate candidate Cindy Hyde-Smith sparks controversy" (https://www.youtube.com/watch?v=RKca_6PoDqk) - footage we showed
+- MS NOW: "Mississippi Sen. Hyde-Smith Caught On Video Joking About 'Public Hanging' | Craig Melvin | MSNBC" (https://www.youtube.com/watch?v=9sIOJ7r3cTQ) - footage we showed
+- KSN TV: "Senator Roger Marshall booed at Northwest Kansas town hall" (https://www.youtube.com/watch?v=wKP6v9QnCa4) - footage we showed
+- Bladabladabloo: "Attention all Fortnite gamers (Reupload)" (https://www.youtube.com/watch?v=TrJR1GJJIBg) - footage we showed
+- sgniniameR: "Attention All Roblox Gamers" (https://www.youtube.com/watch?v=LdBmU9AWXbU) - footage we showed
+- deathmule: "Fortnite All Dances Season 1 to 4" (https://www.youtube.com/watch?v=2XtLEp0XAII) - footage we showed
+- Disney/Pixar (The Incredibles, 2004) (https://www.youtube.com/watch?v=IRPI3lSACFc) - footage we showed
+- ArenLeBrun (https://commons.wikimedia.org/wiki/File:Troy_Jackson_in_the_Senate_Chamber_(cropped).jpg) - art or an image we showed
+- Tammy Baldwin (https://commons.wikimedia.org/wiki/File:Scott_Colom_and_Tammy_Baldwin_in_November_2026_(cropped_3).jpg) - art or an image we showed
+- Leoniceno (https://commons.wikimedia.org/wiki/File:Adam_Hamilton_campaign_rally,_Newton,_Kansas,_30_Oct_2026_(3x4_cropped).jpg) - art or an image we showed
+- U.S. Navy (https://commons.wikimedia.org/wiki/File:Eileen_H._Laubacher_(3).jpg) - art or an image we showed
+- Iowa General Assembly (https://commons.wikimedia.org/wiki/File:Joshua_Turek_(cropped_2).jpg) - art or an image we showed
+- Maremoto Fund (https://commons.wikimedia.org/wiki/File:Randy_Villegas_at_Vota_Palooza_in_2024_(cropped).jpg) - art or an image we showed
+- Ballotpedia (photographer not stated) (https://ballotpedia.org/J.D._Ford) - art or an image we showed
+- Iowa General Assembly (https://commons.wikimedia.org/wiki/File:ChristinaBohannan.jpg) - art or an image we showed
+- Ballotpedia (photographer not stated) (https://ballotpedia.org/Sean_McCann) - art or an image we showed
+- House Creative Services (https://commons.wikimedia.org/wiki/File:Fred_Wellman_Congressional_Portrait.jpg) - art or an image we showed
+- Office of Congresswoman Nellie Pou (https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Mullock-cropped).jpeg) - art or an image we showed
+- Raymond Smith campaign website, via NC Newsline (https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/) - art or an image we showed
+- Nathan Howard / Associated Press, via WUNC (https://www.wunc.org/politics/2026-11-22/chuck-hubbard-defeats-rep-virginia-foxx) - art or an image we showed
+- Richard Ojeda, campaign Flickr account (https://commons.wikimedia.org/wiki/File:Richard_Ojeda_shirt.jpg) - art or an image we showed
+- Ballotpedia (photographer not stated) (https://ballotpedia.org/Kristina_Knickerbocker) - art or an image we showed
+- Ballotpedia (photographer not stated) (https://ballotpedia.org/Don_Leonard) - art or an image we showed
+- Ballotpedia (photographer not stated) (https://ballotpedia.org/Bob_Harvie) - art or an image we showed
+- Ballotpedia (photographer not stated) (https://ballotpedia.org/Victoria_Broderick) - art or an image we showed
+- Photo courtesy campaign, via Virginia Mercury (https://virginiamercury.com/2025/09/08/shannon-taylor-launches-bid-to-represent-virginias-1st-congressional-district/) - art or an image we showed
+- Photo courtesy of the Berman campaign, via WPR (https://www.wpr.org/news/democrat-mitchell-berman-will-face-gop-rep-bryan-steil-in-1st-congressional-district) - art or an image we showed
+- Disney/Pixar (The Incredibles, 2004) - art or an image we showed
+- QCX LLC, doing business as Polymarket US (CFTC filing) (https://www.cftc.gov/filings/orgrules/rules12012660925.pdf) - footage we showed
+- U.S. Department of Justice OPR; The New York Times (https://www.justice.gov/opr/page/file/1336471/download) - footage we showed
+- Facebook posts via 404 Media, Stanford Internet Observatory, NBC News (https://www.nbcnews.com/tech/tech-news/facebook-users-say-amen-bizarre-ai-generated-images-jesus-rcna143965) - footage we showed
+- NBC News (https://www.nbcnews.com/tech/tech-news/facebook-users-say-amen-bizarre-ai-generated-images-jesus-rcna143965) - art or an image we showed
+- 404 Media (https://www.404media.co/facebooks-algorithm-is-boosting-ai-spam-that-links-to-ai-generated-ad-laden-click-farms/) - art or an image we showed
+- Stanford Internet Observatory (https://cyber.fsi.stanford.edu/node/36041) - art or an image we showed
+- U.S. Department of Agriculture (https://commons.wikimedia.org/wiki/File:Greg_Abbott_2026.jpg) - art or an image we showed
+- School Freedom Fund (https://www.schoolfreedomfund.org/) - art or an image we showed
+- Club for Growth (https://www.clubforgrowth.org/) - art or an image we showed
+- AFC Victory Fund (https://www.afcvf.com/) - art or an image we showed
+- Americans for Prosperity (https://americansforprosperity.org/) - art or an image we showed
+- Texas Legislative Reference Library (https://lrl.texas.gov/legeLeaders/members/lrlhome.cfm) - art or an image we showed
+- Darwinek (Wikimedia Commons) (https://commons.wikimedia.org/wiki/File:Flag-map_of_Texas.svg) - art or an image we showed
+- Oliver F. Atkins, White House Photo Office / National Archives (https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Richard_M._Nixon_press_conference_-_NARA_-_194712.tif/lossy-page1-1920px-Richard_M._Nixon_press_conference_-_NARA_-_194712.tif.jpg) - footage we showed
+- US Department of Education (https://web.archive.org/web/2012id_/http://www2.ed.gov/programs/racetothetop/executive-summary.pdf) - footage we showed
+- @reddslym.bsky.social (Bluesky) (https://bsky.app/profile/reddslym.bsky.social/post/3mgwyl27eo226) - footage we showed
+- ABC (Abbott Elementary) (https://www.youtube.com/watch?v=PqWuTK6JkUs) - footage we showed
+- ABC News (https://www.youtube.com/watch?v=8zacJCkpMXc) - footage we showed
+- ABC 33/40 (https://www.youtube.com/watch?v=h4x-uktTdD4) - footage we showed
+- Associated Press (https://www.youtube.com/watch?v=Vc2iBs0XnyI) - footage we showed
+- AP Archive (https://www.youtube.com/watch?v=mATOei-c71c) - footage we showed
+- CBS Evening News (https://www.youtube.com/watch?v=gMzKdDS9IJ4) - footage we showed
+- CBS Sunday Morning (https://www.youtube.com/watch?v=XkUhA-mu9XM) - footage we showed
+- CBS Evening News (https://www.youtube.com/watch?v=U6nYVPnCceg) - footage we showed
+- CBS LA (https://www.youtube.com/watch?v=iP46Kwf_Itg) - footage we showed
+- ABC News (https://www.youtube.com/watch?v=f6LtEplj42A) - footage we showed
+- Gates Foundation (https://www.youtube.com/watch?v=emfZ7CAgbzk) - footage we showed
+- C-SPAN (https://www.youtube.com/watch?v=Lq32sECQ9g8) - footage we showed
+- A/V Geeks 16mm Films (https://www.youtube.com/watch?v=cFbXdp4QtTA) - footage we showed
+- Hoover Institution (https://www.youtube.com/watch?v=wK_f-358bVI) - footage we showed
+- HuntleyFilmArchives (https://www.youtube.com/watch?v=5WSNZP3eC2U) - footage we showed
+- KPRC 2 Click2Houston (https://www.youtube.com/watch?v=5JiokOnGRqo) - footage we showed
+- KTLA 5 (https://www.youtube.com/watch?v=fdz_cbQ7Wt4) - footage we showed
+- News 8 Now (https://www.youtube.com/watch?v=0rSEFsNLWKs) - footage we showed
+- CNN (https://www.youtube.com/watch?v=oWyHK2nMcls) - footage we showed
+- Fox News (https://www.youtube.com/watch?v=h61hhGMe_oA) - footage we showed
+- NBC News (https://www.youtube.com/watch?v=phTeUGEYNC0) - footage we showed
+- 20th Century Fox, Office Space (1999); posted by Movieclips (https://www.youtube.com/watch?v=jsLUidiYm0w) - footage we showed
+- PBS NewsHour (https://www.youtube.com/watch?v=a2Gc3CUIk0k) - footage we showed
+- TBS NEWS DIG Powered by JNN (https://www.youtube.com/watch?v=tIpQpD3J3_w) - footage we showed
+- The Union Herald (Senate floor video) (https://www.youtube.com/watch?v=nBM59jvu-7U) - footage we showed
+- TMJ4 News (https://www.youtube.com/watch?v=55tyzmwVtuE) - footage we showed
+- KSAT 12 (https://www.youtube.com/watch?v=ORadSZxhzso) - footage we showed
+- ND Film Group (for Umoja Student Development Corporation) (https://www.youtube.com/watch?v=B6inVs4Op8I) - footage we showed
+- WAFB (https://www.youtube.com/watch?v=BtlGsM_fE7g) - footage we showed
+- WBNS 10TV (https://www.youtube.com/watch?v=UB2ZQSo-sSc) - footage we showed
+- The Biden White House (https://www.youtube.com/watch?v=cLwz03hwD1g) - footage we showed
+- The White House (https://www.youtube.com/watch?v=D3urjiwp_wQ) - footage we showed
+- @reddslym.bsky.social (Bluesky) (https://bsky.app/profile/reddslym.bsky.social/post/3mgwyl27eo226) - art or an image we showed
+- Amazon listings and seller photos: Lunch Money, KESIHAN, Dion Wear; collage by @latenightposter on Twitter, March 28, 2019, via Meme.com (https://www.amazon.com/dp/B0GYGGMS9R) - footage we showed
+- American Gaming Association (Senate testimony of Bill Miller) (https://www.commerce.senate.gov/wp-content/uploads/meetings/bddea854-94c8-5ba9-aca1-3920c8e1742b/Bill-Miller-Written-Testimony-Senate-Commerce-Committee.-docx88_58dcc0fb-c533-4a0a-976b-d126a47ece92-1.pdf) - footage we showed
+- US Bureau of Labor Statistics (https://www.bls.gov/emp/tables/education-summary.htm) - footage we showed
+- US Government Publishing Office (https://www.govinfo.gov/content/pkg/BUDGET-2006-BUD/pdf/BUDGET-2006-BUD-14.pdf) - footage we showed
+- EdChoice (https://www.edchoice.org/school-choice/education-savings-account/) - footage we showed
+- Meta (https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/) - footage we showed
+- Newgrounds (https://web.archive.org/web/20030605192227/http://www.newgrounds.com/) - footage we showed
+- The Wall Street Journal (Georgia Wells, Jeff Horwitz, Deepa Seetharaman) (http://web.archive.org/web/20210914142339/https://www.wsj.com/articles/facebook-knows-instagram-is-toxic-for-teen-girls-company-documents-show-11631620739) - footage we showed
+- Congressional Budget Office (https://web.archive.org/web/20261214195121id_/https://www.cbo.gov/system/files/2026-01/61879-Demographic-Outlook.pdf) - footage we showed
+- Adukia, Feigenberg and Momeni (NBER) (https://nber.org/system/files/working_papers/w31675/revisions/w31675.rev0.pdf) - footage we showed
+- Ellwood P. Cubberley, Public School Administration (1916), Internet Archive (https://archive.org/details/publicschooladm00cubbuoft) - footage we showed
+- Ayako Kondo (RIETI) (https://www.rieti.go.jp/jp/publications/dp/23e042.pdf) - footage we showed
+- Aspen Institute Forum for Community Solutions (https://www.aspencommunitysolutions.org/wp-content/uploads/2026/07/OYF-ROI-Memo-7.2.26.pdf) - footage we showed
+- The Washington Post (https://web.archive.org/web/20180106030914/https://www.washingtonpost.com/politics/how-bill-gates-pulled-off-the-swift-common-core-revolution/2014/06/07/a830e32e-ec34-11e3-9f5c-9075d5508f0a_story.html) - footage we showed
+- Aristotle, Rhetoric, Book II, tr. W. Rhys Roberts (MIT Internet Classics Archive) (http://classics.mit.edu/Aristotle/rhetoric.2.ii.html) - footage we showed
+- Frances Haugen (Senate testimony) (https://www.commerce.senate.gov/services/files/FC8A558E-824E-4914-BEDB-3A7B1190BD49) - footage we showed
+- The Harvard Gazette (https://news.harvard.edu/gazette/story/2022/05/remote-learning-likely-widened-racial-economic-achievement-gap/) - footage we showed
+- Eric A. Hanushek, Hoover Institution (https://www.hoover.org/sites/default/files/research/docs/Hanushek_The%20Pandemic%20in%20Perspective_web-250908.pdf) - footage we showed
+- Internal Revenue Service (https://www.irs.gov/credits-deductions/tax-year-2021-filing-season-2022-child-tax-credit-frequently-asked-questions-topic-a-2021-child-tax-credit-basics) - footage we showed
+- Office of the Texas Governor (https://gov.texas.gov/news/post/governor-abbott-signs-landmark-school-choice-legislation-into-law) - footage we showed
+- Belgian Gaming Commission (https://www.skadden.com/-/media/files/publications/2019/08/video-gaming-egaming-law-update/fn12_onderzoeksrapportlootboxenengelspublicatie.pdf?la=en) - footage we showed
+- Office of California Assemblymember Patrick Ahrens (https://a26.asmdc.org/sites/a26.asmdc.org/files/2025-10/10-1-2025_ab_461_repealing_truancy_criminal_offense_signed.pdf) - footage we showed
+- Brunner, Dougherty and Ross (University of Connecticut) (https://media.economics.uconn.edu/working/2019-13.pdf) - footage we showed
+- Federal Communications Commission (https://docs.fcc.gov/public/attachments/FCC-00-344A1.pdf) - footage we showed
+- Fortune / Bloomberg (Tom Maloney) (https://fortune.com/2024/03/13/tiktok-billionaire-jeff-yass-biggest-donor-2024-election/) - footage we showed
+- Indeed Hiring Lab (https://hiringlab.indeed.com/2026/07/23/the-labor-market-is-tilting-toward-seniority/) - footage we showed
+- Joutsa et al., NeuroImage (via Europe PMC) (https://pubmed.ncbi.nlm.nih.gov/22348881/) - footage we showed
+- U.S. House Energy and Commerce Committee (1989 hearing record) (https://files.eric.ed.gov/fulltext/ED315048.pdf) - footage we showed
+- KJZZ (https://www.kjzz.org/2022-09-30/content-1813924-save-our-schools-arizona-fails-gather-enough-signatures-school-voucher-bill) - footage we showed
+- State attorneys general (complaint against Meta, 2023) (https://ag.ny.gov/sites/default/files/court-filings/meta-multistate-complaint.pdf) - footage we showed
+- National Assessment Governing Board (https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/naep2024-pressrelease-final.pdf) - footage we showed
+- National Assessment Governing Board (https://www.nagb.gov/content/dam/nagb/en/documents/naep/achievement-levels-descriptions.pdf) - footage we showed
+- Dee and Jacob (NBER) (https://www.nber.org/papers/w15531) - footage we showed
+- Pianta and Ansari, Educational Researcher (https://www.gwern.net/doc/sociology/2018-pianta.pdf) - footage we showed
+- Polymarket (https://polymarket.com/tos) - footage we showed
+- US Government Publishing Office (https://www.govinfo.gov/content/pkg/BILLS-119s1748is/pdf/BILLS-119s1748is.pdf) - footage we showed
+- U.S. Senate (https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-12-19/pdf/CCAL-119scal-2026-12-19.pdf) - footage we showed
+- U.S. Surgeon General (https://web.archive.org/web/20230523133242id_/https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf) - footage we showed
+- US Government Publishing Office (https://www.govinfo.gov/content/pkg/PLAW-119publ12/pdf/PLAW-119publ12.pdf) - footage we showed
+- Texas Municipal Courts Education Center (https://www.tmcec.com/resources/truancy/2015-truancy-reform-bill-house-bill-2398/) - footage we showed
+- Texas House of Representatives (https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY46FINAL.PDF) - footage we showed
+- Elektrobear (https://moonanagames.itch.io/80-songs-pack) - art or an image we showed
+- Elektrobear (https://moonanagames.itch.io/81-song-pack) - art or an image we showed
+- Tik Tok Mix (https://www.youtube.com/watch?v=QGCAMzLTiZg) - footage we showed
+- ControversialClips (https://www.youtube.com/watch?v=c5J3ydWJDiI) - footage we showed
+- Danny Rayes (https://www.youtube.com/watch?v=jkhL0NDvODs) - footage we showed
+- the author - art or an image we showed
+- Spider-Man (1967 TV series), via Imgflip (https://i.imgflip.com/3eqjd8.jpg) - footage we showed
+- Top Gear (BBC); Google logo (https://i.imgflip.com/43iv8l.jpg) - footage we showed
+- unknown meme maker (via Imgflip) (https://i.imgflip.com/208sa0.jpg) - art or an image we showed
+- Simply Finance (https://www.youtube.com/watch?v=1kbtpI1vbkg) - footage we showed
+- homestarrunner.com main page (rec. Stomper1232); rage comic via Know Your Meme; AddictingGames intro (posted by RussianMediaCreator23); Armor Games intro (posted by Digital Media Resources) (https://www.youtube.com/watch?v=h0AGfxhze60) - footage we showed
+- Lewis Hine, National Child Labor Committee, Library of Congress (https://www.loc.gov/pictures/collection/nclc/item/2018675329/) - footage we showed
+- Marion Post Wolcott, Farm Security Administration, Library of Congress (https://www.loc.gov/item/2017802507/) - footage we showed
+- Lewis Hine, National Child Labor Committee, National Archives (https://commons.wikimedia.org/wiki/File:Breaker_boys_working_in_Ewen_Breaker._S._Pittston,_Pa._-_NARA_-_523380.jpg) - footage we showed
+- Arthur Rothstein, Farm Security Administration, Library of Congress (https://www.loc.gov/item/2017760335/) - footage we showed
+- Burke & Atwell, Library of Congress (https://commons.wikimedia.org/wiki/File:Franklin_(Chicago)_summer_open_air_school,_1917,_manual_training_class_-_Burke_%26_Atwell,_Chgo._LCCN2006683708.jpg) - footage we showed
+- City of Portland (OR) Archives, Housing Authority of Portland photographs, A2001-025.1027 (https://efiles.portlandoregon.gov/Record/3415) - footage we showed
+- Kampus Production (https://www.pexels.com/photo/an-elderly-man-with-eyeglasses-using-his-cell-phone-6667751/) - footage we showed
+- The White House (https://commons.wikimedia.org/wiki/File:The_White_House_-_54410788475.jpg) - footage we showed
+- David E. Lucas, Columbus Metropolitan Library via DPLA (https://upload.wikimedia.org/wikipedia/commons/2/26/Cul-de-sac_aerial_view_-_DPLA_-_a4281d7ed944d9fab90179042bf7061b.jpg) - art or an image we showed
+- Ji Pyeong Kwon (https://www.youtube.com/watch?v=ja7JAJNe8a0) - art or an image we showed
+- Activision (Call of Duty) - art or an image we showed
+- Common Sense Media (https://www.commonsensemedia.org/about-us/news/press-releases/common-sense-media-research-documents-media-use-among-infants-toddlers) - art or an image we showed
+- papelshop (Flickr) (https://www.flickr.com/photos/papelshop/6140555712/) - art or an image we showed
+- papelshop (Flickr) (https://www.flickr.com/photos/papelshop/6140555486/) - art or an image we showed
+- papelshop (Flickr) (https://www.flickr.com/photos/papelshop/6140555304/) - art or an image we showed
+- The New York Times, Fortune, NBC New York, ABC7 Los Angeles (https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html) - footage we showed
+- ABC7 San Francisco, PBS NewsHour / AP, Government Executive, ABC7 Chicago / CNN (https://abc7news.com/archive/9012963/) - footage we showed
+- Teacher Therapy (https://www.youtube.com/watch?v=g8RatPvRO-w) - art or an image we showed
+- FOX 4 Dallas-Fort Worth (https://www.youtube.com/watch?v=dE2XDZlKjBg) - footage we showed
+- ABC 7 Chicago (https://www.youtube.com/watch?v=7ciBR6Gdr5Q) - footage we showed
+- Associated Press (https://www.youtube.com/watch?v=3HHfj3GYp34) - footage we showed
+- LiveNOW from FOX (https://www.youtube.com/watch?v=mAod9s0mw3Y) - footage we showed
+- Detroit Free Press (https://www.youtube.com/watch?v=hMUE-Sm_EgM) - footage we showed
+- PBS NewsHour (https://www.youtube.com/watch?v=Kt37k2mAXjs) - footage we showed
+- Eyewitness News ABC7NY (https://www.youtube.com/watch?v=LRkgXOaORyM) - footage we showed
+- Real Time with Bill Maher (https://www.youtube.com/watch?v=mgKnKBdpnKc) - footage we showed
+- The Hill (https://www.youtube.com/watch?v=rT3UmANear4) - footage we showed
+- POLITICO (https://www.youtube.com/watch?v=PHD5PnGBpUw) - footage we showed
+- Genius (https://www.youtube.com/watch?v=ooKPBYlmCA0) - footage we showed
+- The Wall Street Journal (https://www.youtube.com/watch?v=S2g0TwfecJE) - footage we showed
+- Manhattan Institute (https://www.youtube.com/watch?v=U58yXE5pS1M) - footage we showed
+- Senator Josh Hawley (https://www.youtube.com/watch?v=_dzJ1CaXwIM) - footage we showed
+- vergil114 (game: Epic Games) (https://www.youtube.com/watch?v=6dMmLUWDW2A) - footage we showed
+- Siyan FN (https://www.youtube.com/watch?v=PWHqeq2TpII) - footage we showed
+- KUSI News (uploaded by San Diego Unified School District) (https://www.youtube.com/watch?v=hgXMtV2y9p8) - footage we showed
+- TriStar Pictures, Matilda (1996); posted by Epic Scenes / FilmIsNow (https://www.youtube.com/watch?v=HCtVfkZ3TJg) - footage we showed
+- Lauren Lanmon (CBS 7 News) (https://www.youtube.com/watch?v=62wztrhnUDA) - footage we showed
+- Etacude English Teachers (https://www.youtube.com/watch?v=Tsx4Qd3kd-0) - footage we showed
+- C-SPAN (https://www.youtube.com/watch?v=zSTiLVHs8Nc) - footage we showed
+- Hugo Faces (https://www.youtube.com/watch?v=9mEQmrw6JpA) - footage we showed
+- Totally Tubular Jonathan (https://www.youtube.com/watch?v=5P-Yk-Q2bWk) - footage we showed
+- Good Morning America (https://www.youtube.com/watch?v=Qf-KZWR1dmg) - footage we showed
+- WOOD TV8 (https://www.youtube.com/watch?v=FjY_4xppzEw) - footage we showed
+- CBS Philadelphia (https://www.youtube.com/watch?v=zAZ4P5uaiRI) - footage we showed
+- vlogbrothers (https://www.youtube.com/watch?v=d8PndpFPL8g) - footage we showed
+- CBS News (https://www.youtube.com/watch?v=iAEaM8j27gA) - footage we showed
+- WECT News 6 (https://www.youtube.com/watch?v=QCoeCk8XFao) - footage we showed
+- WGAL News 8 (https://www.youtube.com/watch?v=yTSZouNgqmo) - footage we showed
+- MrGStreamz (https://www.youtube.com/watch?v=X4Shwz0W7f8) - footage we showed
+- PCGamesN (https://www.youtube.com/watch?v=vrSUpFKZdxY) - footage we showed
+- skibidi (https://www.youtube.com/watch?v=tzD9OxAHtzU) - footage we showed
+- Figrus (https://www.youtube.com/watch?v=6T0f7iUyiVM) - footage we showed
+

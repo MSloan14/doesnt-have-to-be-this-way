@@ -1,0 +1,480 @@
+# Is Gen Alpha Cooked?: sources
+
+Every source the video cites, by chapter, in the order it comes up. Polls, votes and filings link to the original where one exists.
+
+Credits for the footage, photos and music are on the [credits](credits.md) page.
+
+## Intro
+
+- NAEP Data Service API (nationsreportcard.gov), reading grade 8, nation public+private (NT), all students <https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=8&subscale=RRPCM&variable=TOTAL&jurisdiction=NT&stattype=MN:MN&Year=1992R2,1994R2,1998R3,2002R3,2003R3,2005R3,2007R3,2009R3,2011R3,2013R3,2015R3,2017R3,2019R3,2022R3,2024R3>
+- Table 3. Poverty Status of People by Age, Race, and Hispanic Origin: 1959 to 2025 <https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov3.xlsx>
+- Columbia CPSP, Anchored and Historical Poverty Rates 1967 to 2023 (xlsx, updated 09-12-2024) <https://web.archive.org/web/20250116191841/https://povertycenter.columbia.edu/sites/default/files/content/Data/Anchored-and-Historical-Poverty-Rates-1967-to-2023_updated-09_12_2024.xlsx>
+- Census, Poverty in the United States: 2025 (P60-290), Table 8: Number and Percentage of People in Poverty Using the Supplemental Poverty Measure by Age, Race, and Hispanic Origin: 2009 to 2025 <https://www2.census.gov/programs-surveys/demo/tables/p60/290/table_8_spm_hist.xlsx>
+- Sen. Lindsey Graham to Mark Zuckerberg: "You have blood on your hands." (C-SPAN, Jan 31, 2024) <https://www.youtube.com/watch?v=zSTiLVHs8Nc>
+- 'Brain rot' named Oxford Word of the Year 2024 (Oxford University Press, Dec 2, 2024) <https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/>
+- President Signs Landmark No Child Left Behind Education Bill (White House archive, Jan 8 2002) <https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/20020108-1.html>
+- FEC itemized contributions (Schedule A) receipts, School Freedom Fund (C00794396), contributor Yass <https://www.fec.gov/data/committee/C00794396/>
+- Indeed Hiring Lab: The labor market is tilting toward seniority (Jul 23, 2026) <https://hiringlab.indeed.com/2026/07/23/the-labor-market-is-tilting-toward-seniority/>
+- NAEP Achievement Levels: Understanding What Students Can Do in Mathematics and Reading (NAGB PDF, Oct 2022) <https://www.nagb.gov/content/dam/nagb/en/documents/naep/achievement-levels-descriptions.pdf>
+- NAGB press release: NAEP 2024 grades 4 and 8 results (Jan 2025) <https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/naep2024-pressrelease-final.pdf>
+- Gen Alpha defined (McCrindle) <https://mccrindle.com.au/insights/blog/gen-alpha-defined/>
+- OECD, PISA 2025 Results (Volume I), Chapter 2a tables (StatLink mrq53f), Table I.B1.2a.11 Percentage of students at each proficiency level in reading <https://stat.link/files/73451bc5-en/mrq53f.xlsx>
+- OECD, PISA 2025 Results (Volume I) country note: United States <https://web.archive.org/web/20261213085746/https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/united-states_0c8cbc7c-en.html>
+- NAEP Data Service, reading grade 4, national, economically disadvantaged status (ECONDIS), 2024 and 2019 <https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=ECONDIS&jurisdiction=NT&stattype=ALC:BB&Year=2024R3,2019R3>
+- NAEP Data Service, reading grade 4, national, economically disadvantaged status (ECONDIS), 2024 and 2019 <https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=ECONDIS&jurisdiction=NT&stattype=MN:MN&Year=2024R3,2019R3>
+- NAEP Data Service GetAdhocData: reading grade 4, NSLP eligibility (SLUNCH3), national, mean scale score, 2003-2022 <https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=SLUNCH3&jurisdiction=NT&stattype=MN:MN&Year=2003R3,2005R3,2007R3,2009R3,2011R3,2013R3,2015R3,2017R3,2019R3,2022R3>
+- NAEP Data Service GetAdhocData: reading grade 4, NSLP eligibility, percent below Basic, 2003-2022 <https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=SLUNCH3&jurisdiction=NT&stattype=ALC:BB&Year=2003R3,2005R3,2007R3,2009R3,2011R3,2013R3,2015R3,2017R3,2019R3,2022R3>
+- NAEP Data Service API: grade 4 reading, 10th percentile, by NSLP eligibility (SLUNCH3), national <https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=SLUNCH3&jurisdiction=NT&Year=2003R3,2013R3,2019R3,2022R3&stattype=PC:P1>
+- NAEP Data Service API: grade 4 reading, 90th percentile, by NSLP eligibility (SLUNCH3), national <https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=SLUNCH3&jurisdiction=NT&Year=2013R3,2019R3,2022R3&stattype=PC:P9>
+
+## Pulling up the ladder
+
+- Urban Institute, Kids' Share 2026: Report on Federal Expenditures on Children through 2025 and Future Projections (Nov 2026) <https://www.urban.org/research/publication/kids-share-2026-report-federal-expenditures-children-through-2025-and-future>
+- Urban Institute, Kids' Share 2024, Figure 10 (p. 30) <https://www.urban.org/sites/default/files/2024-10/Kids-Share-2024_0.pdf>
+- Pew Research Center, 'The Big Generation Gap at the Polls Is Echoed in Attitudes on Budget Tradeoffs' (Dec 20, 2012) <https://www.pewresearch.org/social-trends/2012/12/20/the-big-generation-gap-at-the-polls-is-echoed-in-attitudes-on-budget-tradeoffs/>
+- Columbia CPSP, 2024 Child Poverty Rates in Historical Perspective (Vinh, Wimer, Collyer, Giorgianni; Vol. 9 No 16, Sep 9, 2025) <https://povertycenter.columbia.edu/sites/povertycenter.columbia.edu/files/content/Publications/2024-Child-Poverty-Historical-Perspective-CPSP-2025.pdf>
+- American Presidency Project: Lyndon B. Johnson, Remarks Upon Signing the Economic Opportunity Act, August 20, 1964 <https://www.presidency.ucsb.edu/documents/remarks-upon-signing-the-economic-opportunity-act>
+- Census P60-280 Poverty in the United States: 2022, Table B-8 <https://www.census.gov/content/dam/Census/library/publications/2023/demo/p60-280.pdf>
+- Public Law 97-35, 95 Stat. 357 (Statutes at Large, GovInfo) <https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg357.pdf>
+- NBER: US Business Cycle Expansions and Contractions <https://web.archive.org/web/20260102031445/https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions>
+- American Presidency Project: William J. Clinton, Statement on Signing the PRWORA, August 22, 1996 <https://www.presidency.ucsb.edu/documents/statement-signing-the-personal-responsibility-and-work-opportunity-reconciliation-act-1996>
+- IRS: 2021 Child Tax Credit FAQs, Topic A <https://www.irs.gov/credits-deductions/tax-year-2021-filing-season-2022-child-tax-credit-frequently-asked-questions-topic-a-2021-child-tax-credit-basics>
+- Richard Nixon, Veto of the Economic Opportunity Amendments of 1971 (Dec 9, 1971), The American Presidency Project <https://www.presidency.ucsb.edu/documents/veto-the-economic-opportunity-amendments-1971>
+- Voteview: Congressional Roll-Call Votes Database (UCLA), 92nd Congress, Senate roll call 418 (Dec 10, 1971); also RH0920297 and RS0920399 <https://voteview.com/api/download?rollcall_id=RS0920418>
+- Economic Policy Institute, The Productivity–Pay Gap (updated November 10, 2026) <https://web.archive.org/web/20261221220024/https://www.epi.org/productivity-pay-gap/>
+- Economic Policy Institute, The Productivity–Pay Gap (updated September 3, 2025), chart data <https://web.archive.org/web/20260105215556/https://www.epi.org/productivity-pay-gap/>
+- BLS series CES0500000032, average hourly earnings of production and nonsupervisory employees, 1982-84 dollars, total private, seasonally adjusted <https://data.bls.gov/dataViewer/view/timeseries/CES0500000032>
+- Richard Nixon, Annual Budget Message to the Congress, Fiscal Year 1974 (Jan 29, 1973), The American Presidency Project <https://www.presidency.ucsb.edu/documents/annual-budget-message-the-congress-fiscal-year-1974>
+- BLS series LEU0252881600, median usual weekly earnings, employed full time, wage and salary workers, constant 1982-84 dollars (CPS) <https://data.bls.gov/timeseries/LEU0252881600>
+- Remarks on Signing the Economic Recovery Tax Act of 1981 and the Omnibus Budget Reconciliation Act of 1981 (Aug 13, 1981), Public Papers via The American Presidency Project <https://www.presidency.ucsb.edu/documents/remarks-signing-the-economic-recovery-tax-act-1981-and-the-omnibus-budget-reconciliation>
+- Education Week, Sept 28 1981: Cut Now, Pay Later: Critics Assail New Lunch Program <https://www.edweek.org/education/cut-now-pay-later-critics-assail-new-lunch-program/1981/09>
+- Education Week, Lunch Participation Drops by 12%, Group Says (November 1982) <https://www.edweek.org/education/lunch-participation-drops-by-12-group-says/1982/11>
+- Education Week, Oct 5 1981: Federal News Roundup <https://www.edweek.org/education/federal-news-roundup/1981/10>
+- Pizza As A Vegetable? It Depends On The Sauce (Allison Aubrey, NPR The Salt, Nov 15 2011) <https://web.archive.org/web/20150528215520/http://www.npr.org/sections/thesalt/2011/11/15/142360146/pizza-as-a-vegetable-it-depends-on-the-sauce>
+- Public Law 112-55, Consolidated and Further Continuing Appropriations Act, 2012 (H.R. 2112), govinfo <https://www.govinfo.gov/content/pkg/PLAW-112publ55/html/PLAW-112publ55.htm>
+- Voteview: Congressional Roll-Call Votes Database (UCLA), 97th Congress, House roll call 102 (June 26, 1981) <https://voteview.com/rollcall/RH0970102>
+- Voteview: Congressional Roll-Call Votes Database (UCLA), member votes for House roll call 102, 97th Congress (JSON download) <https://voteview.com/api/download?rollcall_id=RH0970102>
+- The New York Times: Topics; LIFE FORMS; Life Defined (Aug. 16, 1981, Section 4, Page 18) <https://web.archive.org/web/20250325203050/https://www.nytimes.com/1981/08/16/opinion/topics-life-forms-life-defined.html>
+- NCES Digest of Education Statistics 2023, Table 235.10. Revenues for public elementary and secondary schools, by source of funds: Selected school years, 1919-20 through 2020-21 <https://nces.ed.gov/programs/digest/d23/tables/dt23_235.10.asp>
+- Barry Popik, 'Conservatives believe life begins at conception and ends at birth' (2014), quoting Ellen Goodman's column in the Wilmington (NC) Morning Star, March 23 1982, p. 4A <https://barrypopik.com/blog/conservatives_believe_life_begins_at_conception_and_ends_at_birth>
+- Reason, November 1981: Interview with Mark Fowler <https://reason.com/1981/11/01/interview-with-mark-fowler/>
+- FCC 00-344, Notice of Proposed Rulemaking, Children's Television Obligations of Digital Television Broadcasters (2000), background paras 4-5 <https://docs.fcc.gov/public/attachments/FCC-00-344A1.pdf>
+- Children's Television. Hearing on H.R. 1677 before the Subcommittee on Telecommunications and Finance, House Committee on Energy and Commerce, April 6, 1989, Serial No. 101-32 (ERIC ED315048), statement of the National Association of Broadcasters <https://files.eric.ed.gov/fulltext/ED315048.pdf>
+- KOMO/ABC commercials, 11/16/1985 (Saturday Morning) <https://archive.org/details/capture-a-4576>
+- Ronald Reagan, Memorandum of Disapproval on a Bill Concerning Children's Television (Nov 5, 1988), The American Presidency Project <https://www.presidency.ucsb.edu/documents/memorandum-disapproval-bill-concerning-childrens-television>
+- American Rhetoric: Newton Minow, Television and the Public Interest, NAB, 9 May 1961 (transcribed from audio) <https://www.americanrhetoric.com/speeches/newtonminow.htm>
+- George Bush, Statement on the Children's Television Act of 1990 (Oct 17, 1990), The American Presidency Project <https://www.presidency.ucsb.edu/documents/statement-the-childrens-television-act-1990>
+- FCC: Commissioners from 1934 to Present <https://web.archive.org/web/20251225220304/https://www.fcc.gov/commissioners-1934-present>
+- A Nation At Risk - April 1983 (archived ed.gov copy) <https://web.archive.org/web/20110325170905/http://www2.ed.gov/pubs/NatAtRisk/risk.html>
+- President Reagan, 1981 (Reagan Library photo) <https://www.reaganlibrary.gov/archives/photo/c14189-02>
+- OJJDP NISMART Bulletin, Nonfamily Abducted Children: National Estimates and Characteristics (Oct 2002) <https://www.ojp.gov/pdffiles1/ojjdp/196467.pdf>
+- TIME, Apr 28 1986: Press: Old-Fashioned Pickax Journalism (James Kelly) <https://web.archive.org/web/20140714011215/http://content.time.com/time/magazine/article/0,9171,961288,00.html>
+- How Children Get to School: School Travel Patterns from 1969 to 2009 (National Center for Safe Routes to School, November 2011) <https://www.pedbikeinfo.org/pdf/NHTS_school_travel_report_2011_0.pdf>
+- Kontou, McDonald, Brookshire, Pullen-Seufert, LaJeunesse, 'U.S. active school travel in 2017: Prevalence and correlates', Preventive Medicine Reports (online Dec 10, 2019) <https://pmc.ncbi.nlm.nih.gov/articles/PMC6948264/>
+- FHWA 2022 NextGen National Household Travel Survey public-use files (perv2pub.csv), codebook https://nhts.ornl.gov/assets/2022/doc/codebook.pdf <https://nhts.ornl.gov/assets/2022/download/csv.zip>
+- McDonald, N.C. (2007). Active Transportation to School: Trends Among U.S. Schoolchildren, 1969-2001. Am J Prev Med 32(6):509-516 (abstract, Active Living Research archived page; same text as PubMed 17533067 via NCBI efetch) <https://web.archive.org/web/20241129063513/https://activelivingresearch.org/active-transportation-school-trends-among-us-schoolchildren-1969-2001>
+- FHWA NHTS Brief 'Travel to School: The Distance Factor' (January 2008) <https://web.archive.org/web/2013/http://nhts.ornl.gov/briefs/Travel%20To%20School.pdf>
+- Omura, Hyde, Watson, Sliwa, Fulton et al. (CDC), 'Prevalence of children walking to school and related barriers—United States, 2017', Preventive Medicine (2018) <https://pmc.ncbi.nlm.nih.gov/articles/PMC10917142/>
+- EFF Deeplinks, 'McMansion Hell Responds to Zillow’s Unfounded Legal Claims' (June 29 2017) <https://www.eff.org/deeplinks/2017/06/mcmansion-hell-responds-zillows-unfounded-legal-claims>
+- HUD news release 14-129, '2013 American Housing Survey takes deep dive into U.S. housing' (Oct 16 2014) <https://archives.hud.gov/news/2014/pr14-129.cfm>
+- U.S. Census Bureau, Measuring America: Transportation Alternatives by Census Region, 2013 American Housing Survey (Apr 30 2015), text version <https://www.census.gov/content/dam/Census/library/visualizations/2015/comm/transportation_alternatives_text.pdf>
+- McDonald 2007, Active Transportation to School, Am J Prev Med 32(6), Table 1 <https://www.dot.ga.gov/InvestSmart/Funding/Documents/news/Trends_Among_US_School_Children.pdf>
+- FHWA 2017 National Household Travel Survey public-use files (trippub.csv, perpub.csv), with the 2001 NHTS public-use files https://nhts.ornl.gov/assets/2001/download/Ascii.zip and 2009 https://nhts.ornl.gov/2009/download/Ascii.zip <https://nhts.ornl.gov/assets/2016/download/csv.zip>
+- Marshall WE, Ferenchak N, Janson B. Why are Bike-Friendly Cities Safer for All Road Users? Mountain-Plains Consortium MPC 18-351, December 2018 (USDOT UTC report), Part 3 <https://rosap.ntl.bts.gov/view/dot/62330/dot_62330_DS1.pdf>
+- CDC, Trends in the Prevalence of Behaviors that Contribute to Unintentional Injury, National YRBS: 1991–2011 <https://web.archive.org/web/20150226030636/http://www.cdc.gov/HealthyYouth/yrbs/pdf/us_injury_trend_yrbs.pdf>
+- NCHS Advance Data No. 261 (February 1, 1995), Burt CW, Injury-Related Visits to Hospital Emergency Departments: United States, 1992 <https://web.archive.org/web/20201017131231/https://www.cdc.gov/nchs/data/ad/ad261.pdf>
+- OA2041. Accident risk from e-bikes compared to conventional bikes (conference abstract, CyWalk project, Oslo; PMC) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12617241/>
+- Robinson, Edwards, Laverty, Goodman 2025, Injury Prevention: Do SUVs and LTVs cause more severe injuries to pedestrians and cyclists than passenger cars? <https://researchonline.lshtm.ac.uk/4676307/1/Robinson-etal-2025-do%20sports-utility-vehicles-and-light-truck-vehicles-cause-more-severe-injuries-to-pedestrians-and-cyclists-than-passenger-cars-in-case-of-a-crash.pdf>
+- London School of Hygiene & Tropical Medicine release, Being hit by an SUV increases the likelihood of death or serious injury, new research shows (29-Apr-2025) <https://www.eurekalert.org/news-releases/1081887>
+- IIHS Fatality Facts 2024: Children (posted June 2026) <https://www.iihs.org/research-areas/fatality-statistics/detail/children>
+- IIHS-HLDI Fatality Facts 2024: Children (analysis of NHTSA FARS) <https://www.iihs.org/research-areas/fatality-statistics/detail/children/30x30>
+- EPA, The 2025 EPA Automotive Trends Report (EPA-420-R-26-001, February 2026) <https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf>
+- EPA, Highlights of the Automotive Trends Report (last updated February 19, 2026) <https://www.epa.gov/automotive-trends/highlights-automotive-trends-report>
+- IIHS News, Vehicles with higher, more vertical front ends pose greater risk to pedestrians (November 14, 2023) <https://www.iihs.org/news/detail/vehicles-with-higher-more-vertical-front-ends-pose-greater-risk-to-pedestrians>
+- America's Children, Table PHY7.B (1980–2023) <https://www.childstats.gov/americaschildren/tables/phy7b.asp?popup=true>
+- Olivier J, Creighton P. Bicycle injuries and helmet use: a systematic review and meta-analysis. Int J Epidemiol 2017;46(1):278-292, doi 10.1093/ije/dyw153 (PubMed abstract, PMID 27450862) <https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=27450862&rettype=abstract&retmode=text>
+- CBS/AP, Free range Maryland parents cleared in one of two cases (May 26, 2015) <https://www.cbsnews.com/news/free-range-maryland-parents-cleared-one-of-two-cases/>
+- AP (via WJLA), After 'free-range' case, Maryland clarifies solo-kids policy (June 12, 2015) <https://wjla.com/news/local/gallery/after-free-range-case-maryland-clarifies-solo-kids-policy-114718>
+- US Census Bureau, County Business Patterns 2023, US file (and 1998 file cbp98us.txt) <https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23us.zip>
+- Federal Reserve Bank of Richmond, Econ Focus 2022 Q3, Economic History (malls) <https://www.richmondfed.org/publications/research/econ_focus/2022/q3_economic_history>
+- AP (via NBC News), Teens are, like, annoyed as malls set curfews, Sept. 17, 2004 <https://www.nbcnews.com/news/amp/wbna6028127>
+- NCES Digest 2023, Table 219.70: status dropout rate by sex and race/ethnicity, 1960 through 2022 <https://nces.ed.gov/programs/digest/d23/tables/dt23_219.70.asp>
+- Monitoring the Future National Survey Results on Drug Use 1975-2012, Volume I: Secondary School Students (U. Michigan / NIDA) <https://web.archive.org/web/20220709021817/https://deepblue.lib.umich.edu/bitstream/handle/2027.42/137921/mtf-vol1_2012.pdf>
+- NCES Digest 2022, Table 222.85. Average NAEP mathematics scale score, by age and selected student characteristics: Selected years, 1973 through 2020 <https://nces.ed.gov/programs/digest/d22/tables/dt22_222.85.asp>
+- NCES Digest 2022, Table 221.85. Average NAEP reading scale score, by age and selected student characteristics: Selected years, 1971 through 2020 <https://nces.ed.gov/programs/digest/d22/tables/dt22_221.85.asp>
+- NCHS, Births to Teenagers in the United States, 1940-2000, NVSR 49(10), Sept 25, 2001 <https://web.archive.org/web/20201227172530/https://www.cdc.gov/nchs/data/nvsr/nvsr49/nvsr49_10.pdf>
+- Monitoring the Future National Survey Results on Drug Use 1975–2019: Overview / Volume I (University of Michigan, NIDA-funded; ERIC copy) <https://files.eric.ed.gov/fulltext/ED604018.pdf>
+
+## Who unplugged the smoke alarm?
+
+- Public Papers of the Presidents: George W. Bush (2002, Book II), Remarks at East Literature Magnet School in Nashville, September 17, 2002 <https://www.govinfo.gov/content/pkg/PPP-2002-book2/html/PPP-2002-book2-doc-pg1607.htm>
+- Public Law 107-110 (No Child Left Behind Act of 2001) <https://www.govinfo.gov/content/pkg/PLAW-107publ110/html/PLAW-107publ110.htm>
+- NCES 2012-014rev: Arts Education in Public Elementary and Secondary Schools: 1999-2000 and 2009-10 (April 2012) <https://nces.ed.gov/pubs2012/2012014rev.pdf>
+- NCES CTE Statistics Table H175 (1992, 2004, 2013) <https://nces.ed.gov/surveys/ctes/tables/h175.asp>
+- AP (Collin Binkley and Ryan J. Foley): Sports over academics? Schools use COVID aid for athletics (Oct 18, 2021), via Christian Science Monitor <https://www.csmonitor.com/usa/education/2021/1018/sports-over-academics-schools-use-covid-aid-for-athletics>
+- CityLab (Marc Wortman): Why are these Dallas suburbs funding the most expensive high school football stadiums ever built? (Feb 16, 2017), syndicated by Route Fifty <https://route-fifty.com/infrastructure/2017/02/stadiums-ate-texas/135502/>
+- Dee & Jacob, NBER w15531: The impact of No Child Left Behind <https://www.nber.org/papers/w15531>
+- Center on Education Policy: Instructional Time in Elementary Schools: A Closer Look at Changes for Specific Subjects (February 2008) <https://arteducators-staging.s3.amazonaws.com/documents/448/bf6db6ff-3e19-4642-8f33-93415c74810b.pdf>
+- NCES Digest of Education Statistics 2023, Table 236.55, Total and current expenditures per pupil in public elementary and secondary schools <https://nces.ed.gov/programs/digest/d23/tables/dt23_236.55.asp>
+- The Costs of Cutting School Spending: Lessons from the Great Recession (Jackson, Wigger and Xiong, Education Next, Fall 2020) <https://www.educationnext.org/wp-content/uploads/2022/01/ednext_XX_4_jackson_etal.pdf>
+- Do School Spending Cuts Matter? Evidence from The Great Recession (NBER Working Paper 24203, Jackson, Wigger and Xiong, revised August 2019) <https://web.archive.org/web/20260625011744/https://www.nber.org/system/files/working_papers/w24203/w24203.pdf>
+- The Distribution of School Spending Impacts (NBER Working Paper 28517, Jackson and Mackevicius, rev. July 2021) <https://www.nber.org/papers/w28517>
+- DOJ OPR, Executive Summary of Report: Investigation into the USAO SDFL Resolution of Its 2006-2008 Federal Criminal Investigation of Jeffrey Epstein (November 2020) <https://www.justice.gov/opr/page/file/1336471/download>
+- The New York Times (Emily Flitter, James B. Stewart): Bill Gates Met With Jeffrey Epstein Many Times, Despite His Past (Oct 12, 2019) <https://web.archive.org/web/20200101112234/https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html>
+- CBS News (Caitlin O'Kane): Bill Gates says it was a "huge mistake" to spend time with Jeffrey Epstein (Aug 5, 2021) <https://www.cbsnews.com/news/bill-gates-jeffrey-epstein-mistake/>
+- ABC News (Bill Hutchinson): 'I was foolish': Bill Gates denies wrongdoing after latest release of Epstein files (Feb 5, 2026) <https://abcnews.go.com/US/foolish-bill-gates-denies-wrongdoing-after-latest-release/story?id=129845144>
+- FactCheck.org (Angelo Fichera): False Claim Targets Gates Using Epstein Connection (May 6, 2020; updated March 20, 2026) <https://www.factcheck.org/2020/05/false-claim-targets-gates-using-epstein-connection/>
+- Washington Post (Lyndsey Layton): How Bill Gates pulled off the swift Common Core revolution (June 7, 2014) <https://web.archive.org/web/20141229144632/http://www.washingtonpost.com/politics/how-bill-gates-pulled-off-the-swift-common-core-revolution/2014/06/07/a830e32e-ec34-11e3-9f5c-9075d5508f0a_story.html>
+- NCES Digest of Education Statistics 2023, Table 236.10, Expenditures for public elementary and secondary education and other related programs, by function <https://nces.ed.gov/programs/digest/d23/tables/dt23_236.10.asp>
+- US Department of Justice press release, May 18, 1998 <https://www.justice.gov/archive/atr/public/press_releases/1998/1764.htm>
+- CNNfn (CNN Money): Judge orders Microsoft split (June 7, 2000) <https://web.archive.org/web/2000/http://money.cnn.com/2000/06/07/technology/microsoft_ruling/>
+- CNNfn (CNN Money): Court vacates MSFT ruling (June 28, 2001) <https://web.archive.org/web/2001/http://money.cnn.com/2001/06/28/technology/microsoft_appeal/>
+- Associated Press via KGOU: Common Core Education Standards Repealed (June 5, 2014) <https://www.kgou.org/education/2014-06-05/common-core-education-standards-repealed>
+- Bill Gates – National Conference of State Legislatures, July 21 2009 (prepared remarks, Gates Foundation) <https://www.gatesfoundation.org/stories/bill-gates-national-conference-of-state-legislatures-ncsl>
+- Race to the Top (White House blog, July 24, 2009, archived at obamawhitehouse.archives.gov) <https://obamawhitehouse.archives.gov/blog/2009/07/24/race-top-0>
+- The President on "Race to the Top" (White House blog, July 24, 2009) <https://obamawhitehouse.archives.gov/blog/2009/07/24/president-race-top>
+- Education Commission of the States, Response to information request: Common Core standards and assessments (February 27, 2020) <https://www.ecs.org/wp-content/uploads/State_Info_Request_Common_Core_Standards_and_Assessments.pdf>
+- IRS Statistics of Income, Estimating Tax Burdens by Wealth Groups, Table 1 <https://www.irs.gov/pub/irs-soi/24rpestimatingtaxburdens.pdf>
+- What's behind the decade-long 'learning recession' for American students (PBS News Hour, May 22, 2026) <https://www.pbs.org/newshour/show/whats-behind-the-decade-long-learning-recession-for-american-students>
+- Remarks by the President on No Child Left Behind Flexibility (Sept 23 2011) <https://obamawhitehouse.archives.gov/the-press-office/2011/09/23/remarks-president-no-child-left-behind-flexibility>
+- EdWeek: The U.S. is in a learning recession. Is NCLB's end to blame? (May 2026) <https://www.edweek.org/policy-politics/the-u-s-is-in-a-learning-recession-is-nclbs-end-to-blame/2026/05>
+- EdWorkingPapers Policy and Practice Series: Puzzling Over Declining Academic Achievement (Jim Wyckoff, November 2025) <https://edworkingpapers.com/policy-practice-series/ai25-1197>
+- From Learning Recession to Learning Recovery (Education Scorecard, May 2026) <https://educationscorecard.org/wp-content/uploads/2026/05/Education_Scorecard_May_2026_Report.pdf>
+- Public Law 114-95 (Every Student Succeeds Act) <https://www.govinfo.gov/content/pkg/PLAW-114publ95/html/PLAW-114publ95.htm>
+- U.S. student achievement was falling long before pandemic, study finds | Stanford Graduate School of Education <https://ed.stanford.edu/news/us-student-achievement-was-falling-long-pandemic-study-finds>
+
+## The first hit is free
+
+- How parents describe their kids' tech use (Pew Research Center, Oct 8 2025) <https://www.pewresearch.org/internet/2025/10/08/how-parents-describe-their-kids-tech-use/>
+- Kids' Screen Time Shifts Dramatically Toward Phones and Tablets (Common Sense Media) <https://www.commonsensemedia.org/kids-action/articles/kids-screen-time-shifts-dramatically-toward-phones-and-tablets>
+- Common Sense Media Research Documents Media Use Among Infants, Toddlers, and Young Children (Oct 25 2011) <https://www.commonsensemedia.org/about-us/news/press-releases/common-sense-media-research-documents-media-use-among-infants-toddlers>
+- Recommended Amount of Sleep for Pediatric Populations: A Consensus Statement of the American Academy of Sleep Medicine (JCSM Vol. 12 No. 6, 2016) <https://aasm.org/resources/pdf/pediatricsleepdurationconsensus.pdf>
+- NCES Digest of Education Statistics 2019, Table 203.90 (SASS 2007-08 and 2011-12) <https://nces.ed.gov/programs/digest/d19/tables/dt19_203.90.asp>
+- FEDS Notes, How do children spend their time? Time use and skill development in the PSID (Hannah Hall and Eric Nielsen, May 26, 2020) <https://www.federalreserve.gov/econres/notes/feds-notes/how-do-children-spend-their-time-time-use-and-skill-development-in-the-psid-20200526.htm>
+- Apple Sells Over 300,000 iPads First Day (Apple Newsroom) <https://www.apple.com/newsroom/2010/04/05Apple-Sells-Over-300-000-iPads-First-Day/>
+- Meta Platforms Form 10-K FY2025 (plus Facebook S-1 2012 and 10-Ks FY2013, FY2016, FY2019, FY2022), SEC EDGAR <https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm>
+- Facebook, Inc. Form S-1 (filed February 1, 2012), SEC EDGAR <https://www.sec.gov/Archives/edgar/data/1326801/000119312512034517/d287954ds1.htm>
+- Meta Platforms Form 10-Q for the quarter ended September 30, 2026, SEC EDGAR <https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm>
+- Newgrounds Wiki: Staff <https://web.archive.org/web/20251202020304/https://www.newgrounds.com/wiki/about-newgrounds/staff>
+- Newgrounds: Newgrounds Flash Player <https://web.archive.org/web/20211230200038/https://www.newgrounds.com/flash/player>
+- Adobe Flash Player EOL General Information Page (updated Jan 13, 2021) <https://web.archive.org/web/20210115234536/https://www.adobe.com/products/flashplayer/end-of-life.html>
+- YouTube Creator Blog: YouTube Now: Why We Focus on Watch Time (Aug 10, 2012) <https://web.archive.org/web/20121020121935/http://youtubecreator.blogspot.com/2012/08/youtube-now-why-we-focus-on-watch-time.html>
+- Facebook Developer Blog: Simplifying the Stream (Austin Haugen, Oct 23, 2009) <https://web.archive.org/web/20121019122717/http://developers.facebook.com/blog/post/2009/10/23/simplifying-the-stream/>
+- Covington, Adams, Sargin: Deep Neural Networks for YouTube Recommendations (RecSys '16, Sept 15-19, 2016, Boston) <https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45530.pdf>
+- Instagram Blog: See the Moments You Care About First (Mar 15, 2016) <https://web.archive.org/web/20160321033615/http://blog.instagram.com/post/141107034797/160315-news>
+- Reuters (Paresh Dave) via The Jakarta Post: China's Bytedance scrubs Musical.ly brand in favor of TikTok (Aug 3, 2018) <https://www.thejakartapost.com/life/2018/08/03/chinas-bytedance-scrubs-musically-brand-in-favor-of-tiktok.html>
+- TikTok Newsroom: How TikTok recommends videos #ForYou (June 18, 2020) <https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you>
+- NIDA Research Report: Methamphetamine Abuse and Addiction (2006), figure 'Dopamine Pathways' (archived) <https://web.archive.org/web/20070109212727/http://www.nida.nih.gov/ResearchReports/Methamph/methamph3.html>
+- Facing Addiction in America: The Surgeon General's Report on Alcohol, Drugs, and Health (HHS, Nov 2016), ch. 2, Figure 2.5 <https://web.archive.org/web/2026/https://www.ncbi.nlm.nih.gov/books/NBK424849/figure/ch2.f5/?report=objectonly>
+- Johnson SW, North RA. Opioids excite dopamine neurons by hyperpolarization of local interneurons. J Neurosci 1992;12(2):483-8 <https://pubmed.ncbi.nlm.nih.gov/1346804/>
+- Sulzer D. How addictive drugs disrupt presynaptic dopamine neurotransmission. Neuron 2011;69(4):628-49 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3065181/>
+- Sulzer D. How addictive drugs disrupt presynaptic dopamine neurotransmission. Neuron 2011;69(4):628-49 <https://pubmed.ncbi.nlm.nih.gov/21338876/>
+- Clark L, Lawrence AJ, Astley-Jones F, Gray N. Gambling near-misses enhance motivation to gamble and recruit win-related brain circuitry. Neuron 2009;61(3):481-90 <https://pubmed.ncbi.nlm.nih.gov/19217383/>
+- Sherman LE et al. The Power of the Like in Adolescence. Psychol Sci 2016;27(7):1027-35 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5387999/>
+- Egerton A, Mehta MA et al. The dopaminergic basis of human behaviors: a review of molecular imaging studies. Neurosci Biobehav Rev 2009;33(7):1109-32 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3797507/>
+- WHO FAQ: Gaming disorder <https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder>
+- National Geographic, Katie Camero, Feb 4, 2025 <https://www.nationalgeographic.com/science/article/science-behind-dopamine-function>
+- Di Chiara G, Imperato A. Drugs abused by humans preferentially increase synaptic dopamine concentrations in the mesolimbic system of freely moving rats. PNAS 1988;85(14):5274-8 <https://pubmed.ncbi.nlm.nih.gov/2899326/>
+- Sherman LE et al. The Power of the Like in Adolescence. Psychol Sci 2016;27(7):1027-35 <https://pubmed.ncbi.nlm.nih.gov/27247125/>
+- DailyMed label, Teva <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cffbbb15-d776-41ae-a8a6-687f2c07bfa4>
+- Fiorino DF, Coury A, Phillips AG. Dynamic changes in nucleus accumbens dopamine efflux during the Coolidge effect in male rats. J Neurosci 1997;17(12):4849-55 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6573325/>
+- Di Chiara G, Imperato A. Opposite effects of mu and kappa opiate agonists on dopamine release in the nucleus accumbens and in the dorsal caudate of freely moving rats. J Pharmacol Exp Ther 1988;244(3):1067-80 <https://pubmed.ncbi.nlm.nih.gov/2855239/>
+- Fang & Chen 2026 (review stating direct data absent) <https://pubmed.ncbi.nlm.nih.gov/42946727/>
+- Dixon MJ et al. The allure of multi-line games in modern slot machines. Addiction 2014;109(11):1920-8 <https://pubmed.ncbi.nlm.nih.gov/24981507/>
+- Dixon MJ, Harrigan KA, Sandhu R, Collins K, Fugelsang JA. Losses disguised as wins in modern multi-line video slot machines. Addiction 2010;105(10):1819-24 <https://pubmed.ncbi.nlm.nih.gov/20712818/>
+- Joutsa J et al. Mesolimbic dopamine release is linked to symptom severity in pathological gambling. NeuroImage 2012;60(4):1992-9 <https://pubmed.ncbi.nlm.nih.gov/22348881/>
+- Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward. Science 1997;275(5306):1593-9 <https://pubmed.ncbi.nlm.nih.gov/9054347/>
+- Fiorillo CD, Tobler PN, Schultz W. Discrete coding of reward probability and uncertainty by dopamine neurons. Science 2003;299(5614):1898-902 <https://pubmed.ncbi.nlm.nih.gov/12649484/>
+- Complaint for Injunctive and Other Relief, Case 4:23-cv-05448 (N.D. Cal.), filed 10/24/23 <https://ag.ny.gov/sites/default/files/court-filings/meta-multistate-complaint.pdf>
+- Schultz 2016, Dopamine reward prediction error coding <https://pmc.ncbi.nlm.nih.gov/articles/PMC4826767/>
+- American Psychiatric Association: Internet Gaming <https://www.psychiatry.org/patients-families/internet-gaming>
+- Tristan Harris, How Technology Hijacks People's Minds (Medium/Thrive Global, May 18, 2016) <https://web.archive.org/web/20180413173245/https://medium.com/thrive-global/how-technology-hijacks-peoples-minds-from-a-magician-and-google-s-design-ethicist-56d62ef5edf3>
+- The Guardian, Paul Lewis, 'Our minds can be hijacked': the tech insiders who fear a smartphone dystopia, 6 Oct 2017 <https://web.archive.org/web/20190101004403/https://www.theguardian.com/technology/2017/oct/05/smartphone-addiction-silicon-valley-dystopia>
+- Sean Parker unloads on Facebook: 'God only knows what it's doing to our children's brains' <https://web.archive.org/web/20181231200734/https://www.axios.com/sean-parker-unloads-on-facebook-god-only-knows-what-its-doing-to-our-childrens-brains-1513306792-f855e7b4-4e99-4d60-8d51-2775559c2671.html>
+- Alphabet Inc. Form 10-K for fiscal year 2019 (SEC EDGAR, accession 0001652044-20-000008) <https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm>
+- Google and YouTube Will Pay Record $170 Million for Alleged Violations of Children's Privacy Law (FTC, Sep 4, 2019) <https://www.ftc.gov/news-events/news/press-releases/2019/09/google-youtube-will-pay-record-170-million-alleged-violations-childrens-privacy-law>
+- An update on kids and data protection on YouTube (YouTube Official Blog, Sep 4, 2019) <https://blog.youtube/news-and-events/an-update-on-kids/>
+- Federal Register 64 FR 59888, Children's Online Privacy Protection Rule (final rule, Nov 3, 1999) <https://www.federalregister.gov/documents/1999/11/03/99-27740/childrens-online-privacy-protection-rule>
+- Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory (2023) <https://web.archive.org/web/20230523133242/https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf>
+- Fortnite Video Game Maker Epic Games to Pay More Than Half a Billion Dollars over FTC Allegations (FTC, Dec 19 2022) <https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations>
+- FTC Sends Refund Payments to Consumers Impacted by Epic Games’ Unlawful Billing Practices (Dec 9 2024) <https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-sends-refund-payments-consumers-impacted-epic-games-unlawful-billing-practices>
+- Fortnite Refunds (FTC refund page) <https://www.ftc.gov/fortnite>
+- Parents beware: Watch out for Fortnite charges on your credit card (WWBT NBC12, Rachel DePompa, Dec 26 2018) <https://www.12onyourside.com/2018/12/26/parents-beware-watch-out-fortnite-charges-your-credit-card/>
+- Roblox Corp Form S-1 (SEC, Nov 19, 2020) <https://www.sec.gov/Archives/edgar/data/1315098/000119312520298230/d87104ds1.htm>
+- Fortnite Battle Royale Goes Free For Everyone On Sept. 26 <https://web.archive.org/web/20171002181249/https://www.epicgames.com/fortnite/en-US/news/fortnite-battle-royale-goes-free>
+- Research Report on Loot Boxes, Belgian Gaming Commission, April 2018 (official English translation; mirrored by Skadden) <https://www.skadden.com/-/media/files/publications/2019/08/video-gaming-egaming-law-update/fn12_onderzoeksrapportlootboxenengelspublicatie.pdf?la=en>
+- Murphy v. National Collegiate Athletic Association, Supreme Court, 2018 (Cornell Legal Information Institute) <https://www.law.cornell.edu/supremecourt/text/16-476>
+- Legal Sports Report: Sports Betting States tracker (updated Dec 11 2026) <https://www.legalsportsreport.com/sports-betting/states/>
+- Written Testimony of Bill Miller, AGA, Senate Commerce subcommittee, May 20 2026 <https://www.commerce.senate.gov/wp-content/uploads/meetings/bddea854-94c8-5ba9-aca1-3920c8e1742b/Bill-Miller-Written-Testimony-Senate-Commerce-Committee.-docx88_58dcc0fb-c533-4a0a-976b-d126a47ece92-1.pdf>
+
+## Class dismissed
+
+- Trump threatens to cut federal aid if schools don't reopen (Collin Binkley, Associated Press, via PBS NewsHour, Jul 8, 2020) <https://www.pbs.org/newshour/education/trump-threatens-to-cut-federal-aid-if-schools-dont-reopen>
+- Governor Gavin Newsom Lays Out Pandemic Plan for Learning and Safe Schools (gov.ca.gov, July 17, 2020) <https://www.gov.ca.gov/2020/07/17/governor-gavin-newsom-lays-out-pandemic-plan-for-learning-and-safe-schools/>
+- FLDOE, 2020-EO-06: Further Guidance for Closing Achievement Gaps and Creating Safe Spaces for Learning (July 6, 2020), slide deck <https://web.archive.org/web/20200708013923/http://fldoe.org/core/fileparse.php/19861/urlt/2020-EO-06-SlideDeck.pdf>
+- CDC, Operational Strategy for K-12 Schools through Phased Mitigation (Updated Feb. 12, 2021)-02-14 <https://web.archive.org/web/20210214193654/https://www.cdc.gov/coronavirus/2019-ncov/community/schools-childcare/operation-strategy.html>
+- CDC press briefing transcript, Friday, February 12, 2021 (K-12 school guidance) <https://web.archive.org/web/20210213172838/https://www.cdc.gov/media/releases/2021/t0212-cdc-update-covid-19.html>
+- Select Subcommittee on the Coronavirus Crisis Republicans, interim report on AFT and CDC school guidance (March 30, 2022) <https://oversight.house.gov/wp-content/uploads/2022/03/AFT-CDC-Interference-Interim-Report-3-30-2022.pdf>
+- The Consequences of School Closures, Part 2: The President of the American Federation of Teachers, Ms. Randi Weingarten (House Select Subcommittee hearing, April 26, 2023) <https://www.govinfo.gov/content/pkg/CHRG-118hhrg52121/html/CHRG-118hhrg52121.htm>
+- Remote learning likely widened racial, economic achievement gap (Harvard Gazette, May 5, 2022; interview with Thomas Kane) <https://news.harvard.edu/gazette/story/2022/05/remote-learning-likely-widened-racial-economic-achievement-gap/>
+- The Consequences of Remote and Hybrid Instruction During the Pandemic (Goldhaber, Kane, McEachin, Morton, Patterson, Staiger; NBER WP 30010, May 2022) <https://web.archive.org/web/20220513003517/https://www.nber.org/system/files/working_papers/w30010/w30010.pdf>
+- CRS R48186, Education Stabilization Fund: Expenditures for Elementary and Secondary Education (Sept 16 2024) <https://www.everycrsreport.com/files/2024-09-16_R48186_5d2939940e399e32d7f2bb8df7512dc13aa3d98b.pdf>
+- NCES Digest of Education Statistics 2023, Table 203.10: Enrollment in public elementary and secondary schools, by level and grade, fall 1980 through fall 2031 <https://nces.ed.gov/programs/digest/d23/tables/dt23_203.10.asp>
+- Harvard Magazine (Nina Pasquini): Education Recovery Scorecard 2025 (February 11, 2025) <https://www.harvardmagazine.com/teaching-learning/education-recovery-scorecard-2025>
+- Goldhaber, Kane et al., NBER WP 30010 <https://web.archive.org/web/20230101/https://www.nber.org/system/files/working_papers/w30010/w30010.pdf>
+- AEI (Nat Malkus): From Attendance Crisis to Chronic Condition: Tracking Post-Pandemic Chronic Absenteeism into 2025 (June 2026) <https://www.aei.org/research-products/report/from-attendance-crisis-to-chronic-condition-tracking-post-pandemic-chronic-absenteeism-into-2025/>
+- Chalkbeat (Lily Altavena): 4 numbers that show how chronic absenteeism is becoming a long-term crisis (June 30, 2026) <https://www.chalkbeat.org/2026/06/30/chronic-absenteeism-crisis-not-just-due-to-pandemic-study-finds/>
+- Return to Learn Tracker, American Enterprise Institute <https://returntolearntracker.net/>
+- Tennessee General Assembly, SB1968 bill information (Public Chapter 844) <https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB1968&GA=114>
+- Vermont General Assembly, Bill Status H.930 (Act 122) <https://legislature.vermont.gov/bill/status/2026/H.930>
+- FutureEd, Legislative Tracker: 2025 Student Chronic Absenteeism Bills in the States (updated 7/2/2025) <https://www.future-ed.org/legislative-tracker-2025-student-chronic-absenteeism-bills-in-the-states/>
+- Texas Municipal Courts Education Center: The 2015 Truancy Reform Bill – House Bill 2398 <https://tmcec.com/resources/truancy/2015-truancy-reform-bill-house-bill-2398>
+- Texas Tribune (Patrick Svitek): Abbott Signs Bill Decriminalizing Truancy (June 19, 2015) <https://www.texastribune.org/2015/06/19/texas-decriminalize-truancy-after-abbott-signs-bil/>
+- California SB 1317 (Leno), Chapter 647, Statutes of 2010, chaptered text <http://www.leginfo.ca.gov/pub/09-10/bill/sen/sb_1301-1350/sb_1317_bill_20100930_chaptered.html>
+- Office of Assemblymember Patrick Ahrens, Governor Newsom Signs AB 461 (Oct 1, 2025) <https://a26.asmdc.org/sites/a26.asmdc.org/files/2025-10/10-1-2025_ab_461_repealing_truancy_criminal_offense_signed.pdf>
+- NAEP Data Service (nationsreportcard.gov), LTT 10th (PC:P1) and 90th (PC:P9) percentile scores, national <https://www.nationsreportcard.gov/NRCDataService/GetAdhocData.aspx?type=data&subject=mathematics&cohort=2&program=LTT&subscale=MRPSCT&variable=TOTAL&jurisdiction=NT&stattype=PC:P1&Year=2004,2008,2012,2020,2023,2025>
+- NCES, TIMSS 2023 U.S. Highlights, Figure M5a: Average scores and selected percentile scores of U.S. 4th-grade students on the TIMSS mathematics scale: Selected years, 1995-2023 <https://nces.ed.gov/timss/results23/index.asp>
+- NAGB news release: NAEP Long-Term Trend Assessments Show Different Trends for 9- and 13-Year-Olds (June 10, 2026) <https://www.nagb.gov/news-and-events/news-releases/2026/naep-long-term-trend-assessments-show-different-trends-for-9-and-13-year-olds.html>
+
+## The kids are not alright
+
+- Digest of Education Statistics 2023, Table 230.10 <https://nces.ed.gov/programs/digest/d23/tables/dt23_230.10.asp>
+- Digest of Education Statistics 2022, Table 228.70 <https://nces.ed.gov/programs/digest/d22/tables/dt22_228.70.asp>
+- APA press release, May 30, 2024: Violence, aggression against educators grew post-pandemic <https://web.archive.org/web/20251212075343/https://www.apa.org/news/press/releases/2024/05/violence-against-educators-post-pandemic>
+- EdWeek Research Center, The State of Teaching 2026 (data PDF) <https://epe.brightspotcdn.com/63/2d/5eae81dd4311ac100802eb7b2272/2026-edweek-the-state-of-teaching-data-downloadable.pdf>
+- NCES Teacher Follow-up Survey, Table 1: Number and percentage distribution of public school teacher stayers, movers, and leavers, 1988-89 through 2012-13 <https://nces.ed.gov/surveys/sass/tables/TFS1213_2014077_cf1n_001.asp>
+- Digest of Education Statistics 2022, Table 230.92 <https://nces.ed.gov/programs/digest/d22/tables/dt22_230.92.asp>
+- Learning Policy Institute, Pushed Out: Trends and Disparities in Out-of-School Suspension (2021) <https://learningpolicyinstitute.org/product/crdc-school-suspension-report>
+- Digest of Education Statistics 2021, Table 233.40 (2017-18 CRDC) <https://nces.ed.gov/programs/digest/d21/tables/dt21_233.40.asp>
+- US Department of Education, Office for Civil Rights, 2023-24 Civil Rights Data Collection First Look (September 30, 2026) <https://www.ed.gov/media/document/2023-24-first-look-civil-rights-data-collection-september-30-2026-114593.pdf>
+- Bacher-Hicks, Billings & Deming, NBER w26257 (AEJ: Policy 2024) <https://www.nber.org/papers/w26257>
+- Adukia, Feigenberg & Momeni, NBER w31675 (Sept 2023) <https://nber.org/system/files/working_papers/w31675/revisions/w31675.rev0.pdf>
+- Australian Senate Hansard, 11 September 2024 (OpenAustralia mirror), 'Labor Government', 13:43, Senator Payman <https://data.openaustralia.org.au/rewritexml/senate_debates/2024-09-11.xml>
+- Dictionary.com's 2025 Word of the Year Is… (Dictionary.com, Oct 28, 2025) <https://www.dictionary.com/articles/word-of-the-year-2025>
+- Skrilla "Doot Doot (6 7)" Lyrics & Meaning | Genius Verified (Genius, Oct 29, 2025) <https://www.youtube.com/watch?v=ooKPBYlmCA0>
+- skibidi toilet (YouTube Short, channel 'skibidi' @skibidi, formerly DaFuq!?Boom!) <https://www.youtube.com/shorts/tzD9OxAHtzU>
+- vlogbrothers (Hank Green), Populism, Media Revolutions, and Our Terrible Moment (YouTube, Nov 22, 2024) <https://www.youtube.com/watch?v=d8PndpFPL8g>
+- Subcommittee: Protecting Kids Online: Testimony from a Facebook Whistleblower (Senate Commerce) <https://www.commerce.senate.gov/2021/10/protecting%20kids%20online:%20testimony%20from%20a%20facebook%20whistleblower>
+- Senate Commerce: Protecting Kids Online: Snapchat, TikTok, and YouTube (hearing page) <https://www.commerce.senate.gov/meetings/subcommittee-protecting-kids-online-snapchat-tiktok-and-youtube/>
+- Senate Commerce: Protecting Kids Online: Instagram and Reforms for Young Users (hearing page) <https://www.commerce.senate.gov/meetings/subcommittee-protecting-kids-online-instagram-and-reforms-for-young-users/>
+- Testimony of Shou Chew, CEO, TikTok Inc., Written Statement, House Energy and Commerce, March 23, 2023 <https://docs.house.gov/meetings/IF/IF00/20230323/115519/HHRG-118-IF00-Wstate-ChewS-20230323.pdf>
+- Big Tech and the Online Child Sexual Exploitation Crisis <https://www.judiciary.senate.gov/committee-activity/hearings/big-tech-and-the-online-child-sexual-exploitation-crisis>
+
+## Sorry, not sorry
+
+- Facebook knows Instagram is harmful to teen girls: WSJ (Al Jazeera, 14 Sep 2021) <https://www.aljazeera.com/economy/2021/9/14/facebook-knows-instagram-is-harmful-to-teen-girls-wsj>
+- Statement of Frances Haugen, Senate Commerce Subcommittee on Consumer Protection, Product Safety, and Data Security (written statement dated October 4, 2021) <https://www.commerce.senate.gov/services/files/FC8A558E-824E-4914-BEDB-3A7B1190BD49>
+- What Our Research Really Says About Teen Well-Being and Instagram (Meta Newsroom, Sept 26 2021, updated Sept 29 2021) <https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/>
+- Reuters via The Standard (HK): China's ByteDance signs deal to form joint venture to operate TikTok US app (19-12-2025) <https://www.thestandard.com.hk/finance/article/319725/Chinas-ByteDance-signs-deal-to-form-joint-venture-to-operate-TikTok-US-app>
+- House Energy and Commerce hearing, TikTok: How Congress Can Safeguard American Data Privacy and Protect Children From Online Harms (March 23, 2023), Serial No. 118-13 <https://www.congress.gov/118/chrg/CHRG-118hhrg53839/generated/CHRG-118hhrg53839.htm>
+- Announcement from the new TikTok USDS Joint Venture LLC (TikTok Newsroom, January 23, 2026) <https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en>
+- ByteDance Corporate Governance page (undated, footer 2012-2026) <https://www.bytedance.com/en/corporate-governance>
+- 36Kr: ByteDance's share repurchase at a $400 billion valuation (Nov 13, 2026, relaying The Information) <https://eu.36kr.com/en/p/4067760793704065>
+- Reuters via The Daily Star: ByteDance valued at $550b (26 February 2026) <https://www.thedailystar.net/business/economy/news/bytedance-valued-550b-4115121>
+- CourtListener/RECAP docket, Zhaocheng Tan v. Donald Trump, D.C. Cir. No. 26-1047 <https://www.courtlistener.com/docket/72369202/zhaocheng-tan-v-donald-trump/>
+- The biggest donor in the 2024 election holds a $15 billion stake in TikTok's parent company (Tom Maloney, Bloomberg, via Fortune, March 13, 2024) <https://fortune.com/2024/03/13/tiktok-billionaire-jeff-yass-biggest-donor-2024-election/>
+- Carnegie Council for Ethics in International Affairs: Jeff Yass (people page) <https://www.carnegiecouncil.org/people/jeff-yass>
+- Executive Order 14352, Saving TikTok While Protecting National Security, 90 FR 47219 (Sept 30, 2025) <https://www.govinfo.gov/content/pkg/FR-2025-09-30/html/2025-19139.htm>
+- Public Law 118-59 (S. 474), REPORT Act, govinfo <https://www.govinfo.gov/content/pkg/PLAW-118publ59/html/PLAW-118publ59.htm>
+- Public Law 119-12 (S. 146), TAKE IT DOWN Act, govinfo <https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm>
+- S. Hrg. 118-497, Big Tech and the Online Child Sexual Exploitation Crisis, Senate Committee on the Judiciary, January 31, 2024 <https://www.govinfo.gov/content/pkg/CHRG-118shrg57444/html/CHRG-118shrg57444.htm>
+- Sen. Markey press release (March 5, 2026): Senator Markey Celebrates Unanimous Senate Passage of His Bipartisan Children and Teens' Online Privacy Protection Legislation <https://www.markey.senate.gov/news/press-releases/senator-markey-celebrates-unanimous-senate-passage-of-his-bipartisan-children-and-teens-online-privacy-protection-legislation>
+- Senate Calendar of Business, Saturday, December 19, 2026 (GPO) <https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-12-19/pdf/CCAL-119scal-2026-12-19.pdf>
+- Meta, states agree to $17 billion settlement in child safety trial (NPR) <https://www.npr.org/2026/08/26/nx-s1-5944781/meta-settlemet-child-safety-lawsuit>
+- N.D. Cal. 4:23-cv-05448-YGR, Trial Order No. 3 re Trial Proceedings, Timing of Juror Discharge, & Privilege Dispute (MDL Dkt. 3450, filed 08/26/26), RECAP mirror <https://storage.courtlistener.com/recap/gov.uscourts.cand.419868/gov.uscourts.cand.419868.575.0.pdf>
+- N.D. Cal. 4:23-cv-05448-YGR, ECF 572 Joint Motion to Enter Consent Judgment with proposed Consent Judgment (filed 08/26/26), posted by the Minnesota AG <https://www.ag.state.mn.us/Office/Communications/2026/docs/05448_Meta_ConsentJudgment.pdf>
+- Jury finds Meta and Google negligent in social media harms trial (NPR) <https://www.npr.org/2026/03/25/nx-s1-5746125/meta-google-social-media-addiction-trial>
+- Majority of Americans support banning social media for kids under 16 (Pew Research Center, July 1 2026) <https://www.pewresearch.org/internet/2026/07/01/majority-of-americans-support-banning-social-media-for-kids-under-16/>
+- New poll finds overwhelming public support for bipartisan legislation to protect kids from online harms (Issue One, Nov 16 2023) <https://issueone.org/press/new-poll-finds-overwhelming-public-support-for-bipartisan-legislation-to-protect-kids-from-online-harms/>
+- RV Omni 2026 February A - Tech Oversight Toplines <https://techoversight.org/wp-content/uploads/2026/02/Tech-Oversight_ygbrvomni_2026_February_A_toplines.pdf>
+- House Clerk roll call 228, 119th Congress 2nd session, H R 7757 KIDS Act, On Motion to Suspend the Rules and Pass, as Amended (29-Jun-2026) <https://clerk.house.gov/evs/2026/roll228.xml>
+- BILLSTATUS S. 1748 (119th Congress), Kids Online Safety Act, GovInfo bulk data (updateDate Dec 8, 2026) <https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1748.xml>
+- Education Week: Which States Ban or Restrict Cellphones in Schools? (updated Oct 26 2026) <https://www.edweek.org/technology/which-states-ban-or-restrict-cellphones-in-schools/2024/06>
+- CRS bill summary, S. 1748 Kids Online Safety Act (introduced May 14, 2025; summary updated Aug 5, 2025), GovInfo BILLSUM <https://www.govinfo.gov/bulkdata/BILLSUM/119/s/BILLSUM-119s1748.xml>
+- E&C Leaders Celebrate House Passage of KIDS Act (House Energy and Commerce Committee) <https://energycommerce.house.gov/posts/e-and-c-leadership-celebrates-house-passage-of-kids-act>
+- H.R. 6484 Introduced in House (IH), Kids Online Safety Act, 119th Congress (GovInfo) <https://www.govinfo.gov/content/pkg/BILLS-119hr6484ih/html/BILLS-119hr6484ih.htm>
+- Blackburn & Blumenthal Statement on House Passage of the KIDS Act (June 29, 2026) <https://www.blackburn.senate.gov/2026/6/blackburn-blumenthal-statement-on-house-passage-of-the-kids-act>
+- Historical Society of the New York Courts: Mary Ellen McCormack and the Early Case that Shined Light on Child Abuse in Gilded Age New York <https://history.nycourts.gov/case/mccormack-case/>
+- JSTOR Daily (Matthew Wills, 2022) on Lela B. Costin, Unraveling the Mary Ellen Legend, Social Service Review 65(2), 1991 <https://daily.jstor.org/origins-of-child-protection/>
+- New York Times, Howard Markel M.D., Case Shined First Light on Abuse of Children, Dec 14 2009 <https://web.archive.org/web/20260118062251/https://www.nytimes.com/2009/12/15/health/15abus.html>
+
+## Where'd the money go?
+
+- Jeff Yass on "How Business Can Stand Up for Capitalism" (Adam Smith Society, uploaded Jul 1, 2021) <https://www.youtube.com/watch?v=wncgxj7-e3w>
+- U.S. Senate roll call vote 117th Congress 1st session vote 110 (H.R. 1319, March 6, 2021) <https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00110.xml>
+- Poverty in the United States: 2025 (Census P60-290, September 2026) <https://www2.census.gov/library/publications/2026/demo/p60-290.pdf>
+- CNN State of the Union transcript, September 12, 2021 <https://transcripts.cnn.com/show/sotu/date/2021-09-12/segment/01>
+- Columbia CPSP: Absence of Monthly Child Tax Credit Leads to 3.7 Million More Children in Poverty in January 2022 (Parolin, Collyer, Curran, Feb 2022) <https://povertycenter.columbia.edu/sites/povertycenter.columbia.edu/files/content/Publications/Monthly-poverty-January-CPSP-2022.pdf>
+- House roll call 385, H.R. 5376 On Passage (Nov 19, 2021) <https://clerk.house.gov/evs/2021/roll385.xml>
+- CRS Insight IN11786, The Child Tax Credit in the House-Passed Build Back Better Act: Summary Table (updated December 6, 2021) <https://www.everycrsreport.com/files/2021-12-06_IN11786_57ae16a342939519cd2d5c48fdbc7e8aeecb192d.html>
+- Manchin Statement On Build Back Better Act (December 19, 2021) <https://web.archive.org/web/20211220234845/https://www.manchin.senate.gov/newsroom/press-releases/manchin-statement-on-build-back-better-act>
+- U.S. Senate: Party Division <https://www.senate.gov/about/parties-leadership/party-division.htm>
+- Senate financial disclosure, Joseph Manchin III, Annual Report for CY 2021 (Amendment 1) (filed 08/24/2022) <https://efdsearch.senate.gov/search/view/annual/e2ba1fb3-3ab1-4cc7-86ec-c323a095a312/>
+- E&E News (Scott Waldman): How Manchin used politics to protect his coal company (Feb 2, 2022) <https://web.archive.org/web/20251214171605/https://www.eenews.net/articles/how-manchin-used-politics-to-protect-his-coal-company/>
+- Lee, Rubio Statement on Child Tax Credit (lee.senate.gov, February 4, 2021) <https://www.lee.senate.gov/news/press-releases/lee-rubio-statement-on-child-tax-credit/>
+- 2024 Republican Party Platform (American Presidency Project) <https://web.archive.org/web/20251230211611/https://www.presidency.ucsb.edu/documents/2024-republican-party-platform>
+- NPR 2026 election results data (AP results feed), senate.json <https://apps.npr.org/2026-election-results/data/senate.json>
+- NPR 2026 election results data (AP results feed), house.json <https://apps.npr.org/2026-election-results/data/house.json>
+- Office of the Clerk, U.S. House: Defeated in Primary Election in the United States House of Representatives, One Hundred Nineteenth Congress (Dec 1 2026) <https://clerk.house.gov/documents/Primary%20Defeats.pdf>
+- U.S. Rep. Julia Letlow, endorsed by Trump, wins the GOP primary for Senate in Louisiana (Thomas Beaumont and Jack Brook, Associated Press, via PBS NewsHour, Jun 28 2026) <https://www.pbs.org/newshour/politics/u-s-rep-julia-letlow-endorsed-by-trump-wins-the-gop-primary-for-senate-in-louisiana>
+- Ken Paxton cruises to big win against incumbent Sen. John Cornyn in Texas GOP primary runoff (Andrew Schneider, Houston Public Media, via Texas Public Radio, May 26 2026) <https://www.tpr.org/2026-05-26/ken-paxton-cruises-to-big-win-against-incumbent-sen-john-cornyn-in-texas-gop-primary-runoff>
+- LPI: Understanding the cost of universal vouchers <https://learningpolicyinstitute.org/product/understanding-cost-universal-vouchers-report>
+- NCES 2010-004, Trends in the Use of School Choice: 1993 to 2007, Table 2 addendum (NHES-PFI 2007) <https://nces.ed.gov/pubs2010/2010004/tables/table_2a.asp>
+- NCES Digest of Education Statistics 2022, Table 206.20 (NHES), prepared December 2021 <https://nces.ed.gov/programs/digest/d22/tables/dt22_206.20.asp>
+- ABC15 (Garrett Archer), ANALYSIS: More than half of ESA students come from high-income zip codes, Jan 9 2024 <https://www.abc15.com/news/state/analysis-more-than-half-of-esa-students-come-from-high-income-zip-codes>
+- Arizona Joint Legislative Budget Committee, FY 2027 Appropriations Report, Department of Education <https://www.azjlbc.gov/27AR/ade.pdf>
+- Goldwater Institute, Arizona Enacts Goldwater’s ‘School Choice for All’ Reform (Jul 7, 2022) <https://www.goldwaterinstitute.org/arizona-enacts-goldwaters-school-choice-for-all-reform-to-empower-families/>
+- Joint Legislative Budget Committee, Monthly Fiscal Highlights, November 2026 <https://www.azjlbc.gov/mfh/mfh-nov-26.pdf>
+- Ballotpedia: States with and without universal school choice programs (data as of Oct 22 2026) <https://ballotpedia.org/States_with_and_without_universal_school_choice_programs>
+- Goldwater Institute: About <https://www.goldwaterinstitute.org/about/>
+- KAWC (Sisko J. Stargazer): Deep Dive: Do Arizona ESAs really save the state money? (August 13, 2026) <https://www.kawc.org/news/2026-08-13/deep-dive-do-arizona-esas-really-save-the-state-money>
+- US Census Bureau, Public Elementary-Secondary Education Finances: Fiscal Year 2024, summary tables (F-33) <https://www2.census.gov/programs-surveys/school-finances/tables/2024/secondary-education-finance/elsec24_sumtables.xlsx>
+- NCES Private School Universe Survey 2023-24, Table C-15 <https://ies.ed.gov/nces/2026/05/characteristics-private-schools-united-states-results-2023-24-private-school-universe-survey>
+- NCES NHES 2019 PFI public-use file <https://nces.ed.gov/nhes/data/2019/pfi/pfi_pu_pert.csv>
+- Census P60-270 <https://www.census.gov/library/publications/2020/demo/p60-270.html>
+- Three More Out, One More In: Democrats Continue to Split on Federal School Choice (Education Week, Dec 18 2026) <https://www.edweek.org/policy-politics/three-more-out-one-more-in-democrats-continue-to-split-on-federal-school-choice/2026/12>
+- New Lawsuit Threatens Federal School Choice Just Before It Launches (Education Week, Dec 17 2026) <https://www.edweek.org/policy-politics/new-lawsuit-threatens-federal-school-choice-just-before-it-launches/2026/12>
+- Federal Register 91 FR 62818, Federal Scholarship Tax Credit (proposed rule, Oct 2, 2026) <https://www.federalregister.gov/documents/2026/10/02/2026-20277/federal-scholarship-tax-credit>
+- Federal School Choice Is Almost Here. How It's Shaping Up So Far (Education Week, Dec 2026) <https://www.edweek.org/policy-politics/federal-school-choice-is-almost-here-how-its-shaping-up-so-far/2026/12>
+- Pianta & Ansari (2018), Does Attendance in Private Schools Predict Student Outcomes at Age 15? Educational Researcher, doi 10.3102/0013189X18785632 <https://www.gwern.net/doc/sociology/2018-pianta.pdf>
+- Types of nonconnected PACs (FEC.gov) <https://www.fec.gov/help-candidates-and-committees/registering-pac/types-nonconnected-pacs/>
+- Club for Growth: What We Do | Conservative Activism <https://www.clubforgrowth.org/about/what-we-do/>
+- Club for Growth: Anti-School Freedom 'Republicans' Face Reckoning In Tuesday's Texas Primary (Mar 4, 2024) <https://www.clubforgrowth.org/anti-school-freedom-republicans-face-reckoning-in-tuesdays-texas-primary/>
+- Texas Tribune: School voucher supporter gave Gov. Greg Abbott $6 million in December (Patrick Svitek, Jan 16, 2024) <https://www.texastribune.org/2024/01/16/greg-abbott-jeff-yass-camapaign-donation/>
+- Texas Tribune: Texas House runoffs bring wave of GOP incumbent defeats, give Abbott votes for school vouchers (May 28, 2024) <https://www.texastribune.org/2024/05/28/texas-primary-runoff-school-vouchers-abbott/>
+- Texas House Journal, 89th Legislature Regular Session, 46th Day (April 17, 2025), p. 1667 <https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY46FINAL.PDF>
+- Texas Senate Journal, 89th Legislature Regular Session, Fifth Day (February 5, 2025), p. 190 <https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ02-05-F.PDF>
+- Office of the Texas Governor: Governor Abbott Signs Landmark School Choice Legislation Into Law (May 3, 2025) <https://gov.texas.gov/news/post/governor-abbott-signs-landmark-school-choice-legislation-into-law>
+- AP (Kimberlee Kruesi), Aug 13, 2024 (syndicated copy) <https://cdapress.com/news/2024/aug/13/millions-of-campaign-dollars-aimed-at-tilting-school-voucher-battle-are-flowing-into-state-races>
+- Texas Ethics Commission bulk database, filer 00087678 Americans for Prosperity (DCE) <https://dv2dphbeckkgm.cloudfront.net/TEC_CF_CSV.zip>
+- Stand Together, About us <https://web.archive.org/web/20250214104355/https://standtogether.org/about-us>
+- FEC itemized contributions (Schedule A) receipts, AFC Victory Fund (C00846683), contributor Yass <https://www.fec.gov/data/committee/C00846683/>
+- Pennsylvania Department of State, Full Campaign Finance Report Export 2010-2026 (Students First PAC, filer 2010165) <https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/campaign-finance/campaign-finance-data/2026.zip>
+- Pennsylvania Department of State, Full Campaign Finance Report Export (Students First PAC contributions 2019-2026) <https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/campaign-finance/campaign-finance-data/2024.zip>
+- Jeff and Janine Yass: Educational freedom is the right thing to do (Philadelphia Inquirer, Jul 15, 2023) <https://www.inquirer.com/opinion/commentary/jeff-yass-janine-yass-school-vouchers-lifeline-scholarships-education-freedom-20230715.html>
+- Arizona Secretary of State, See The Money: SAVE OUR SCHOOLS ARIZONA PAC (entity 100251) income 2021-2022 <https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData/?Page=30&startYear=2021&endYear=2022&JurisdictionId=0&TablePage=1&TableLength=5000&IsLessActive=false&ShowOfficeHolder=false&entityId=100251&ChartName=30>
+- KJZZ, Save Our Schools Arizona fails to gather enough signatures (Sep 30, 2022) <https://www.kjzz.org/2022-09-30/content-1813924-save-our-schools-arizona-fails-gather-enough-signatures-school-voucher-bill>
+- Arizona Secretary of State, See The Money: American Federation for Children Action Fund Arizona PAC (entity 101130) income 2021-2022 <https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData/?Page=30&startYear=2021&endYear=2022&JurisdictionId=0&TablePage=1&TableLength=5000&IsLessActive=false&ShowOfficeHolder=false&entityId=101130&ChartName=30>
+- Betsy DeVos, Five ways Trump and McMahon can make education great (Fox News opinion, Dec 13, 2024) <https://foxnews.com/opinion/five-ways-trump-mcmahon-can-make-education-great.print>
+- AFT and NEA Call on Democratic Governors to Reject Trump Private School Voucher Scheme (June 23 2026) <https://www.nea.org/about-nea/media-center/press-releases/aft-and-nea-call-democratic-governors-reject-trump-private-school-voucher-scheme>
+- FEC committee totals, AFT COPE (C00028860) <https://www.fec.gov/data/committee/C00028860/>
+- FEC committee totals, NEA Advocacy Fund (C00489815) <https://www.fec.gov/data/committee/C00489815/>
+- AFC Celebrates School Choice Tax Credit Signed Into Law (July 4 2025) <https://www.federationforchildren.org/afc-celebrates-school-choice-tax-credit-signed-into-law/>
+
+## The leftovers
+
+- EdSurge (Wade Tyler Millward), Report: The Credentials People Get Are Not Always the Ones Companies Want (March 8, 2019) <https://edsurge.com/news/2019-03-08-report-the-credentials-people-get-are-not-always-the-ones-companies-want>
+- College Board, Trends in College Pricing and Student Aid 2026, highlights <https://research.collegeboard.org/trends/college-pricing/highlights>
+- Universal Technical Institute catalog: Lisle, Illinois Campus tuition chart (enrollment on or after 08/01/2026) <https://catalogs.uti.edu/node/952>
+- U.S. Department of Education, OCTAE: Program Memorandum, Estimated FY 2026 Perkins State Allocations (April 1, 2026) <https://s3.amazonaws.com/PCRN/docs/FINAL_FY_2026_Perkins_estimated_allocations_04.01.2026.pdf>
+- Texas Education Agency: 2025 Actual PEIMS Web Report (PWR) data download, all districts, All Funds <https://tea.texas.gov/about-tea/state-funding/state-funding-reports-and-data/actual2025-info-gen-all.xlsx>
+- Brunner, Dougherty & Ross, The Effects of Career and Technical Education: Evidence from the Connecticut Technical High School System (UConn WP 2019-13; published REStat 2023) <https://media.economics.uconn.edu/working/2019-13.pdf>
+- MDRC (James Kemple with Cynthia Willner), Career Academies: Long-Term Impacts on Work, Education, and Transitions to Adulthood (2008) <https://www.mdrc.org/publication/career-academies-long-term-impacts-work-education-and-transitions-adulthood>
+- ExcelinEd, #FactFriday: Only 19% of credentials earned by K-12 students are demanded by employers (May 10, 2019) <https://excelined.org/2019/05/10/factfriday-only-19-of-credentials-earned-by-k-12-students-are-demanded-by-employers/>
+- Hanushek, Schwerdt, Woessmann & Zhang, General Education, Vocational Education, and Labor-Market Outcomes over the Life-Cycle (NBER w17504; abstract on RePEc) <https://ideas.repec.org/p/nbr/nberwo/17504.html>
+- U.S. Department of Education: Education Department Budget History Table, FY 1980-FY 2021 Congressional Appropriations (Feb 25, 2021)-04-23 <https://web.archive.org/web/20260423143053/https://www.ed.gov/media/document/education-department-budget-history-table-fy-1980-fy-2021-congressional-appropriations-february-25-2021-39402.xlsx>
+- Budget of the United States Government, Fiscal Year 1988 (OMB; FRASER digitized copy) <https://web.archive.org/web/20131016160319/http://fraser.stlouisfed.org/docs/publications/usbudget/bus_1988.pdf>
+- Budget of the United States Government, Fiscal Year 2006: Department of Education <https://www.govinfo.gov/content/pkg/BUDGET-2006-BUD/pdf/BUDGET-2006-BUD-14.pdf>
+- U.S. Department of Education, Fiscal Year 2007 Budget Summary and Background Information <https://web.archive.org/web/20060328013602/http://www.ed.gov/about/overview/budget/budget07/summary/07summary.pdf>
+- U.S. Department of Education, Fiscal Year 2009 Budget Request: Career, Technical, and Adult Education (justifications) <https://web.archive.org/web/20230531174502/https://www2.ed.gov/about/overview/budget/budget09/justifications/m-careered.pdf>
+- Biasi, Lafortune & Schonholzer, Effectiveness and Efficiency of School Capital Investments Across the U.S. (working paper, July 12, 2023) <https://www.barbarabiasi.com/uploads/1/0/1/2/101280322/bilaschon_2023.pdf>
+- Aspen Institute Project Play, 2024 Parenting Survey Final Report (section 4.4 Differences by Household Income) <https://aspeninstitute.org/wp-content/uploads/2025/03/National-Youth-Sports-Parent-Survey-FINAL.pdf>
+- American Academy of Arts and Sciences, Humanities Indicators: State Arts Agencies <https://web.archive.org/web/2025/https://www.amacad.org/humanities-indicators/funding-and-research/state-arts-agencies>
+- NASAA: State Arts Agency Revenues, Fiscal Year 2026 (Feb 2026), copy hosted by the Wisconsin Arts Board <https://artsboard.wisconsin.gov/Documents/FY2026-State-Arts-Agency-Revenues-Report_final-updated.pdf>
+- Daniel H. Bowen and Brian Kisida, New evidence of the benefits of arts education (Brookings Brown Center Chalkboard, Feb 12, 2019) <https://www.brookings.edu/articles/new-evidence-of-the-benefits-of-arts-education/>
+- Economic Policy Institute (Sylvia Allegretto): The teacher pay penalty remained high in 2025 (August 25, 2026)-12-11 <https://web.archive.org/web/20261211143949/https://www.epi.org/publication/the-teacher-pay-penalty-remained-high-in-2025-teachers-and-students-nationwide-are-still-paying-the-price-of-decades-of-neglect/>
+- U.S. Department of Education Initiates Reduction in Force (March 11 2025) <https://www.ed.gov/about/news/press-release/us-department-of-education-initiates-reduction-force>
+- OMB, Budget of the U.S. Government FY 2025, Analytical Perspectives, Table 14-1 Federal Civilian Employment in the Executive Branch; with FY 2002 Analytical Perspectives Table 10-1 (https://www.govinfo.gov/content/pkg/BUDGET-2002-PER/pdf/BUDGET-2002-PER.pdf) <https://www.govinfo.gov/content/pkg/BUDGET-2025-PER/pdf/BUDGET-2025-PER.pdf>
+- Linda E. McMahon, Secretary of Education (U.S. Department of Education official bio, last reviewed March 28, 2025) <https://www.ed.gov/about/ed-organization/meet-secretary-of-education/linda-e-mcmahon>
+- U.S. Department of Education: About Us <https://web.archive.org/web/20250601094919/https://www.ed.gov/about>
+
+## So, are they cooked?
+
+- Harvard Youth Poll, 53rd Edition, Fall 2026 (Institute of Politics, Harvard Kennedy School) <https://iop.harvard.edu/youth-poll/latest-poll>
+- Harvard Gazette: Disillusion runs deep among young americans (Nov 2026) <https://news.harvard.edu/gazette/story/2026/11/disillusion-runs-deep-among-young-americans/>
+- Stanford Report: High school students are unequipped to spot 'fake news' <https://web.archive.org/web/20250118050758/https://news.stanford.edu/stories/2019/11/high-school-students-unequipped-spot-fake-news>
+- NCES CTE Statistics Table H186: Percentage of public high school graduates who earned any credits, and various minimum numbers of credits, by CTE curricular and subject area: 2013 <https://nces.ed.gov/surveys/ctes/tables/h186.asp>
+- NCES CTE Statistics Table H176: Percentage of public high school graduates who earned any credits and minimum numbers of credits in each curricular and subject area: 1992, 2004, and 2013 <https://nces.ed.gov/surveys/ctes/tables/h176.asp>
+- CEE: Personal Finance Guide: 6 Core Areas of Personal Finance <https://www.councilforeconed.org/6-core-areas-of-personal-finance/>
+- North Dakota Family and Consumer Sciences standards (adopted Jan 2018), adapted from NASAFACS National Standards 3.0 <https://www.cte.nd.gov/sites/www/files/documents/Standards/FACS.pdf>
+- CASEL: What Is the CASEL Framework? <https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/>
+- OECD, PISA 2022 Results (Volume IV) factsheet: United States <https://web.archive.org/web/20260309041401/https://www.oecd.org/en/publications/pisa-2022-results-volume-iv-factsheets_34d60137-en/united-states_baf87dc7-en.html>
+- USDA ERS EIB-213: Food-Related Time Use: Changes and Demographic Differences (Anekwe & Zeballos, November 2019) <https://ers.usda.gov/webdocs/publications/95399/eib-213.pdf>
+- Audrey Watters, The Invented History of 'The Factory Model of Education' (Hack Education, Apr 25, 2015) <https://hackeducation.com/2015/04/25/factory-model>
+- Ellwood P. Cubberley, Public School Administration (1916) <https://archive.org/download/publicschooladm00cubbuoft/publicschooladm00cubbuoft_djvu.txt>
+- Horace Mann, Report of an Educational Tour in Germany, and Parts of Great Britain and Ireland (1846 reprint) <https://archive.org/download/reportofeducatio00mannuoft/reportofeducatio00mannuoft_djvu.txt>
+- Schoettle & Sivak, The Reasons for the Recent Decline in Young Driver Licensing in the U.S. (UMTRI-2013-22, August 2013), abstract <https://public.websites.umich.edu/~umtriswt/PDF/UMTRI-2013-22_Abstract_English.pdf>
+- Kannan & Veazie (2023), US trends in social isolation, social engagement, and companionship, nationally and by age, sex, race/ethnicity, family income, and work hours, 2003-2020, SSM - Population Health 21:101331 <https://pmc.ncbi.nlm.nih.gov/articles/PMC9811250/>
+- AEI Survey Center on American Life: A Digital Divide in American Adolescence: Gender, Class, and the New Teenage Experience (Cox, Grace & Shields, Jul 23, 2026) <https://www.americansurveycenter.org/research/the-new-gap-in-american-adolescence-gender-class-and-the-teenage-digital-experience/>
+- Sivak & Schoettle, Recent Decreases in the Proportion of Persons with a Driver License across All Age Groups (UMTRI-2016-4) <https://public.websites.umich.edu/~umtriswt/PDF/UMTRI-2016-4.pdf>
+- FHWA Highway Statistics 2023, Table DL-20: Distribution of Licensed Drivers - 2023 (January 2025) <https://www.fhwa.dot.gov/policyinformation/statistics/2023/dl20.cfm>
+- Child Trends DataBank: Dating Among Teens (Dec 18, 2018) <https://web.archive.org/web/20211117174805/https://www.childtrends.org/indicators/dating>
+- FHWA Highway Statistics, Table DL-20, by year <https://www.fhwa.dot.gov/policyinformation/statistics/2024/pdf/dl20.pdf>
+- T. Rowe Price press release: Parents Putting On A Financial Facade Are More Reluctant To Discuss Money With Their Kids <https://web.archive.org/web/20241001080512/https://investors.troweprice.com/node/21441>
+- Boston Globe: Research indicates sparing chores spoils children and their future selves (Dec 8 2015) <https://www.bostonglobe.com/lifestyle/2015/12/08/research-indicates-sparing-chores-spoils-children-and-their-future-selves/ZLvMznpC5btmHtNRXXhNFJ/story.html>
+- NGPF blog: How many states require students to take a personal finance course for high school graduation? (Apr 6 2026) <https://www.ngpf.org/blog/advocacy/how-many-states-require-students-to-take-a-personal-finance-course-for-high-school-graduation/>
+- REALTOR Magazine (NAR), NAR 2025 Profile of Home Buyers and Sellers reveals market extremes <https://www.nar.realtor/news/real-estate-news/nar-2025-profile-of-home-buyers-sellers-reveals-market-extremes>
+- QCX LLC d/b/a Polymarket US, CFTC Regulation 40.6 self-certification amendment, Ether price contracts (Dec 1 2026) <https://www.cftc.gov/filings/orgrules/rules12012660925.pdf>
+- Signing Up as an Individual (Kalshi Help Center, March 10 2026) <https://help.kalshi.com/account/signing-up/signing-up-as-an-individual>
+- Sports Wagering Council Reminds Everyone Sports Betting in Tennessee Is for Those 21 Years Old And Up (Aug 12 2024) <https://www.tn.gov/swac/about/tennessee-sports-wagering-council-newroom/2024/8/12/sports-wagering-council-reminds-everyone-sports-betting-in-tennessee-is-for-those-21-years-old-and-up.html>
+- NPR (via NHPR): Remote work, not AI, has sidelined recent college graduates (Jun 1, 2026) <https://www.nhpr.org/national/2026-06-01/remote-work-not-ai-has-sidelined-recent-college-graduates-research-finds>
+- Stanford Digital Economy Lab: Canaries update (Aug 2026) <https://digitaleconomy.stanford.edu/news/canariesaug26/>
+- U.S. Census Bureau Table AD-1, Young Adults, 18-34 Years Old, Living At Home, by Sex: 1960 to Present (internet release November 2026) <https://www2.census.gov/programs-surveys/demo/tables/families/time-series/adults/ad1.xls>
+- Harvard JCHS, America's Rental Housing 2026 (March 2026) <https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_Americas_Rental_Housing_2026_embargoed.pdf>
+- Federal Reserve Bank of Atlanta, Wage Growth Tracker (updated December 10, 2026), data file sheet 'Age' <https://www.atlantafed.org/chcs/wage-growth-tracker>
+- SignalFire, State of Talent Report 2026 <https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026>
+- BLS data series LNS14000036: (Seas) Unemployment Rate - 20-24 yrs <https://data.bls.gov/timeseries/LNS14000036>
+- NGPF blog: How many states have personal finance graduation requirements? (updated 10/09/25) <https://www.ngpf.org/blog/advocacy/how-many-states-require-students-to-take-a-personal-finance-course-before-graduating-from-high-school-is-it-6-or-is-it-21/>
+- NAR press release: First-Time Home Buyer Share Inches Up to 22%, Median Age Remains at Record High of 40 (November 5, 2026) <https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40>
+- 2026 OASDI Trustees Report, Table IV.B4 Covered Workers and Beneficiaries, Calendar Years 1945-2100 <https://web.archive.org/web/20261016204348/https://www.ssa.gov/oact/TR/2026/lr4b4.html>
+- 2026 OASDI Trustees Report, section IV.B Long-Range Estimates <https://web.archive.org/web/20260810111345/https://www.ssa.gov/OACT/TR/2026/IV_B_LRest.html>
+- A Summary of the 2026 Annual Social Security and Medicare Trust Fund Reports <https://web.archive.org/web/20261214090148/https://www.ssa.gov/oact/trsum/index.html>
+- Candice L. Odgers, "The great rewiring: is social media really behind an epidemic of teenage mental illness?" Nature, Mar 29, 2024 (signed review of The Anxious Generation) <https://www.nature.com/articles/d41586-024-00902-2>
+- National Academies of Sciences, Engineering, and Medicine, Social Media and Adolescent Health: Consensus Study Report Highlights (December 2023) <https://nap.nationalacademies.org/resource/27396/Highlights_for_Social_Media_and_Adolescent_Health.pdf>
+- Guess, Nagler & Tucker, Less than you think: Prevalence and predictors of fake news dissemination on Facebook, Science Advances 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC6326755/>
+- danah boyd, It's Complicated: The Social Lives of Networked Teens (Yale University Press, 2014), author's free PDF on danah.org, Preface p. xi <https://web.archive.org/web/20261103102736/https://www.danah.org/books/ItsComplicated.pdf>
+- The Psychologist (British Psychological Society), 'It's down to you to be more reflective around screen use': editor Jon Sutton meets Pete Etchells, author of Unlocked (21 March 2024) <https://bps.org.uk/psychologist/its-down-you-be-more-reflective-around-screen-use>
+- Mizuko Ito, Candice Odgers, Stephen Schueller, Social Media and Youth Wellbeing: What We Know and Where We Could Go (Connected Learning Lab, UC Irvine, June 2020), p. 11 <https://clalliance.org/wp-content/uploads/2020/06/Social-Media-And-Youth-Wellbeing-Report.pdf>
+- Pew Research Center, Younger Americans are better than older Americans at telling factual news statements from opinions (Oct 23, 2018) <https://www.pewresearch.org/short-reads/2018/10/23/younger-americans-are-better-than-older-americans-at-telling-factual-news-statements-from-opinions/>
+- Brashier & Schacter, Aging in an Era of Fake News, Current Directions in Psychological Science 29(3) 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7505057/>
+- Yale Youth Poll, Spring 2026 results (3,429 registered voters, 3/9-3/23/2026) <https://youthpoll.yale.edu/spring-2026-results>
+- Pew Research Center, Internet, Broadband Fact Sheet (survey Jan 30-June 18, 2026) <https://www.pewresearch.org/internet/fact-sheet/internet-broadband/>
+- CDC: Measles Cases and Outbreaks (updated Dec 11 2026) <https://web.archive.org/web/20261214024145/https://www.cdc.gov/measles/data-research/index.html>
+- Save the Children, 4 Nov 2025: Crimes against children in conflict surged 30% in 2024 to worst ever level (Stop the War on Children: Security for Whom?) <https://www.savethechildren.net/news/crimes-against-children-conflict-surged-30-2024-worst-ever-level>
+- Annenberg Classroom timeline: Massachusetts Passes Mandatory School Attendance Law <https://www.annenbergclassroom.org/timeline_event/massachusetts-passes-mandatory-school-attendance-law/>
+- Annenberg Classroom timeline: Mississippi Is Last State To Require School Attendance <https://www.annenbergclassroom.org/timeline_event/mississippi-is-last-state-to-require-school-attendance/>
+- Hammer v. Dagenhart, 247 U.S. 251 (1918), LII <https://www.law.cornell.edu/supremecourt/text/247/251>
+- US Department of Labor: Fair Labor Standards Act of 1938: Maximum Struggle for a Minimum Wage <https://www.dol.gov/general/aboutdol/history/flsa1938>
+- Our World in Data: Child mortality rate (Gapminder 2015; UN IGME 2025), CSV export for World <https://ourworldindata.org/grapher/child-mortality>
+- The Samuel Gompers Papers (University of Maryland), Children aged 10 to 15 Engaged in Gainful Occupations, 1880-1920 <https://gompers.umd.edu/Census%20data.htm>
+- National Archives Milestone Documents: Keating-Owen Child Labor Act (1916) <https://www.archives.gov/milestone-documents/keating-owen-child-labor-act>
+- Goldin & Katz, NBER w10075 <https://www.nber.org/papers/w10075.pdf>
+- JILPT, Nishino 2026 presentation <https://www.jil.go.jp/english/publications/materials/presentation/2026/documents/p03_05.FumikoNishino.pdf>
+- Kondo, RIETI DP 23-E-042 (June 2023) <https://www.rieti.go.jp/jp/publications/dp/23e042.pdf>
+- CDC, Youth Risk Behavior Survey Data Summary & Trends Report: 2011-2021 (2023), Mental Health and Suicidality table, p. 58 <https://web.archive.org/web/20230304041608/https://www.cdc.gov/healthyyouth/data/yrbs/pdf/YRBS_Data-Summary-Trends_Report2023_508.pdf>
+- CDC YRBS: Youth Health in Focus, Mental Health and Suicide Risks (updated August 14, 2026) <https://web.archive.org/web/20261210101718/https://www.cdc.gov/yrbs/youth-health-in-focus/mental-health.html>
+- OJJDP Statistical Briefing Book, Youth Arrest Rates by Offense, Sex, and Race (1980-2024), National Center for Juvenile Justice, released August 2026 <https://ojjdp.ojp.gov/sites/ojjdp/files/media/document/JAR_2024.xls>
+- The Achievement Effects of Scaling Early Literacy Reforms (Sarah Novicoff and Thomas S. Dee, EdWorkingPapers, December 2023; Stanford SCALE listing) <https://scale.stanford.edu/publications/achievement-effects-scaling-early-literacy-reforms>
+- Social Security: A Brief History (SSA Historian) <https://www.ssa.gov/history/briefhistory3.html>
+- Social Security and Elderly Poverty (NBER Bulletin on Aging and Health, 2004 no. 2) <https://www.nber.org/bah/2004number2/social-security-and-elderly-poverty>
+- YouGov, Economist/YouGov poll Dec 20-22 2025 <https://yougov.com/en-us/articles/53786-less-than-half-maga-republicans-strongly-approve-donald-trump-handling-jeffrey-epstein-investigation-december-20-22-2025-economist-yougov-poll>
+- USA voter opinions on KOSA, August 2024 <https://issueone.org/wp-content/uploads/2024/09/VotersAugust2024Polling.pdf>
+- Gallup topline, June 1-15 2026 <https://news.gallup.com/file/poll/712295/2026_07_09%20Immigration%20Topline%20and%20Tabs.pdf>
+- House roll call 91, H.R. 6, March 18, 2021 <https://clerk.house.gov/evs/2021/roll091.xml>
+- KFF Health Tracking Poll, Aug 26-Sep 4 2024 <https://www.kff.org/health-costs/kff-health-tracking-poll-september-2024-support-for-reducing-prescription-drug-prices-remains-high/>
+- House roll call 420, H.R. 5376, August 12, 2022 <https://clerk.house.gov/evs/2022/roll420.xml>
+- NBC New York, Dec 17 2026 <https://www.nbcnewyork.com/news/national-international/house-override-trump-veto-of-epstein-transparency-bill/>
+- Learning Policy Institute, Pushed Out, Figure 1 (Overall) <https://learningpolicyinstitute.org/sites/default/files/2022-09/CRDC_School_Suspension_REPORT.pdf>
+- NAEP Data Service API: grade 4 reading 10th percentile, Mississippi and national public <https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=TOTAL&jurisdiction=MS,NP&stattype=PC:P1&Year=2013R3,2019R3,2024R3>
+- BLS Employment Projections, Table 5.2 Employment, wages, and projected change in employment by typical entry-level education, 2025 and projected 2035 <https://web.archive.org/web/20261204225629/https://www.bls.gov/emp/tables/education-summary.htm>
+- US Census Bureau, 2023 National Population Projections <https://www2.census.gov/programs-surveys/popproj/datasets/2023/2023-popproj/np2023_d1_mid.csv>
+- WICHE press release: Report: U.S. high school graduates will peak next year, then most states will see steady declines through 2041 (Knocking at the College Door, 11th ed., Dec 2024) <https://www.wiche.edu/?p=47414>
+- BLS Employment Projections, Table 3.1 Civilian labor force by age, sex, race, and ethnicity, 2005, 2015, 2025, and projected 2035 <https://web.archive.org/web/20261213025920/https://www.bls.gov/emp/tables/civilian-labor-force-summary.htm>
+- CBO, The Demographic Outlook: 2026 to 2056 (January 2026) <https://web.archive.org/web/20261214195121/https://www.cbo.gov/system/files/2026-01/61879-Demographic-Outlook.pdf>
+- Autor, Dube and McGrew, The Unexpected Compression: Competition at Work in the Low Wage Labor Market, NBER Working Paper 31010 (March 2023, revised May 2024) <https://web.archive.org/web/20260114153008/https://www.nber.org/papers/w31010>
+- Eric A. Hanushek, The Pandemic in Perspective: US Learning Losses in the Twenty-First Century (Hoover Institution, Sept 2025) <https://www.hoover.org/sites/default/files/research/docs/Hanushek_The%20Pandemic%20in%20Perspective_web-250908.pdf>
+- Measure of America, Building Brighter Futures in New Jersey: Data Preview (2026) <https://web.archive.org/web/20260812144407/https://measureofamerica.org/building-brighter-futures-in-new-jersey-data-preview/>
+- National Assessment Governing Board, Powered by NAEP research brief: economic impact (March 2024) <https://www.nagb.gov/content/dam/nagb/en/documents/naep/powered-by-naep/powered-by-naep-economic-brief.pdf>
+- McKinsey, COVID-19 and education: The lingering effects of unfinished learning (Jul 27, 2021) <https://web.archive.org/web/20251226065023/https://www.mckinsey.com/industries/education/our-insights/covid-19-and-education-the-lingering-effects-of-unfinished-learning>
+- Belfield, Levin and Rosen, The Economic Value of Opportunity Youth (January 2012), for the Corporation for National and Community Service and the White House Council for Community Solutions <https://webarchive.library.unt.edu/web/20121019021500id_/http://www.dol.gov/summerjobs/pdf/EconomicValue.pdf>
+- Aspen Institute Forum for Community Solutions, The Benefits of Reconnecting Opportunity Youth to School and Work: Understanding the Return on Investment (July 2026) <https://www.aspencommunitysolutions.org/wp-content/uploads/2026/07/OYF-ROI-Memo-7.2.26.pdf>
